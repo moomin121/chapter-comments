@@ -79,7 +79,7 @@ JS=$(cat <<'JSEOF'
   chk('默认全部评论视图', !$('#cmDrawer').classList.contains('parasec'), true);
   chk('有效评论总数(732+6098)', $('#cmCount').textContent, '6830条');
   // 目录瘦身（2026-10-13）：《没钱修什么仙》只保留已接入数据的第1章，其余 15 章移除
-  chk('目录仅5个可切换章节', $$('.lp-item[data-cid]').length, 5);
+  chk('目录仅6个可切换章节', $$('.lp-item[data-cid]').length, 6);
   chk('目录无未接入的占位章节', $$('#chapterList .lp-item').some(function(el){ return el.textContent.indexOf('第2章') >= 0; }), false);
 
   // --- 字体：LXGW WenKai GB 本地子集（fonts/lxgw-wenkai-gb-500.woff2，font-display:block 零闪烁）---
@@ -912,6 +912,60 @@ chk('楼中楼展开', tg.parentElement.querySelector('.cm-sub').style.display !
     chk('ch5切回后标题恢复', $('#chapTitle').textContent, '第1章 面试');
     chk('ch5切回后总条数恢复', $('#cmCount').textContent, '6830条');
     chk('ch5切回后目录高亮恢复', $('.lp-item.active').getAttribute('data-cid'), 'ch1');
+  }
+
+  // --- 多章节切换：诳言法师的十三试炼_无光之神是为妖（ch6，2026-10-21 接入）---
+  // 数据口径：58 列合体 CSV（outputs/35266206004432709），758 主评 + 251 回复（0 孤儿）；
+  // 章评 44 = 标题节点(sid=-1,27) + 章末"本章说"(sid=0,17)；
+  // 213 段 = md 200 行 + 13 个 quote 注入缺失段（sid 201~220 结尾区，md 比站点少结尾；
+  // 含 sid220"原来你一直在我身旁。"97 条评论）；未匹配 2 块（sid=-10 3 条 / sid=-110 1 条，
+  // 他章评论）；md 为修订文本（"末路/转修"），锚定用模糊前缀容错、不做 quote 反向修正
+  var ch6Item = $('.lp-item[data-cid="ch6"]');
+  chk('目录有诳言法师章节', !!ch6Item, true);
+  if(ch6Item){
+    ch6Item.click();
+    await wait(600);   // 等章节正文渲染 + comment-data-ch6.json 异步加载
+    chk('ch6切换后标题更新', $('#chapTitle').textContent, '第75章 无光之神是为妖');
+    chk('ch6切换后发布时间更新', $('#chapPublishedAt').textContent, '2026-09-06 19:59');
+    chk('ch6切换后总条数', $('#cmCount').textContent, '1009条');
+    chk('ch6切换后段评总数', $('#chapSecTotal').textContent, '965');
+    chk('ch6切换后章评气泡44', $('#chapBubble').textContent, '44');
+    chk('ch6切换后段落重渲染', $$('.para').length, 213);
+    chk('ch6切换后有段评气泡', $$('.para-bubble').length, 131);
+    chk('ch6切换后AI卡是ch6小结', ($('.cm-ai-body')||{textContent:''}).textContent.indexOf('过去篇/回忆回') >= 0, true);
+    chk('ch6切换后目录高亮迁移', $('.lp-item.active').getAttribute('data-cid'), 'ch6');
+    chk('ch6聚合块134', $$('.cm-full-module').length, 134);
+    chk('ch6未匹配模块2', $$('.cm-unmatched-module').length, 2);
+    chk('ch6章评模块计数44', ($('.cm-full-module[data-target-id="-1"] .cm-ref-bubble')||{textContent:''}).textContent, '44');
+    chk('ch6有楼中楼入口', $$('.cm-list .sub-toggle').length > 0, true);
+    chk('ch6有真实点赞数', $$('.cm-list .cm-meta-like-count').some(function(el){ return +el.textContent > 100; }), true);
+    chk('ch6显示IP属地', $$('.cm-list .cm-meta-left').some(function(el){ return el.textContent.indexOf('IP属地·') >= 0; }), true);
+    // 注入结尾段：sid220（97 条评论挂载）；md 修订文本保留（"末路"不被站点 quote"陌路"反向覆盖）
+    chk('ch6含注入结尾段', $$('.para').some(function(el){ return el.textContent.indexOf('原来你一直在我身旁。') >= 0; }), true);
+    chk('ch6含修订末路文本', $$('.para').some(function(el){ return el.textContent.indexOf('神也会迎来末路') >= 0; }), true);
+    chk('ch6无站点错字残留', $$('.para').some(function(el){ return el.textContent.indexOf('神也会迎来陌路') >= 0; }), false);
+    var ch6Tags = $$('#cmTags .cm-tag').map(function(t){ return t.textContent.trim(); });
+    chk('ch6标签总数25', ch6Tags.length, 25);
+    chk('ch6含设定机制讨论标签', ch6Tags.some(function(t){ return t.indexOf('设定机制讨论') >= 0; }), true);
+    chk('ch6含神话宗教考据短名标签', ch6Tags.some(function(t){ return t.indexOf('神话宗教考据') >= 0; }), true);
+    chk('ch6含推演伏笔短名标签', ch6Tags.some(function(t){ return t.indexOf('推演伏笔/猜身世') >= 0; }), true);
+    chk('ch6含感动泪目短名标签', ch6Tags.some(function(t){ return t.indexOf('感动/泪目') >= 0; }), true);
+    // ch6 标签筛选：选"感动/泪目"后聚合视图收窄
+    var ch6TagEl = $$('#cmTags .cm-tag').filter(function(t){ return t.textContent.indexOf('感动/泪目') >= 0; })[0];
+    if(ch6TagEl){
+      ch6TagEl.click();
+      await wait(200);
+      chk('ch6标签筛选生效', $$('.cm-full-module').length < 134, true);
+      $('#cmTags .cm-tag').click();   // "全部"还原
+      await wait(200);
+      chk('ch6标签筛选还原', $$('.cm-full-module').length, 134);
+    }
+    // 切回第1章：恢复
+    $('.lp-item[data-cid="ch1"]').click();
+    await wait(600);
+    chk('ch6切回后标题恢复', $('#chapTitle').textContent, '第1章 面试');
+    chk('ch6切回后总条数恢复', $('#cmCount').textContent, '6830条');
+    chk('ch6切回后目录高亮恢复', $('.lp-item.active').getAttribute('data-cid'), 'ch1');
   }
 
   return out.join('\n');
