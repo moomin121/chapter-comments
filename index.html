@@ -359,8 +359,11 @@
     white-space:nowrap;display:inline-flex;align-items:center;gap:2px;font-weight:500;
     transition:background .14s ease, border-color .14s ease, color .14s ease;
   }
+  .cm-tag-num{color:var(--ink-49);font-family:var(--num);font-weight:400;font-size:10.5px;margin-left:2px;}
   .cm-tag:hover{background:var(--brand-weak);color:var(--brand);}
+  .cm-tag:hover .cm-tag-num{color:var(--brand);}
   .cm-tag.on{background:#fff;border-color:var(--brand);color:var(--brand);font-weight:600;}
+  .cm-tag.on .cm-tag-num{color:var(--brand);font-weight:600;}
   /* 折叠态保留 1 行高度；选中标签所在行由 syncSelectedTagInView 通过行对齐保证可见（PRD §11.2.1） */
   .cm-tags.collapsed{height:34px;max-height:34px;padding-top:6px;padding-bottom:6px;}
   /* 尾部滚动余量：最后一行标签要贴顶显示需要滚过 bottom padding，
@@ -2284,11 +2287,12 @@ window.addEventListener('app:switch-chapter', function(ev){
       var isActive = t.name === currentCommentTag;
       var displayName = COMMENT_TAG_DISPLAY[t.name] || t.name;
       var label = (t.emoji ? t.emoji + ' ' : '') + escapeHtml(displayName);
-      // 标签不显示条数（2026-10-22）：标题总数（一级+回复）与"全部"（仅一级）口径不同，
-      // 同时展示会像 bug；数字仍保留在 data-count 供调试
+      // 2026-11-16：仅"全部"标签不显示条数——标题总数（一级+回复）与"全部"（仅一级）
+      // 口径不同，同屏展示像 bug；其他标签的条数恢复显示（各章共用此渲染函数）
+      var numHtml = t.kind === 'all' ? '' : '<span class="cm-tag-num">'+t.count+'</span>';
       return '<span class="cm-tag'+(isActive?' on':'')+'" data-tag="'+escapeHtml(t.name)+'" data-count="'+t.count+'">'
         + '<span class="cm-tag-label">'+label+'</span>'
-        + '</span>';
+        + numHtml + '</span>';
     }).join('');
     $$('.cm-tag', tags).forEach(function(tag){
       tag.addEventListener('click', function(){

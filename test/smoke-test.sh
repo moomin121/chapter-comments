@@ -404,6 +404,10 @@ chk('楼中楼展开', tg.parentElement.querySelector('.cm-sub').style.display !
   chk('标签胶囊紧凑高度', getComputedStyle($('.cm-tag')).height, '20px');
   chk('标签字号与截图一致', getComputedStyle($('.cm-tag')).fontSize, '11px');
   chk('标签间距紧凑', getComputedStyle($('#cmTags')).gap, '6px');
+  // --- 标签条数口径（2026-11-16）：仅"全部"不显示条数（与标题总数口径不同防困惑），其他标签保留 ---
+  chk('全部标签无条数', $$('#cmTags .cm-tag[data-tag="全部"] .cm-tag-num').length, 0);
+  chk('其他标签保留条数', $$('#cmTags .cm-tag .cm-tag-num').length, 27);
+  chk('标签条数与data-count一致', $$('#cmTags .cm-tag').every(function(el){ var n = el.querySelector('.cm-tag-num'); return !n || n.textContent === el.getAttribute('data-count'); }), true);
   // --- §16-18 折叠态选中标签行可见（PRD §11.2.1）---
   var laughTag = $$('.cm-tag').filter(function(t){ return t.getAttribute('data-tag') === '笑死/绷不住'; })[0];
   if(laughTag){
@@ -427,14 +431,17 @@ chk('楼中楼展开', tg.parentElement.querySelector('.cm-sub').style.display !
   // 列表滚动后标签会收起；悬停应按内容完整展开（覆盖式，不撑开容器布局高度）
   $('#cmList').scrollTop = 80;
   $('#cmList').dispatchEvent(new Event('scroll'));
+  var listTopBefore = $('#cmList').getBoundingClientRect().top;
   $('#cmTags').dispatchEvent(new MouseEvent('mouseenter', {bubbles:true}));
   var tagsEl = $('#cmTags');
   var tagBox = tagsEl.getBoundingClientRect();
   var tagLabels = $$('#cmTags .cm-tag-label');
   var lastTag = tagLabels[tagLabels.length - 1];
   chk('悬停标签区完整展开', tagsEl.classList.contains('hover-open'), true);
-  // 覆盖式：cm-tags 容器自身高度仍 34px，不撑开布局（不挤压评论列表）
-  chk('悬停不撑开容器', Math.round(tagBox.height), 34);
+  // 覆盖式：悬停菜单 absolute 脱离流，不挤压评论列表。用"悬停前后 #cmList.top 不变"
+  // 的布局不变性断言（2026-11-16 加固）——原先测 rect.height===34，该读数落在
+  // max-height 34→300 过渡中途，慢帧时会测到过渡值（曾偶发 194）导致假失败
+  chk('悬停不撑开容器', Math.round($('#cmList').getBoundingClientRect().top - listTopBefore), 0);
   // 覆盖菜单 absolute 定位：在 cm-tags 容器下方，top:100%
   chk('悬停菜单absolute定位', getComputedStyle(tagsEl).position, 'absolute');
   // 末行标签在容器下方且在 max-height 300px 范围内可见（29 标签约 10 行 + padding）
