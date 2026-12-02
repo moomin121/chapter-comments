@@ -646,6 +646,42 @@
   .cm-sub .cm-item .content{font-size:13px;}
   .cm-sub .cm-item .content .to{color:var(--brand);margin-right:4px;}
 
+  /* 评论名词下划线（comment-glossary/v1）：与正文同色 + 细虚线下划线，hover/focus 增强；不改变原文字 */
+  .cm-term{
+    color:inherit;text-decoration-line:underline;text-decoration-style:dotted;text-decoration-color:rgba(20,30,41,.45);
+    text-decoration-thickness:1px;text-underline-offset:3px;cursor:help;-webkit-tap-highlight-color:transparent;
+  }
+  .cm-term:hover,.cm-term:focus-visible{text-decoration-style:solid;text-decoration-color:currentColor;text-decoration-thickness:1.5px;}
+  .cm-term:focus-visible{outline:2px solid var(--brand);outline-offset:1px;border-radius:2px;}
+
+  /* 名词知识卡片：页面级共享浮层（position:fixed 挂 body，不受抽屉 overflow 裁剪） */
+  .cm-glossary-card{
+    position:fixed;top:0;left:0;width:300px;max-width:calc(100vw - 16px);box-sizing:border-box;z-index:9999;display:none;
+    background:#fff;border:.5px solid var(--line);border-radius:10px;box-shadow:0 8px 28px rgba(20,30,41,.16);
+    padding:12px 14px;font-size:13px;line-height:1.6;color:var(--ink-92);overflow:auto;overscroll-behavior:contain;
+  }
+  .cm-glossary-card[data-open="1"]{display:block;}
+  .cm-gl-name{font-size:14px;font-weight:600;color:#141E29;}
+  .cm-gl-sub{font-size:11.5px;color:var(--ink-64);margin-top:2px;}
+  .cm-gl-alias{margin-top:4px;font-size:11.5px;color:var(--ink-64);}
+  .cm-gl-summary{margin-top:6px;}
+  .cm-gl-fig{margin:8px 0 0;}
+  .cm-gl-img{display:block;width:100%;max-height:170px;object-fit:cover;border-radius:6px;background:#F3F4F6;}
+  .cm-gl-fig figcaption{font-size:11px;color:var(--ink-64);margin-top:3px;}
+  .cm-gl-credit{font-size:10.5px;color:var(--ink-49);}
+  .cm-gl-play{
+    display:inline-flex;align-items:center;gap:4px;margin-top:8px;padding:4px 10px;border:1px solid var(--brand);border-radius:999px;
+    color:var(--brand);background:#fff;font-size:12px;cursor:pointer;
+  }
+  .cm-gl-play:hover{background:rgba(30,113,239,.06);}
+  .cm-gl-video{position:relative;margin-top:8px;padding-top:56.25%;border-radius:6px;overflow:hidden;background:#000;}
+  .cm-gl-video iframe{position:absolute;inset:0;width:100%;height:100%;border:0;}
+  .cm-gl-video-link{display:inline-block;margin-top:8px;font-size:12px;color:var(--brand);text-decoration:none;}
+  .cm-gl-sources{margin:8px 0 0;padding:8px 0 0;border-top:1px solid var(--line);list-style:none;font-size:11.5px;}
+  .cm-gl-sources li{margin-top:2px;}
+  .cm-gl-sources a{color:var(--brand);text-decoration:none;word-break:break-all;}
+  .cm-glossary-card a:hover{text-decoration:underline;}
+
   .cm-input{
     display:none;align-items:center;gap:10px;padding:12px 14px;border-top:1px solid var(--line);
     background:var(--panel);flex:0 0 auto;
@@ -896,6 +932,8 @@
 
   <!-- 浮动头像菜单（PRD §18）：所有评论头像共用一个 popover，hover 时定位到头像左下方 -->
   <div class="cm-popover cm-popover-floating" id="cmAvPopover" role="menu" aria-label="评论者菜单"></div>
+  <!-- 评论名词知识卡片（comment-glossary/v1）：页面级共享浮层，所有评论里的名词共用；hover/聚焦/点击打开 -->
+  <div id="cmGlossaryCard" class="cm-glossary-card" role="dialog" aria-label="名词解释" aria-hidden="true"></div>
   <!-- 全局 toast（PRD §18.1）：菜单点击统一占位「开发中」 -->
   <div id="cmToast" class="cm-toast" role="status" aria-live="polite"></div>
 
@@ -1189,6 +1227,8 @@ window.addEventListener('app:switch-chapter', function(ev){
       treeName: '第1章 面试',
       treeWc: 3359,
       commentDataUrl: 'comment-data.json',
+      // 评论名词知识卡片（comment-glossary/v1，可选）：按 commentKey 关联，异步单独加载，不阻塞评论首屏
+      glossaryUrl: 'comment-glossary.json',
       aiSummary: '<p>第一章的核心反馈不是单纯“好笑”，而是“癫得像现实”。读者高频把修仙设定和升学、补课、网贷、消费贷、药物提效、阶层筛选、公司/资本垄断放在一起对照，这说明第一章的讽刺方向被读者准确接住了。</p><p>高互动段落集中在开篇面试压力、绝育/变性入学条件、魂修特长生进万魂幡、贫困生器官抵押贷款、睡眠压榨、张羽和母亲的债务线。对作者来说，这些都是读者已经记住的卖点和传播点。</p><p>情绪结构偏正面：大量评论是笑、绷不住、对味、震撼、抽象；明确差评/弃读占比很低。少量争议主要围绕“现实影射是否过度”“宗门垄断/政府军队设定是否合理”“七十万债务是否够压迫”等设定逻辑。</p><p>读者在评论区主动二创能力很强，尤其会把原文句式改写成作者、学校、网贷、万魂幡口号。这类评论适合加精，因为它们能反过来强化作品梗点。</p>',
       title: CHAPTER.title,
       meta: CHAPTER.meta,
@@ -2116,6 +2156,8 @@ window.addEventListener('app:switch-chapter', function(ev){
     COMMENT_DATA_URL = CHAPTER.commentDataUrl;
     COMMENT_DATA = {source:{rowCount:0,mainCount:0,replyCount:0,orphanReplyCount:0,chapterTotalCount:0,paragraphTotalCount:0,paragraphTargetCount:0}, targetTotalCounts:{}, tagCounts:[], comments:[]};
     resetCommentDerivedState();
+    // 2b) 复位本章名词卡片：关闭浮层（停止视频），清空当前章 glossary 状态（已加载过的章从缓存复用）
+    resetGlossaryForChapter();
     // 3) 目录高亮迁移
     $$('.lp-item[data-cid]').forEach(function(el){
       el.classList.toggle('active', el.getAttribute('data-cid') === id);
@@ -2126,6 +2168,7 @@ window.addEventListener('app:switch-chapter', function(ev){
     if(list) list.scrollTop = 0;
     renderAllComments();
     loadCommentData();
+    loadGlossary();          // 名词卡片独立异步加载，不阻塞评论首屏
   }
   window.addEventListener('app:switch-chapter', function(ev){
     switchChapter(ev.detail && ev.detail.id);
@@ -2491,6 +2534,7 @@ window.addEventListener('app:switch-chapter', function(ev){
     var start = FLAT_PAGE_SIZE * nextPage;     // 50, 100, 150, ...
     var end = Math.min(flatFull.length, start + FLAT_PAGE_SIZE);
     if(start >= flatFull.length) return;       // 已全部渲染
+    closeGlossaryCard(true);                   // 追加新页（列表变化）→ 关闭名词浮层
     var idx = ensureCommentIndex();
     var htmlChunk = renderFlatPageHTML(flatFull, start, end, idx);
     var sentinel = list.querySelector('[data-flat-sentinel]');
@@ -2509,12 +2553,348 @@ window.addEventListener('app:switch-chapter', function(ev){
       flatSentinelObserver.unobserve(sentinel);
     }
   }
+  /* ============ 评论名词知识卡片（comment-glossary/v1） ============
+     数据：按章可选 CHAPTER.glossaryUrl → comment-glossary.json，异步单独加载并缓存，不阻塞评论首屏。
+     关联：record.comment_id === commentKey(c) 且 record.text === c.body（逐字）才使用，否则跳过该条标注。
+     渲染：只为 confirmed 标注 + ready 卡片的片段加 .cm-term 下划线；先按原始码点位置切分正文，
+           再对每段分别做转义/去脚注/换行，保证与无标注时输出逐字一致。
+     浮层：页面级共享一个 #cmGlossaryCard（position:fixed 挂 body），事件委托支持分页/动态加载的评论。
+     安全：释义/名称/来源全部纯文本渲染；媒体地址须 HTTPS，视频嵌入地址须命中可信播放器白名单，
+           视频只在用户点击后才创建播放器，关闭即移除（停止播放）。 */
+  var GLOSSARY = null;          // 当前章已归一化的 glossary（{entities, index}）或 null
+  var GLOSSARY_INDEX = {};      // commentKey → {text, mentions:[{start,end,surface,entity_id}]}（已过滤 confirmed+ready）
+  var GLOSSARY_READY = false;
+  var GLOSSARY_LOADING = null;
+  var GLOSSARY_CACHE = {};      // glossaryUrl → 归一化数据，切回已加载过的章节直接复用
+  var glossaryActiveTerm = null;
+  var glossaryOpenTimer = null;
+  var glossaryCloseTimer = null;
+  var glossaryRefocusTerm = null;   // Escape 关闭后回焦的名词：其 focusin 不得重开卡片
+  var GLOSSARY_OPEN_DELAY = 200;   // 悬停多久打开（ms）
+  var GLOSSARY_CLOSE_DELAY = 150;  // 离开名词/卡片后多久关闭（ms）
+  var GLOSSARY_TYPE_LABELS = {work:'作品', character:'角色', setting:'设定', ability:'招式', item:'道具', person:'人物'};
+  // 与 skill 端 TRUSTED_EMBED_HOSTS 保持一致；不在此表内的 embed_url 视为不可内嵌，只展示来源链接
+  var GLOSSARY_EMBED_RULES = [
+    ['player.bilibili.com', '/player.html'],
+    ['www.youtube.com', '/embed/'],
+    ['www.youtube-nocookie.com', '/embed/'],
+    ['player.vimeo.com', '/video/']
+  ];
+  function glossarySafeUrl(u){
+    if(typeof u !== 'string' || !u) return false;
+    try{
+      var p = new URL(u);
+      return p.protocol === 'https:' && !!p.hostname && !p.username && !p.password;
+    }catch(err){ return false; }
+  }
+  function glossaryTrustedEmbed(u){
+    if(!glossarySafeUrl(u)) return null;
+    var p = new URL(u);
+    for(var i = 0; i < GLOSSARY_EMBED_RULES.length; i++){
+      if(p.hostname === GLOSSARY_EMBED_RULES[i][0] && p.pathname.indexOf(GLOSSARY_EMBED_RULES[i][1]) === 0) return GLOSSARY_EMBED_RULES[i][0];
+    }
+    return null;
+  }
+  /* 归一化：校验 schema、按 code point 自检偏移、只保留 confirmed+ready 的标注，建 comment_id 索引。非法返回 null。 */
+  function normalizeGlossary(data){
+    if(!data || data.schema !== 'comment-glossary/v1' || !Array.isArray(data.records) || !Array.isArray(data.entities)) return null;
+    var entities = {};
+    data.entities.forEach(function(e){ if(e && e.id) entities[e.id] = e; });
+    var index = {};
+    var termCount = 0;
+    data.records.forEach(function(r){
+      if(!r || typeof r.comment_id !== 'string' || typeof r.text !== 'string' || !Array.isArray(r.mentions)) return;
+      if(r.status === 'failed' || r.status === 'unprocessed') return;
+      var cps = Array.from(r.text);
+      var kept = [], lastEnd = 0;
+      r.mentions.slice().sort(function(a, b){ return a.start - b.start; }).forEach(function(m){
+        if(!m || m.status !== 'confirmed') return;
+        var e = entities[m.entity_id];
+        if(!e || e.status !== 'ready') return;
+        var s = +m.start, en = +m.end;
+        if(!(s >= 0) || !(en > s) || en > cps.length || s < lastEnd) return;       // 越界 / 重叠保护
+        if(cps.slice(s, en).join('') !== m.surface) return;                          // 偏移与正文不一致 → 丢弃该标注
+        lastEnd = en;
+        kept.push({start: s, end: en, surface: m.surface, entity_id: m.entity_id});
+      });
+      if(kept.length){ index[r.comment_id] = {text: r.text, mentions: kept}; termCount += kept.length; }
+    });
+    return {schema: data.schema, run_id: data.run_id || '', entities: entities, index: index,
+            stats: {records: data.records.length, entities: data.entities.length, commentsWithTerms: Object.keys(index).length, terms: termCount}};
+  }
+  function applyGlossary(g){
+    GLOSSARY = g; GLOSSARY_INDEX = g ? g.index : {}; GLOSSARY_READY = true; GLOSSARY_LOADING = null;
+    window.__glossaryReady = true;                 // __glossaryError 由 reset / 成功 / 失败三处各自维护，这里不清
+    window.__glossaryStats = g ? g.stats : null;
+    rerenderForGlossary();
+  }
+  function resetGlossaryForChapter(){
+    GLOSSARY = null; GLOSSARY_INDEX = {}; GLOSSARY_READY = false; GLOSSARY_LOADING = null;
+    window.__glossaryReady = false; window.__glossaryError = null; window.__glossaryStats = null;
+    closeGlossaryCard(true);
+  }
+  /* 当前章的 glossaryUrl：首屏 CHAPTER 是原始对象（无 glossaryUrl），从 CHAPTERS 注册表取；切章后 CHAPTER 即注册项 */
+  function currentGlossaryUrl(){
+    if(CHAPTER && CHAPTER.glossaryUrl) return CHAPTER.glossaryUrl;
+    var reg = CHAPTERS[CURRENT_CHAPTER_ID];
+    return reg ? reg.glossaryUrl : null;
+  }
+  function loadGlossary(){
+    var url = currentGlossaryUrl();
+    if(!url){ window.__glossaryError = null; applyGlossary(null); return Promise.resolve(null); }
+    if(GLOSSARY_LOADING) return GLOSSARY_LOADING;
+    if(GLOSSARY_READY) return Promise.resolve(GLOSSARY);
+    if(GLOSSARY_CACHE[url]){ applyGlossary(GLOSSARY_CACHE[url]); return Promise.resolve(GLOSSARY); }
+    GLOSSARY_LOADING = fetch(url, {cache: 'default'})
+      .then(function(res){ if(!res.ok) throw new Error('HTTP ' + res.status); return res.json(); })
+      .then(function(data){
+        var g = normalizeGlossary(data);
+        if(!g) throw new Error('invalid comment-glossary data');
+        GLOSSARY_CACHE[url] = g;
+        if(currentGlossaryUrl() !== url) return null;     // 加载期间已切章：丢弃，不污染新章
+        window.__glossaryError = null;
+        applyGlossary(g);
+        return g;
+      })
+      .catch(function(err){
+        // 数据缺失/损坏：静默降级为纯文字评论，页面照常可用
+        if(currentGlossaryUrl() === url){ window.__glossaryError = err.message || String(err); applyGlossary(null); }
+        return null;
+      });
+    return GLOSSARY_LOADING;
+  }
+  /* glossary 到达后重绘当前视图，让已渲染的评论补上下划线；保持滚动位置与 flat 分页进度 */
+  function rerenderForGlossary(){
+    if(!COMMENT_DATA_READY) return;                       // 评论尚未到达：评论渲染时自然用上已加载的 glossary
+    if(!document.body.classList.contains('comment-mode')) return;
+    var list = $('#cmList');
+    var st = list ? list.scrollTop : 0;
+    var pages = flatPageIndex;
+    closeGlossaryCard(true);
+    var drawer = $('#cmDrawer');
+    if(drawer && drawer.classList.contains('parasec') && currentParagraphIdx !== null){
+      renderTargetComments(currentParagraphIdx);
+    }else{
+      renderAllComments();
+      for(var i = 0; i < pages; i++) loadMoreFlat();     // 追回到原来的分页深度
+    }
+    if(list) list.scrollTop = st;
+  }
+  function glossaryMentionsFor(c){
+    if(!GLOSSARY_READY || !GLOSSARY) return null;
+    var rec = GLOSSARY_INDEX[commentKey(c)];
+    if(!rec || rec.text !== (c.body || '')) return null; // 正文不一致 → 跳过该条标注，评论照常显示
+    return rec.mentions;
+  }
+  // 冒烟测试钩子（与 window.__commentDataReady 同一做法）：只读探针，验证「坏数据被丢弃 / 正文不一致跳过」
+  window.__glossaryNormalize = normalizeGlossary;
+  window.__glossaryMentionsFor = glossaryMentionsFor;
+  function commentBodySegmentHtml(s){
+    s = escapeHtml(s);
+    s = s.replace(/\[fn=\d+\]/g, '');
+    return s.replace(/\\n/g, '<br>').replace(/\n/g, '<br>');
+  }
   /* 评论正文（安全渲染：真实数据必须转义；字面量 \n 与真实换行都转为 <br>；
-     [fn=N] 为起点评论脚注标记（PRD §A：完全移除），渲染层清洗，原始数据保留） */
+     [fn=N] 为起点评论脚注标记（PRD §A：完全移除），渲染层清洗，原始数据保留）
+     有名词标注时按原始码点位置切分，confirmed+ready 片段包成 .cm-term；Array.from 保证 emoji 不错位 */
   function commentBodyHtml(c){
-    var body = escapeHtml(c.body || '');
-    body = body.replace(/\[fn=\d+\]/g, '');
-    return body.replace(/\\n/g, '<br>').replace(/\n/g, '<br>');
+    var raw = c.body || '';
+    var mentions = glossaryMentionsFor(c);
+    if(!mentions || !mentions.length) return commentBodySegmentHtml(raw);
+    var cps = Array.from(raw);
+    var html = '', pos = 0;
+    for(var i = 0; i < mentions.length; i++){
+      var m = mentions[i];
+      if(m.start < pos || m.end > cps.length || m.end <= m.start) continue;
+      html += commentBodySegmentHtml(cps.slice(pos, m.start).join(''));
+      html += '<span class="cm-term" data-entity="' + escapeHtml(m.entity_id) + '" tabindex="0" role="button" aria-label="'
+            + escapeHtml(m.surface + '（名词解释）') + '">' + commentBodySegmentHtml(cps.slice(m.start, m.end).join('')) + '</span>';
+      pos = m.end;
+    }
+    html += commentBodySegmentHtml(cps.slice(pos).join(''));
+    return html;
+  }
+  /* ---- 浮层 ---- */
+  function isGlossaryOpen(){ var card = $('#cmGlossaryCard'); return !!(card && card.getAttribute('data-open') === '1'); }
+  function renderGlossaryCardContent(card, ent){
+    // 全部用 textContent / DOM API 构造；绝不把外部 HTML 直接插入
+    card.innerHTML = '';
+    var name = document.createElement('div'); name.className = 'cm-gl-name'; name.textContent = ent.name || '';
+    card.appendChild(name);
+    var parts = [];
+    if(GLOSSARY_TYPE_LABELS[ent.type]) parts.push(GLOSSARY_TYPE_LABELS[ent.type]);
+    if(ent.work) parts.push(ent.work);
+    if(parts.length){ var sub = document.createElement('div'); sub.className = 'cm-gl-sub'; sub.textContent = parts.join(' · '); card.appendChild(sub); }
+    var aliases = (Array.isArray(ent.aliases) ? ent.aliases : []).filter(function(a){ return typeof a === 'string' && a && a !== ent.name; });
+    if(aliases.length){ var al = document.createElement('div'); al.className = 'cm-gl-alias'; al.textContent = '别称：' + aliases.join('、'); card.appendChild(al); }
+    var sum = document.createElement('div'); sum.className = 'cm-gl-summary'; sum.textContent = ent.summary || ''; card.appendChild(sum);
+    var media = Array.isArray(ent.media) ? ent.media : [];
+    var img = null, vid = null;
+    media.forEach(function(m){ if(!m || typeof m !== 'object') return; if(m.kind === 'image' && !img) img = m; if(m.kind === 'video' && !vid) vid = m; });
+    if(img && glossarySafeUrl(img.url)){
+      var fig = document.createElement('figure'); fig.className = 'cm-gl-fig';
+      var im = document.createElement('img'); im.className = 'cm-gl-img'; im.alt = img.caption || ent.name || ''; im.loading = 'lazy'; im.referrerPolicy = 'no-referrer';
+      im.addEventListener('error', function(){ if(fig.parentNode) fig.parentNode.removeChild(fig); });   // 图片失效不影响文字
+      im.src = img.url;
+      fig.appendChild(im);
+      if(img.caption){ var cap = document.createElement('figcaption'); cap.textContent = img.caption; fig.appendChild(cap); }
+      if(img.credit){ var cr = document.createElement('div'); cr.className = 'cm-gl-credit'; cr.textContent = img.credit; fig.appendChild(cr); }
+      card.appendChild(fig);
+    }
+    if(vid && typeof vid === 'object'){
+      // 只有 embeddable + verified + 可信播放器白名单 才提供播放入口；否则仅来源链接，不创建播放器
+      if(vid.embeddable === true && vid.verified === true && glossaryTrustedEmbed(vid.embed_url)){
+        var btn = document.createElement('button'); btn.type = 'button'; btn.className = 'cm-gl-play'; btn.textContent = '▶ 播放视频';
+        btn.addEventListener('click', function(ev){ ev.stopPropagation(); mountGlossaryVideo(card, vid); });
+        card.appendChild(btn);
+      }
+      if(glossarySafeUrl(vid.source_page)){
+        var vl = document.createElement('a'); vl.className = 'cm-gl-video-link'; vl.href = vid.source_page; vl.target = '_blank'; vl.rel = 'noopener noreferrer';
+        vl.textContent = (vid.embeddable === true ? '视频来源：' : '视频（不支持内嵌）：') + (vid.title || vid.source_page);
+        card.appendChild(vl);
+      }
+    }
+    var sources = Array.isArray(ent.sources) ? ent.sources : [];
+    var ul = document.createElement('ul'); ul.className = 'cm-gl-sources';
+    sources.forEach(function(s){
+      if(!s || !glossarySafeUrl(s.url)) return;
+      var li = document.createElement('li'); var a = document.createElement('a'); a.href = s.url; a.target = '_blank'; a.rel = 'noopener noreferrer';
+      a.textContent = s.title || s.url; li.appendChild(a); ul.appendChild(li);
+    });
+    if(ul.childNodes.length) card.appendChild(ul);
+  }
+  function mountGlossaryVideo(card, vid){
+    if(card.__glossaryVideo) return;                      // 已创建过
+    if(!(vid.embeddable === true && vid.verified === true && glossaryTrustedEmbed(vid.embed_url))) return;
+    var host = document.createElement('div'); host.className = 'cm-gl-video';
+    var ifr = document.createElement('iframe');
+    ifr.src = vid.embed_url; ifr.title = vid.title || '视频'; ifr.setAttribute('frameborder', '0');
+    ifr.setAttribute('allow', 'autoplay; encrypted-media; picture-in-picture; fullscreen'); ifr.setAttribute('allowfullscreen', '');
+    host.appendChild(ifr);
+    card.__glossaryVideo = host;
+    var btn = card.querySelector('.cm-gl-play');
+    if(btn) btn.parentNode.replaceChild(host, btn);
+    else{ var anchor = card.querySelector('.cm-gl-video-link, .cm-gl-sources'); if(anchor) card.insertBefore(host, anchor); else card.appendChild(host); }
+    positionGlossaryCard(card, glossaryActiveTerm);      // 高度变化后重新定位
+  }
+  /* 卡片优先出现在词语下方，空间不足时翻到上方；整体限制在视口内 */
+  function positionGlossaryCard(card, term){
+    if(!term || !term.isConnected){ doCloseGlossaryCard(); return; }
+    var r = term.getBoundingClientRect();
+    var margin = 8, gap = 8;
+    var vw = window.innerWidth, vh = window.innerHeight;
+    card.style.visibility = 'hidden'; card.style.left = '0px'; card.style.top = '0px';
+    card.style.maxHeight = Math.min(420, vh - margin * 2) + 'px';
+    var w = card.offsetWidth, h = card.offsetHeight;
+    var left = Math.round(Math.min(Math.max(margin, r.left), vw - w - margin));
+    var spaceBelow = vh - r.bottom - gap - margin, spaceAbove = r.top - gap - margin;
+    var top = r.bottom + gap;
+    if(h > spaceBelow && spaceAbove > spaceBelow) top = r.top - gap - h;      // 下方放不下且上方更宽敞 → 翻转
+    var maxTop = vh - h - margin;
+    top = Math.round(maxTop < margin ? margin : Math.min(Math.max(margin, top), maxTop));
+    card.style.left = left + 'px'; card.style.top = top + 'px'; card.style.visibility = '';
+  }
+  function openGlossaryCard(term){
+    if(glossaryOpenTimer){ clearTimeout(glossaryOpenTimer); glossaryOpenTimer = null; }
+    if(glossaryCloseTimer){ clearTimeout(glossaryCloseTimer); glossaryCloseTimer = null; }
+    var ent = GLOSSARY && GLOSSARY.entities && GLOSSARY.entities[term.getAttribute('data-entity')];
+    var card = $('#cmGlossaryCard');
+    if(!ent || !card) return;
+    glossaryActiveTerm = term;
+    renderGlossaryCardContent(card, ent);
+    card.setAttribute('data-open', '1'); card.setAttribute('aria-hidden', 'false');
+    positionGlossaryCard(card, term);
+  }
+  function doCloseGlossaryCard(){
+    var card = $('#cmGlossaryCard');
+    if(!card) return;
+    card.removeAttribute('data-open'); card.setAttribute('aria-hidden', 'true');
+    card.innerHTML = '';                                 // 移除 iframe → 视频随之停止
+    card.__glossaryVideo = null;
+    glossaryActiveTerm = null;
+  }
+  /* immediate=true 立即关闭（切章/重绘/滚动/Escape/点外部）；否则延迟 150ms，给鼠标从词语移入卡片留时间 */
+  function closeGlossaryCard(immediate){
+    if(glossaryOpenTimer){ clearTimeout(glossaryOpenTimer); glossaryOpenTimer = null; }
+    if(immediate){
+      if(glossaryCloseTimer){ clearTimeout(glossaryCloseTimer); glossaryCloseTimer = null; }
+      doCloseGlossaryCard();
+      return;
+    }
+    if(glossaryCloseTimer) return;
+    glossaryCloseTimer = setTimeout(function(){ glossaryCloseTimer = null; doCloseGlossaryCard(); }, GLOSSARY_CLOSE_DELAY);
+  }
+  function scheduleGlossaryOpen(term){
+    if(glossaryCloseTimer){ clearTimeout(glossaryCloseTimer); glossaryCloseTimer = null; }
+    if(isGlossaryOpen() && glossaryActiveTerm === term) return;
+    if(glossaryOpenTimer) return;
+    glossaryOpenTimer = setTimeout(function(){
+      glossaryOpenTimer = null;
+      if(term.isConnected) openGlossaryCard(term);
+    }, GLOSSARY_OPEN_DELAY);
+  }
+  function bindGlossaryEvents(){
+    var card = $('#cmGlossaryCard');
+    if(!card || card.dataset.bound === '1') return;
+    card.dataset.bound = '1';
+    // 事件委托：对分页 / 楼中楼展开等后插入的 .cm-term 同样生效
+    document.addEventListener('mouseover', function(ev){
+      var t = ev.target.closest && ev.target.closest('.cm-term');
+      if(!t) return;
+      if(ev.relatedTarget && t.contains(ev.relatedTarget)) return;    // 名词内部移动不重复触发
+      scheduleGlossaryOpen(t);
+    });
+    document.addEventListener('mouseout', function(ev){
+      var t = ev.target.closest && ev.target.closest('.cm-term');
+      if(!t) return;
+      var to = ev.relatedTarget;
+      if(to && (t.contains(to) || (to.closest && to.closest('#cmGlossaryCard')))) return;   // 进入卡片 → 保持打开
+      closeGlossaryCard(false);
+    });
+    document.addEventListener('focusin', function(ev){
+      var t = ev.target.closest && ev.target.closest('.cm-term');
+      if(!t || t === glossaryRefocusTerm) return;                         // Escape 后回焦名词不重开
+      openGlossaryCard(t);                                       // 键盘聚焦即可打开
+    });
+    document.addEventListener('focusout', function(ev){
+      var t = ev.target.closest && ev.target.closest('.cm-term');
+      if(!t) return;
+      var to = ev.relatedTarget;
+      if(to && to.closest && to.closest('#cmGlossaryCard')) return;
+      closeGlossaryCard(false);
+    });
+    // capture 阶段：名词点击先于评论项自身的 click 处理；手机点名词打开、再点关闭；点卡片外部关闭
+    document.addEventListener('click', function(ev){
+      var t = ev.target.closest && ev.target.closest('.cm-term');
+      if(t){
+        ev.preventDefault(); ev.stopPropagation();
+        if(isGlossaryOpen() && glossaryActiveTerm === t) closeGlossaryCard(true); else openGlossaryCard(t);
+        return;
+      }
+      if(ev.target.closest && ev.target.closest('#cmGlossaryCard')) return;   // 卡片内操作链接/播放不关闭
+      closeGlossaryCard(true);
+    }, true);
+    card.addEventListener('mouseenter', function(){
+      if(glossaryCloseTimer){ clearTimeout(glossaryCloseTimer); glossaryCloseTimer = null; }
+      if(glossaryOpenTimer){ clearTimeout(glossaryOpenTimer); glossaryOpenTimer = null; }
+    });
+    card.addEventListener('mouseleave', function(){ closeGlossaryCard(false); });
+    document.addEventListener('keydown', function(ev){
+      if((ev.key === 'Escape' || ev.keyCode === 27) && isGlossaryOpen()){
+        ev.preventDefault();
+        var t = glossaryActiveTerm;
+        closeGlossaryCard(true);
+        if(t && t.isConnected){
+          glossaryRefocusTerm = t;                                    // 回焦会触发 focusin，跳过一次避免重开
+          t.focus();                                                  // 焦点还给名词，键盘用户不丢位置
+          setTimeout(function(){ if(glossaryRefocusTerm === t) glossaryRefocusTerm = null; }, 0);
+        }
+      }
+    });
+    window.addEventListener('resize', function(){ closeGlossaryCard(true); });
+    // 滚动评论区域 → 关闭（浮层 fixed 定位不会跟随滚动）
+    var list = $('#cmList');
+    if(list) list.addEventListener('scroll', function(){ closeGlossaryCard(true); }, {passive: true});
   }
   function renderCommentsLoading(){
     renderCommentTags();
@@ -2970,6 +3350,7 @@ window.addEventListener('app:switch-chapter', function(ev){
   function renderTargetComments(targetId){
     var list = $('#cmList');
     var context = $('#cmContext');
+    closeGlossaryCard(true);   // 重建评论列表 → 关闭名词浮层（停止视频）
     if(!COMMENT_DATA_READY){
       if(COMMENT_DATA_ERROR) renderCommentsError(); else renderCommentsLoading();
       return;
@@ -3014,6 +3395,7 @@ window.addEventListener('app:switch-chapter', function(ev){
     var list = $('#cmList');
     var context = $('#cmContext');
     var drawer = $('#cmDrawer');
+    closeGlossaryCard(true);   // 重建评论列表 → 关闭名词浮层（停止视频）
     if(drawer) drawer.classList.remove('parasec');
     if(context) context.innerHTML = '';
     currentParagraphIdx = null;
@@ -3237,6 +3619,7 @@ window.addEventListener('app:switch-chapter', function(ev){
       // 默认全部 tab
       switchCmTab('all');
       loadCommentData();
+      loadGlossary();        // 名词卡片独立异步加载，不阻塞评论首屏
     } else {
       // 关闭后清掉高亮
       $$('.para').forEach(function(el){ el.classList.remove('active'); });
@@ -3506,6 +3889,7 @@ window.addEventListener('app:switch-chapter', function(ev){
       });
     }
   }
+  bindGlossaryEvents();     // 名词知识卡片：事件委托（hover/焦点/点击/Escape/滚动关闭）
   bindGlobalMenuEvents();
 
   if(document.readyState==='loading'){

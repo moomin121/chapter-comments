@@ -1,0 +1,2147 @@
+{
+ "schema": "comment-glossary/v1",
+ "run_id": "没钱修什么仙-第1章-面试/glossary-v1",
+ "id_scheme": "chapter-comments/commentKey/v1",
+ "generated_at": "2026-12-02T06:05:44Z",
+ "source": {
+  "kind": "site_comment_data",
+  "file": "/Users/moomin/WorkBuddy/编辑器/chapter-comments/comment-data.json",
+  "tag": "明确提及其他书籍/作者/其他领域的作品如游戏影视",
+  "file_name": "谁让他修仙的第1章评论_作者视角打标.csv",
+  "main_count": 4465,
+  "text_source": "site_comment_data"
+ },
+ "entities": [
+  {
+   "id": "work-cyberpunk2077",
+   "name": "赛博朋克2077",
+   "type": "work",
+   "work": "CD Projekt RED · 开放世界角色扮演游戏",
+   "summary": "CD Projekt RED 开发的开放世界角色扮演游戏（2020 年），舞台是「夜之城」：高科技、低生活，义体改造、巨型企业和贫富悬殊是日常标志。评论里的「修仙朋克2077」「赛博修仙2077」都是拿它来打趣本书。",
+   "status": "ready",
+   "aliases": [
+    "赛博朋克2077",
+    "赛博朋克 2077",
+    "2077",
+    "2077赛博朋克",
+    "修仙朋克2077",
+    "赛博太极界20777",
+    "美丽国2077",
+    "赛博修真2077",
+    "赛博修仙2077"
+   ],
+   "sources": [
+    {
+     "title": "Cyberpunk 2077（Wikipedia）",
+     "url": "https://en.wikipedia.org/wiki/Cyberpunk_2077"
+    }
+   ],
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://upload.wikimedia.org/wikipedia/en/9/9f/Cyberpunk_2077_box_art.jpg",
+     "source_page": "https://en.wikipedia.org/wiki/Cyberpunk_2077",
+     "caption": "游戏封面图",
+     "credit": "封面来自 Wikipedia（非自由使用，仅作识别）"
+    }
+   ],
+   "verified_at": "2026-12-02"
+  },
+  {
+   "id": "work-heishenhua",
+   "name": "黑神话：悟空",
+   "type": "work",
+   "work": "游戏科学 · 单机动作角色扮演游戏",
+   "summary": "游戏科学开发的单机动作角色扮演游戏，2024 年 8 月 20 日发售，以《西游记》为背景，玩家扮演「天命人」重走西游；是首款国产 3A 大作，读者戏称「黑吗喽」「黑猴」。",
+   "status": "ready",
+   "aliases": [
+    "黑神话：悟空",
+    "黑神话悟空",
+    "黑神话",
+    "黑吗喽",
+    "黑猴",
+    "黑悟空",
+    "黑神话吗喽"
+   ],
+   "sources": [
+    {
+     "title": "Black Myth: Wukong（Wikipedia）",
+     "url": "https://en.wikipedia.org/wiki/Black_Myth:_Wukong"
+    },
+    {
+     "title": "吊了数天胃口后，国产新作《黑神话：悟空》公布首段演示（GameRes）",
+     "url": "https://www.gameres.com/873042.html"
+    },
+    {
+     "title": "游戏科学新作《黑神话：悟空》13分钟实机演示（哔哩哔哩官方账号）",
+     "url": "https://www.bilibili.com/video/BV1x54y1e7zf"
+    }
+   ],
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://upload.wikimedia.org/wikipedia/en/a/a6/Black_Myth_Wukong_cover_art.jpg",
+     "source_page": "https://en.wikipedia.org/wiki/Black_Myth:_Wukong",
+     "caption": "游戏封面图",
+     "credit": "封面来自 Wikipedia（非自由使用，仅作识别）"
+    },
+    {
+     "kind": "video",
+     "platform": "bilibili",
+     "embeddable": true,
+     "verified": true,
+     "verified_at": "2026-12-02",
+     "source_page": "https://www.bilibili.com/video/BV1x54y1e7zf",
+     "embed_url": "https://player.bilibili.com/player.html?bvid=BV1x54y1e7zf&autoplay=0&danmaku=0",
+     "poster": "https://i1.hdslb.com/bfs/archive/a9c4c95cc2b115d772928a1ece5296a3681ad7be.jpg",
+     "title": "游戏科学新作《黑神话：悟空》13分钟实机演示（官方）"
+    }
+   ],
+   "verified_at": "2026-12-02"
+  },
+  {
+   "id": "work-daoguiwutuobang",
+   "name": "道诡乌托邦",
+   "type": "work",
+   "work": "网络戏称（狐尾的笔作品合称）",
+   "summary": "读者把狐尾的笔两本书名《道诡异仙》和《故障乌托邦》拼在一起的戏称，形容本书既有道诡的「癫」、又有故障乌托邦那种赛博压抑。",
+   "status": "ready",
+   "aliases": [
+    "道诡乌托邦"
+   ],
+   "sources": [
+    {
+     "title": "道诡异仙（百度百科）",
+     "url": "https://baike.baidu.com/item/%E9%81%93%E8%AF%A1%E5%BC%82%E4%BB%99/60978835"
+    },
+    {
+     "title": "故障乌托邦（百度百科）",
+     "url": "https://baike.baidu.com/item/%E6%95%85%E9%9A%9C%E4%B9%8C%E6%89%98%E9%82%A6/63930094"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-02"
+  },
+  {
+   "id": "work-guzhangwutuobang",
+   "name": "故障乌托邦",
+   "type": "work",
+   "work": "狐尾的笔 · 起点中文网",
+   "summary": "狐尾的笔创作的赛博朋克小说（2023 年 12 月起在起点连载）：舞台是一千多年后被资本彻底异化的未来，主角孙杰克在坠落的空间站里醒来、失去五年记忆，货币叫「@」、人名形如「宋6PUS」。",
+   "status": "ready",
+   "aliases": [
+    "故障乌托邦"
+   ],
+   "sources": [
+    {
+     "title": "故障乌托邦（百度百科）",
+     "url": "https://baike.baidu.com/item/%E6%95%85%E9%9A%9C%E4%B9%8C%E6%89%98%E9%82%A6/63930094"
+    },
+    {
+     "title": "狐尾的笔《故障乌托邦》：另辟蹊径的赛博朋克（中国作家网）",
+     "url": "https://www.chinawriter.com.cn/n1/2024/0611/c404027-40254135.html"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-02"
+  },
+  {
+   "id": "setting-jiulong",
+   "name": "九龙拉棺",
+   "type": "setting",
+   "work": "遮天（辰东）",
+   "summary": "辰东小说《遮天》（2010–2013）的开篇名场面：冰冷黑暗的宇宙深处，九具庞大的龙尸拉着一口青铜古棺横渡星空，主角叶凡等人因此被卷入修真世界。「九酮拉棺」是评论里的谐音写法。",
+   "status": "ready",
+   "aliases": [
+    "九龙拉棺",
+    "九酮拉棺"
+   ],
+   "sources": [
+    {
+     "title": "遮天1·九龙拉棺（百度百科）",
+     "url": "https://baike.baidu.com/item/%E4%B9%9D%E9%BE%99%E6%8B%89%E6%A3%BA-%E9%81%AE%E5%A4%A9-1/12124704"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-02"
+  },
+  {
+   "id": "work-shulishouce",
+   "name": "术师手册",
+   "type": "work",
+   "work": "听日 · 起点中文网",
+   "summary": "听日创作的轻小说（2021–2023，起点），正式书名《术师手册》，读者常写成《术士手册》。背景是 1668 年的蒸汽都市，主角开篇自述「我所在的城市被评为全国治安最好的地区……因为我落网了」，以精彩的简介著称。",
+   "status": "ready",
+   "aliases": [
+    "术师手册",
+    "术士手册"
+   ],
+   "sources": [
+    {
+     "title": "术师手册（起点中文网）",
+     "url": "https://www.qidian.com/book/1025990049/"
+    },
+    {
+     "title": "《术师手册》的完本报告（听日）",
+     "url": "https://m.qidian.com/chapter/1025990049/754680974/"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-02"
+  },
+  {
+   "id": "character-wangyanbing",
+   "name": "王艳兵",
+   "type": "character",
+   "work": "我是特种兵之利刃出鞘",
+   "summary": "2012 年军旅剧《我是特种兵之利刃出鞘》的角色。第 8 集旁白「王艳兵这才意识到，王牌连队和普通连队的区别……深深的失落席卷了他」在 2024 年成为网络热梗，用来形容落差。",
+   "status": "ready",
+   "aliases": [
+    "王艳兵"
+   ],
+   "sources": [
+    {
+     "title": "王艳兵这才意识到（梗百科）",
+     "url": "https://www.baike.com/wikiid/7420998348205031459"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-02"
+  },
+  {
+   "id": "character-aa",
+   "name": "AA",
+   "type": "character",
+   "work": "故障乌托邦",
+   "summary": "《故障乌托邦》中的求职者，生育工厂出身、工学硕士，刚成年就切除了子宫——「没有生理期，不影响工作」，是书中「为了工作什么都切」的名场面。",
+   "status": "ready",
+   "aliases": [
+    "AA"
+   ],
+   "sources": [
+    {
+     "title": "AA 角色介绍（QQ阅读）",
+     "url": "https://book.qq.com/char-baike/3dyr9wrwzwsee"
+    },
+    {
+     "title": "故障乌托邦（百度百科）",
+     "url": "https://baike.baidu.com/item/%E6%95%85%E9%9A%9C%E4%B9%8C%E6%89%98%E9%82%A6/63930094"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-02"
+  },
+  {
+   "id": "work-edgerunners",
+   "name": "赛博朋克：边缘行者",
+   "type": "work",
+   "work": "Trigger · 动画剧集（Netflix，2022）",
+   "summary": "Trigger 制作的动画剧集（2022，Netflix），以《赛博朋克 2077》的夜之城为舞台，讲底层少年大卫·马丁内斯植入义体后卷入雇佣兵生活。",
+   "status": "ready",
+   "aliases": [
+    "赛博朋克：边缘行者",
+    "赛博朋克2077边缘行者",
+    "2077动漫"
+   ],
+   "sources": [
+    {
+     "title": "Cyberpunk: Edgerunners（Wikipedia）",
+     "url": "https://en.wikipedia.org/wiki/Cyberpunk:_Edgerunners"
+    }
+   ],
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://upload.wikimedia.org/wikipedia/en/a/a1/Cyberpunk_Edgerunners_poster.jpg",
+     "source_page": "https://en.wikipedia.org/wiki/Cyberpunk:_Edgerunners",
+     "caption": "动画海报",
+     "credit": "海报来自 Wikipedia（非自由使用，仅作识别）"
+    }
+   ],
+   "verified_at": "2026-12-02"
+  },
+  {
+   "id": "person-huwei",
+   "name": "狐尾的笔",
+   "type": "person",
+   "work": "网络作家（阅文集团白金作家）",
+   "summary": "阅文集团白金作家，本名胡炜，代表作《道诡异仙》《故障乌托邦》《旧域怪诞》，以「癫狂叙事」著称，读者常简称「狐尾」。",
+   "status": "ready",
+   "aliases": [
+    "狐尾的笔",
+    "狐尾",
+    "狐尾佬"
+   ],
+   "sources": [
+    {
+     "title": "狐尾的笔（百度百科）",
+     "url": "https://baike.baidu.com/item/%E7%8B%90%E5%B0%BE%E7%9A%84%E7%AC%94/62275440"
+    },
+    {
+     "title": "做过游戏代练、当过验光师，网文作家「狐尾的笔」（正观新闻）",
+     "url": "https://wap.zhengguannews.cn/news/353274"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-02"
+  },
+  {
+   "id": "character-davidmom",
+   "name": "大卫的妈妈（格洛丽亚）",
+   "type": "character",
+   "work": "赛博朋克：边缘行者",
+   "summary": "《赛博朋克：边缘行者》主角大卫·马丁内斯的母亲格洛丽亚，急诊护理人员，独自打工供孩子上贵族学校，是剧中「赛博朋克式母亲」的代表。",
+   "status": "ready",
+   "aliases": [
+    "大卫妈妈"
+   ],
+   "sources": [
+    {
+     "title": "Cyberpunk: Edgerunners（Wikipedia）",
+     "url": "https://en.wikipedia.org/wiki/Cyberpunk:_Edgerunners"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-02"
+  },
+  {
+   "id": "person-gunkai",
+   "name": "滚开",
+   "type": "person",
+   "work": "网络作家（起点中文网）",
+   "summary": "起点中文网签约作家，代表作《十方武圣》《隐秘死角》《绝境黑夜》，风格黑暗诡异与沙雕并存。",
+   "status": "ready",
+   "aliases": [
+    "滚开"
+   ],
+   "sources": [
+    {
+     "title": "十方武圣（起点中文网，作者滚开）",
+     "url": "https://www.qidian.com/book/1024088056/"
+    },
+    {
+     "title": "滚开（起点作家主页）",
+     "url": "https://www.qidian.com/author/2660272/"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-02"
+  },
+  {
+   "id": "work-doom",
+   "name": "DOOM",
+   "type": "work",
+   "work": "id Software · 第一人称射击游戏（1993）",
+   "summary": "id Software 1993 年推出的第一人称射击游戏，主角 Doomguy 因为宠物兔黛西被恶魔杀死而杀穿地狱；评论里「恶魔杀了他养的兔子」说的就是这段设定。",
+   "status": "ready",
+   "aliases": [
+    "DOOM",
+    "Doom",
+    "doom"
+   ],
+   "sources": [
+    {
+     "title": "Doom (1993 video game)（Wikipedia）",
+     "url": "https://en.wikipedia.org/wiki/Doom_(1993_video_game)"
+    }
+   ],
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://upload.wikimedia.org/wikipedia/en/5/57/Doom_cover_art.jpg",
+     "source_page": "https://en.wikipedia.org/wiki/Doom_(1993_video_game)",
+     "caption": "游戏封面图",
+     "credit": "封面来自 Wikipedia（非自由使用，仅作识别）"
+    }
+   ],
+   "verified_at": "2026-12-02"
+  },
+  {
+   "id": "setting-cyberpunk",
+   "name": "赛博朋克（科幻流派）",
+   "type": "setting",
+   "work": "科幻流派",
+   "summary": "Cyberpunk，科幻流派：「高科技、低生活」，义体改造、巨型企业垄断、贫富悬殊与霓虹都市是标志，《赛博朋克 2077》《故障乌托邦》都属此类。",
+   "status": "ready",
+   "aliases": [
+    "赛博朋克",
+    "賽博朋克"
+   ],
+   "sources": [
+    {
+     "title": "赛博朋克（维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/%E8%B5%9B%E5%8D%9A%E6%9C%8B%E5%85%8B"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-02"
+  },
+  {
+   "id": "work-daoguiyixian",
+   "name": "道诡异仙",
+   "type": "work",
+   "work": "狐尾的笔 · 起点中文网",
+   "summary": "狐尾的笔创作的玄幻小说（2021–2023，起点）：主角李火旺在诡异的修仙世界与现代精神病院之间反复穿梭、分不清哪边才是真实，以中式民俗加克苏鲁式怪诞和「癫」味叙事出名。",
+   "status": "ready",
+   "aliases": [
+    "道诡异仙",
+    "道诡"
+   ],
+   "sources": [
+    {
+     "title": "道诡异仙（百度百科）",
+     "url": "https://baike.baidu.com/item/%E9%81%93%E8%AF%A1%E5%BC%82%E4%BB%99/60978835"
+    },
+    {
+     "title": "做过游戏代练、当过验光师，网文作家「狐尾的笔」（正观新闻）",
+     "url": "https://wap.zhengguannews.cn/news/353274"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-02"
+  },
+  {
+   "id": "setting-santi",
+   "name": "三体人",
+   "type": "setting",
+   "work": "三体（刘慈欣）",
+   "summary": "刘慈欣《三体》里的外星文明，生活在半人马座三星恶劣的环境中，思维透明、能脱水求生，因母星难以生存而觊觎地球。",
+   "status": "ready",
+   "aliases": [
+    "三体人"
+   ],
+   "sources": [
+    {
+     "title": "三体（小说）（维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/%E4%B8%89%E4%BD%93_(%E5%B0%8F%E8%AF%B4)"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-02"
+  },
+  {
+   "id": "work-eldenring",
+   "name": "艾尔登法环",
+   "type": "work",
+   "work": "FromSoftware · 开放世界动作角色扮演游戏（2022）",
+   "summary": "FromSoftware 开发的开放世界动作角色扮演游戏（2022），宫崎英高与乔治·R·R·马丁合作世界观，以高难度「魂类」战斗著称，常简称「法环」。",
+   "status": "ready",
+   "aliases": [
+    "艾尔登法环",
+    "法环"
+   ],
+   "sources": [
+    {
+     "title": "Elden Ring（Wikipedia）",
+     "url": "https://en.wikipedia.org/wiki/Elden_Ring"
+    }
+   ],
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://upload.wikimedia.org/wikipedia/en/b/b9/Elden_Ring_Box_art.jpg",
+     "source_page": "https://en.wikipedia.org/wiki/Elden_Ring",
+     "caption": "游戏封面图",
+     "credit": "封面来自 Wikipedia（非自由使用，仅作识别）"
+    }
+   ],
+   "verified_at": "2026-12-02"
+  },
+  {
+   "id": "work-rdr2",
+   "name": "荒野大镖客：救赎2",
+   "type": "work",
+   "work": "Rockstar Games · 开放世界动作冒险游戏（2018）",
+   "summary": "Rockstar 2018 年推出的开放世界动作冒险游戏，讲范德林德帮牛仔亚瑟·摩根的故事，以细腻的西部世界刻画著称，常简称「大镖客」。",
+   "status": "ready",
+   "aliases": [
+    "荒野大镖客：救赎2",
+    "荒野大镖客",
+    "大镖客"
+   ],
+   "sources": [
+    {
+     "title": "Red Dead Redemption 2（Wikipedia）",
+     "url": "https://en.wikipedia.org/wiki/Red_Dead_Redemption_2"
+    }
+   ],
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://upload.wikimedia.org/wikipedia/en/4/44/Red_Dead_Redemption_II.jpg",
+     "source_page": "https://en.wikipedia.org/wiki/Red_Dead_Redemption_2",
+     "caption": "游戏封面图",
+     "credit": "封面来自 Wikipedia（非自由使用，仅作识别）"
+    }
+   ],
+   "verified_at": "2026-12-02"
+  },
+  {
+   "id": "work-gow",
+   "name": "战神（God of War）",
+   "type": "work",
+   "work": "Santa Monica Studio · 动作冒险游戏系列",
+   "summary": "Santa Monica Studio 开发的动作冒险游戏系列，主角奎托斯；2018 年重启作《战神》（God of War）讲他与儿子阿特柔斯北上冒险，获当年 TGA 年度游戏。",
+   "status": "ready",
+   "aliases": [
+    "战神",
+    "God of War"
+   ],
+   "sources": [
+    {
+     "title": "God of War (2018 video game)（Wikipedia）",
+     "url": "https://en.wikipedia.org/wiki/God_of_War_(2018_video_game)"
+    }
+   ],
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://upload.wikimedia.org/wikipedia/en/a/a7/God_of_War_4_cover.jpg",
+     "source_page": "https://en.wikipedia.org/wiki/God_of_War_(2018_video_game)",
+     "caption": "游戏封面图（2018 年重启作）",
+     "credit": "封面来自 Wikipedia（非自由使用，仅作识别）"
+    }
+   ],
+   "verified_at": "2026-12-02"
+  },
+  {
+   "id": "work-jiuyuguaidan",
+   "name": "旧域怪诞",
+   "type": "work",
+   "work": "狐尾的笔 · 起点中文网",
+   "summary": "狐尾的笔 2025 年 6 月起在起点连载的悬疑玄幻小说：主角张文达回到童年时期的筒子楼，却身处一个记忆变抽象、日常被诡异规则支配的异常世界，力量体系以「核」为核心。评论里的「旧狱怪诞」是笔误。",
+   "status": "ready",
+   "aliases": [
+    "旧域怪诞",
+    "旧狱怪诞"
+   ],
+   "sources": [
+    {
+     "title": "旧域怪诞（起点中文网）",
+     "url": "https://www.qidian.com/book/1045191725/"
+    },
+    {
+     "title": "旧域怪诞（百度百科）",
+     "url": "https://baike.baidu.com/item/%E6%97%A7%E5%9F%9F%E6%80%AA%E8%AF%9E/65826246"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-02"
+  },
+  {
+   "id": "setting-cyberpsychosis",
+   "name": "赛博精神病",
+   "type": "setting",
+   "work": "赛博朋克题材 / 故障乌托邦",
+   "summary": "赛博朋克题材的经典概念：过度改造义体导致精神崩溃、失去人性。《故障乌托邦》的简介结尾就点了这个词——「新的科技也会衍生新的麻烦，和新的……赛博精神病」。",
+   "status": "ready",
+   "aliases": [
+    "赛博精神病"
+   ],
+   "sources": [
+    {
+     "title": "故障乌托邦（百度百科）",
+     "url": "https://baike.baidu.com/item/%E6%95%85%E9%9A%9C%E4%B9%8C%E6%89%98%E9%82%A6/63930094"
+    },
+    {
+     "title": "孙杰克（百度百科）",
+     "url": "https://baike.baidu.com/item/%E5%AD%99%E6%9D%B0%E5%85%8B/64588404"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-02"
+  },
+  {
+   "id": "work-guidaiyixian",
+   "name": "导轨一线",
+   "type": "work",
+   "work": "网络小说（作者待确认）",
+   "summary": "一部已完结的网络小说，有同人圈讨论其结局、角色含「大行胡炜」；作者与首发平台未查到可靠来源，暂不提供解释。",
+   "status": "uncertain",
+   "aliases": [
+    "导轨一线"
+   ],
+   "sources": [
+    {
+     "title": "大多数作品完结……导轨一线完结：大行胡炜留下烂摊子飞升式跑路（新浪）",
+     "url": "https://www.sina.cn/news/detail/4908328235043599.html"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-02"
+  },
+  {
+   "id": "work-yuefanyuedui",
+   "name": "他们越反对，越是说明我做对了",
+   "type": "work",
+   "work": "金属雨点 · 起点中文网",
+   "summary": "金属雨点创作的轻小说（2024 年起，起点），常简称《越反越对》：顶级邪道速通玩家转生异界成为教皇，「教廷支持我说明我做对了，异端反对我更说明我做对了」，是 2024 年「癫子文」代表作之一。",
+   "status": "ready",
+   "aliases": [
+    "他们越反对，越是说明我做对了",
+    "越反越对"
+   ],
+   "sources": [
+    {
+     "title": "他们越反对，越是说明我做对了（起点中文网）",
+     "url": "https://www.qidian.com/book/1038970972/"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-02"
+  },
+  {
+   "id": "work-cuolianxiegong",
+   "name": "错练邪功",
+   "type": "work",
+   "work": "起点中文网 · 同名两本",
+   "summary": "2024 年起点有两本同名的「错练邪功」：《错练邪功，法天象地》（剑飞暴雨中，2024 年 6 月上架）与《错练邪功：江湖癫，但我更癫！》（大橙子好Eat，2024 年 11 月开书）。该评论发布于 2024 年 12 月初，未指明是哪一本，暂不标注。",
+   "status": "uncertain",
+   "aliases": [
+    "错练邪功"
+   ],
+   "sources": [
+    {
+     "title": "错练邪功，法天象地（起点中文网）",
+     "url": "https://www.qidian.com/book/1040496866/"
+    },
+    {
+     "title": "错练邪功：江湖癫，但我更癫！（起点中文网）",
+     "url": "https://www.qidian.com/book/1042623106/"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-02"
+  },
+  {
+   "id": "work-fabao",
+   "name": "我的法宝都是规则系",
+   "type": "work",
+   "work": "板面王仔 · 番茄小说（起点亦有）",
+   "summary": "板面王仔创作的修仙小说，常简称《法宝都是规则系》：主角许山穿越后身怀秘宝「青印」，能召唤、产出各种带「规则」的法宝；与《越反越对》《道诡异仙》一起被读者列为 2024 年的癫子小说。",
+   "status": "ready",
+   "aliases": [
+    "我的法宝都是规则系",
+    "法宝都是规则系"
+   ],
+   "sources": [
+    {
+     "title": "我的法宝是规则系 血蛟的结局（起点问答，含正式书名与作者）",
+     "url": "https://www.qidian.com/qa/q2C2KLPwfCV3r"
+    },
+    {
+     "title": "许山（《我的法宝都是规则系》角色，百度百科）",
+     "url": "https://baike.baidu.com/item/%E8%AE%B8%E5%B1%B1/66303552"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-02"
+  }
+ ],
+ "records": [
+  {
+   "comment_id": "144:11:120481469263:2025/5/18 19:23",
+   "text": "修仙朋克2077",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 8,
+     "surface": "修仙朋克2077",
+     "entity_id": "work-cyberpunk2077",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "140:22:2283659919:2024/11/14 4:01",
+   "text": "天上三十六重天，地下十八层地狱。果然，黑吗喽病入膏骨了。",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 19,
+     "end": 22,
+     "surface": "黑吗喽",
+     "entity_id": "work-heishenhua",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "147:5545:855107169235:2025/9/10 2:08",
+   "text": "章鱼，乌贼，鱿鱼",
+   "status": "completed",
+   "mentions": [],
+   "note": "章鱼是本书（没钱修什么仙？）人物，属当前作品，不标"
+  },
+  {
+   "comment_id": "112:63:120006487904:2024/12/9 16:42",
+   "text": "我嘞个《道诡乌托邦》",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 4,
+     "end": 9,
+     "surface": "道诡乌托邦",
+     "entity_id": "work-daoguiwutuobang",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "26:143:1666147795:2025/11/25 20:06",
+   "text": "故障乌托邦",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 5,
+     "surface": "故障乌托邦",
+     "entity_id": "work-guzhangwutuobang",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "86:304:2949156678:2024/12/3 14:31",
+   "text": "九龙拉棺[fn=21]",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 4,
+     "surface": "九龙拉棺",
+     "entity_id": "setting-jiulong",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "0:323:3251186577:2024/12/14 2:06",
+   "text": "简介很有意思，上一次这么有意思还是术士手册",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 17,
+     "end": 21,
+     "surface": "术士手册",
+     "entity_id": "work-shulishouce",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "0:2347:120244013145:2025/6/20 23:03",
+   "text": "有没有类似术士手册的书？",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 5,
+     "end": 9,
+     "surface": "术士手册",
+     "entity_id": "work-shulishouce",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "0:5203:1623546064:2025/8/15 15:02",
+   "text": "确实，术士手册的简介写的也贼有意思",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 3,
+     "end": 7,
+     "surface": "术士手册",
+     "entity_id": "work-shulishouce",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "50:345:854635799:2024/11/7 12:37",
+   "text": "王艳兵这才意识到，王牌连队和普通连队的区别。",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 3,
+     "surface": "王艳兵",
+     "entity_id": "character-wangyanbing",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "26:481:854021581073:2024/11/27 20:33",
+   "text": "什么故障乌托邦",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 2,
+     "end": 7,
+     "surface": "故障乌托邦",
+     "entity_id": "work-guzhangwutuobang",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "184:457:800146874135:2024/12/9 17:01",
+   "text": "升级啦 黑玉帝百忍",
+   "status": "completed",
+   "mentions": [],
+   "note": "黑玉帝百忍：查无可靠来源，不标"
+  },
+  {
+   "comment_id": "184:662:1960952026:2024/12/10 1:35",
+   "text": "人家打黑吗喽正爽着呢，怎么死",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 3,
+     "end": 6,
+     "surface": "黑吗喽",
+     "entity_id": "work-heishenhua",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "131:603:846629012:2024/12/10 16:52",
+   "text": "玩黑吗喽能穿越？为什么不早说，现在买还来得及吗",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 1,
+     "end": 4,
+     "surface": "黑吗喽",
+     "entity_id": "work-heishenhua",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "131:769:2319145966:2024/11/5 23:42",
+   "text": "恭喜你，不用玩黑吗喽咯，要成真吗喽了",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 7,
+     "end": 10,
+     "surface": "黑吗喽",
+     "entity_id": "work-heishenhua",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "28:780:120006487904:2024/12/9 16:35",
+   "text": "想到了《故障乌托邦》里的AA，为了工作提前把子宫切了[fn=11]",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 4,
+     "end": 9,
+     "surface": "故障乌托邦",
+     "entity_id": "work-guzhangwutuobang",
+     "status": "confirmed"
+    },
+    {
+     "start": 12,
+     "end": 14,
+     "surface": "AA",
+     "entity_id": "character-aa",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "37:849:120073834538:2024/12/16 16:47",
+   "text": "这什么？故障乌托邦？",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 4,
+     "end": 9,
+     "surface": "故障乌托邦",
+     "entity_id": "work-guzhangwutuobang",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "41:895:120006487904:2024/12/9 16:39",
+   "text": "《道诡乌托邦》？",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 1,
+     "end": 6,
+     "surface": "道诡乌托邦",
+     "entity_id": "work-daoguiwutuobang",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "131:982:1395647497:2024/11/7 12:55",
+   "text": "玩黑吗喽，头晕是正常的",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 1,
+     "end": 4,
+     "surface": "黑吗喽",
+     "entity_id": "work-heishenhua",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "131:1110:854006900544:2024/11/27 9:48",
+   "text": "又一个玩黑吗喽穿越的，我也该去玩了",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 4,
+     "end": 7,
+     "surface": "黑吗喽",
+     "entity_id": "work-heishenhua",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "162:1143:854004068590:2024/11/15 0:15",
+   "text": "怎么和2077动漫一样的感觉[fn=31]",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 3,
+     "end": 9,
+     "surface": "2077动漫",
+     "entity_id": "work-edgerunners",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "50:1352:2967260792:2024/12/15 12:49",
+   "text": "王艳兵这才意识到王牌连队和普通连队的区别，不仅仅是在表面上，深深的失落席卷了他……",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 3,
+     "surface": "王艳兵",
+     "entity_id": "character-wangyanbing",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "28:4700:854051082414:2024/11/5 7:47",
+   "text": "狐尾里面有写为了找工作删除生育器官",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 2,
+     "surface": "狐尾",
+     "entity_id": "person-huwei",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "-1:1477:120221721345:2024/12/9 14:00",
+   "text": "原来最近很流行写这种吗？刚看狐尾停更，你就上架了",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 14,
+     "end": 16,
+     "surface": "狐尾",
+     "entity_id": "person-huwei",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "-1:4037:800130971743:2024/12/9 16:37",
+   "text": "赛博朋克2077游戏出之前就有小部分人写，等游戏出了，动画出了，就变成新网文潮流了",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 8,
+     "surface": "赛博朋克2077",
+     "entity_id": "work-cyberpunk2077",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "2:1586:119190060684:2024/12/8 16:52",
+   "text": "想起2077赛博朋克的大卫妈妈",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 2,
+     "end": 10,
+     "surface": "2077赛博朋克",
+     "entity_id": "work-cyberpunk2077",
+     "status": "confirmed"
+    },
+    {
+     "start": 11,
+     "end": 15,
+     "surface": "大卫妈妈",
+     "entity_id": "character-davidmom",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "42:1556:3242990186:2024/11/10 12:45",
+   "text": "经典九龙拉棺",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 2,
+     "end": 6,
+     "surface": "九龙拉棺",
+     "entity_id": "setting-jiulong",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "131:1766:2245655832:2024/11/29 12:25",
+   "text": "黑神话?",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 3,
+     "surface": "黑神话",
+     "entity_id": "work-heishenhua",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "33:1223:800145843599:2024/11/9 5:24",
+   "text": "滚开的书真是越写越子供向了，看到一些没常识的地方，也不知道是不是故意迎合。连子弹都是弹头带着弹壳飞，看得我真是一口老血憋不住。",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 2,
+     "surface": "滚开",
+     "entity_id": "person-gunkai",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "33:1829:2714735099:2024/11/14 14:15",
+   "text": "狐尾的故障乌托邦更劲都没事，大神作家有特权的。",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 2,
+     "surface": "狐尾",
+     "entity_id": "person-huwei",
+     "status": "confirmed"
+    },
+    {
+     "start": 3,
+     "end": 8,
+     "surface": "故障乌托邦",
+     "entity_id": "work-guzhangwutuobang",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "33:4968:3234955261:2024/11/5 16:39",
+   "text": "喜欢在滚开评论区放熊狼狗易拉罐的小朋友，你好",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 3,
+     "end": 5,
+     "surface": "滚开",
+     "entity_id": "person-gunkai",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "42:2056:2656678633:2024/11/4 12:13",
+   "text": "九酮拉棺",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 4,
+     "surface": "九酮拉棺",
+     "entity_id": "setting-jiulong",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "131:2133:2968172717:2024/12/18 21:48",
+   "text": "怎么不玩tga认证的世界上最好玩的游戏",
+   "status": "completed",
+   "mentions": [],
+   "note": "TGA 是游戏奖项，非作品，不标"
+  },
+  {
+   "comment_id": "26:2216:854059924861:2024/12/31 15:23",
+   "text": "继《故障乌托邦》之后，第二部让我眼前一黑的小说",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 2,
+     "end": 7,
+     "surface": "故障乌托邦",
+     "entity_id": "work-guzhangwutuobang",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "50:1193:119190194389:2025/1/13 22:10",
+   "text": "这还不算什么，有个游戏叫doom的，里面的主角因为恶魔杀了他养的兔子，直接把恶魔整个种族都给屠光了",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 12,
+     "end": 16,
+     "surface": "doom",
+     "entity_id": "work-doom",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "184:163:546668787:2024/11/27 22:58",
+   "text": "你发言好离谱，如果是死穿那确实只能背负一切，可主角是活着在玩黑吗喽突然穿过来得到一个负债+亲离+身体健康存疑的身体，活的好好的被穿到绝症病人身上？这种谁想接受？",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 30,
+     "end": 33,
+     "surface": "黑吗喽",
+     "entity_id": "work-heishenhua",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "31:2329:800216244915:2025/3/20 10:43",
+   "text": "什么故障乌托邦？",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 2,
+     "end": 7,
+     "surface": "故障乌托邦",
+     "entity_id": "work-guzhangwutuobang",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "26:2350:800214021266:2024/11/9 20:44",
+   "text": "狐尾佬大？",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 3,
+     "surface": "狐尾佬",
+     "entity_id": "person-huwei",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "131:2358:854022795832:2024/11/26 11:04",
+   "text": "玩黑吗喽玩的！??",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 1,
+     "end": 4,
+     "surface": "黑吗喽",
+     "entity_id": "work-heishenhua",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "37:2379:800215737795:2024/11/8 15:31",
+   "text": "妈了个巴子的，赛博太极界20777是吧",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 7,
+     "end": 17,
+     "surface": "赛博太极界20777",
+     "entity_id": "work-cyberpunk2077",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "37:2758:3523539782:2024/11/26 13:48",
+   "text": "是这样的，赛博朋克这类风格的鼻祖就是故障乌托邦",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 5,
+     "end": 9,
+     "surface": "赛博朋克",
+     "entity_id": "setting-cyberpunk",
+     "status": "confirmed"
+    },
+    {
+     "start": 18,
+     "end": 23,
+     "surface": "故障乌托邦",
+     "entity_id": "work-guzhangwutuobang",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "37:3601:3384313851:2024/11/28 0:46",
+   "text": "不是牢弟赛博朋克本来就是外国小说来着在着就是狐尾弟一个写的是吧",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 4,
+     "end": 8,
+     "surface": "赛博朋克",
+     "entity_id": "setting-cyberpunk",
+     "status": "confirmed"
+    },
+    {
+     "start": 22,
+     "end": 24,
+     "surface": "狐尾",
+     "entity_id": "person-huwei",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "37:4111:900056054487:2024/12/8 23:45",
+   "text": "怎么不说话[fn=33]发现好多没看过熊狼狗的书上来就狐尾啊",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 27,
+     "end": 29,
+     "surface": "狐尾",
+     "entity_id": "person-huwei",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "37:7173:854034503885:2024/11/30 12:31",
+   "text": "典，狐尾開創賽博朋克[fn=4]",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 2,
+     "end": 4,
+     "surface": "狐尾",
+     "entity_id": "person-huwei",
+     "status": "confirmed"
+    },
+    {
+     "start": 6,
+     "end": 10,
+     "surface": "賽博朋克",
+     "entity_id": "setting-cyberpunk",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "131:2502:1005747751:2025/4/21 13:00",
+   "text": "好好好，平天大圣，黑神话：荒牛",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 9,
+     "end": 12,
+     "surface": "黑神话",
+     "entity_id": "work-heishenhua",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "37:2739:855107465509:2024/11/30 13:01",
+   "text": "幻视故障乌托邦",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 2,
+     "end": 7,
+     "surface": "故障乌托邦",
+     "entity_id": "work-guzhangwutuobang",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "39:2853:800179902269:2025/4/19 2:34",
+   "text": "这第一章前半段我就受不了老，哪知道这只是个开始，后半段更是逆天！！！我的心灵承受不了，上一次还是道诡异仙，但那次我还是扛到付费章节的，这本书一上来我就背不住了，原来我还是做不到吗",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 48,
+     "end": 52,
+     "surface": "道诡异仙",
+     "entity_id": "work-daoguiyixian",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "131:2927:120280434784:2025/5/16 12:52",
+   "text": "黑神话吗喽",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 5,
+     "surface": "黑神话吗喽",
+     "entity_id": "work-heishenhua",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "26:2957:851000755601:2024/12/2 23:09",
+   "text": "啊，刚才故障乌托邦出来，想洗洗脑子，外面也这样！",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 4,
+     "end": 9,
+     "surface": "故障乌托邦",
+     "entity_id": "work-guzhangwutuobang",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "17:3077:120000816312:2024/11/25 18:27",
+   "text": "三体人？",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 3,
+     "surface": "三体人",
+     "entity_id": "setting-santi",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "17:3157:854003569144:2024/11/14 23:08",
+   "text": "开头就绷不住了。我还以为点进狐尾的书里了。",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 14,
+     "end": 16,
+     "surface": "狐尾",
+     "entity_id": "person-huwei",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "37:5166:1822379580:2025/9/21 23:18",
+   "text": "故障乌托邦",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 5,
+     "surface": "故障乌托邦",
+     "entity_id": "work-guzhangwutuobang",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "33:3263:120044129606:2024/12/4 18:32",
+   "text": "有点像狐尾的新书  都是一群赛博疯子",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 3,
+     "end": 5,
+     "surface": "狐尾",
+     "entity_id": "person-huwei",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "26:3309:359962977:2024/11/20 8:07",
+   "text": "我以为看故障乌托邦呢",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 4,
+     "end": 9,
+     "surface": "故障乌托邦",
+     "entity_id": "work-guzhangwutuobang",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "26:3331:120005144041:2025/9/29 15:16",
+   "text": "什么故障乌托邦",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 2,
+     "end": 7,
+     "surface": "故障乌托邦",
+     "entity_id": "work-guzhangwutuobang",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "162:3405:861254735:2025/8/20 3:58",
+   "text": "修仙版故障乌托邦？",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 3,
+     "end": 8,
+     "surface": "故障乌托邦",
+     "entity_id": "work-guzhangwutuobang",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "137:3495:854010376430:2024/12/19 19:14",
+   "text": "玩黑吗喽还能穿越？给我也整一个",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 1,
+     "end": 4,
+     "surface": "黑吗喽",
+     "entity_id": "work-heishenhua",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "-1:3508:3420029633:2025/2/11 17:01",
+   "text": "此时的王艳兵才意识到...",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 3,
+     "end": 6,
+     "surface": "王艳兵",
+     "entity_id": "character-wangyanbing",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "122:3531:2447304894:2025/1/8 19:59",
+   "text": "赛博朋克2077边缘行者",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 12,
+     "surface": "赛博朋克2077边缘行者",
+     "entity_id": "work-edgerunners",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "131:3557:2102586320:2025/4/24 12:20",
+   "text": "是的，还真是黑吗喽",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 6,
+     "end": 9,
+     "surface": "黑吗喽",
+     "entity_id": "work-heishenhua",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "112:3722:120153448141:2024/11/30 23:36",
+   "text": "如果是正常的修仙，我都能理解。你这修的比“道诡异仙”还邪，这仙就必修不可吗？",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 21,
+     "end": 25,
+     "surface": "道诡异仙",
+     "entity_id": "work-daoguiyixian",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "131:3723:1712614099:2024/12/4 22:57",
+   "text": "黑猴太无聊了",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 2,
+     "surface": "黑猴",
+     "entity_id": "work-heishenhua",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "131:550:120260981696:2024/12/10 17:28",
+   "text": "确实无聊，和2077，法环，大镖客，战神都没法比，毕竟我也不玩",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 6,
+     "end": 10,
+     "surface": "2077",
+     "entity_id": "work-cyberpunk2077",
+     "status": "confirmed"
+    },
+    {
+     "start": 11,
+     "end": 13,
+     "surface": "法环",
+     "entity_id": "work-eldenring",
+     "status": "confirmed"
+    },
+    {
+     "start": 14,
+     "end": 17,
+     "surface": "大镖客",
+     "entity_id": "work-rdr2",
+     "status": "confirmed"
+    },
+    {
+     "start": 18,
+     "end": 20,
+     "surface": "战神",
+     "entity_id": "work-gow",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "131:3821:2568347789:2025/2/28 18:53",
+   "text": "都穿越了，有没有不要钱版黑吗喽呢！[fn=39]",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 12,
+     "end": 15,
+     "surface": "黑吗喽",
+     "entity_id": "work-heishenhua",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "182:3935:120182437588:2024/12/8 10:08",
+   "text": "这牛马世界带来的压抑感给我的感觉简直可以媲美道诡世界了（有些夸张，但是真挺压抑的）",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 22,
+     "end": 24,
+     "surface": "道诡",
+     "entity_id": "work-daoguiyixian",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "182:6474:855104771886:2024/12/16 17:30",
+   "text": "应该是因为有共鸣了吧。道诡离我们太远了。",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 11,
+     "end": 13,
+     "surface": "道诡",
+     "entity_id": "work-daoguiyixian",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "137:3978:1924726370:2024/11/24 17:58",
+   "text": "村里发黑神话典藏版了，快回来",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 3,
+     "end": 6,
+     "surface": "黑神话",
+     "entity_id": "work-heishenhua",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "26:4547:120370119804:2026/1/14 22:55",
+   "text": "《故障乌托邦》：女性求职者要工作的话首先摘除子宫，没有生理期，没有孕期提高工作效率",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 1,
+     "end": 6,
+     "surface": "故障乌托邦",
+     "entity_id": "work-guzhangwutuobang",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "86:4021:129606145454:2024/11/4 15:51",
+   "text": "妖兽专用，你也九龙拉棺？",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 7,
+     "end": 11,
+     "surface": "九龙拉棺",
+     "entity_id": "setting-jiulong",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "176:4354:800103129884:2026/5/14 13:03",
+   "text": "修仙张羽:你tm玩什么不好非要玩黑吗喽，老子跟你互传的时候一头撞进了黑吗喽世界[fn=12]",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 16,
+     "end": 19,
+     "surface": "黑吗喽",
+     "entity_id": "work-heishenhua",
+     "status": "confirmed"
+    },
+    {
+     "start": 34,
+     "end": 37,
+     "surface": "黑吗喽",
+     "entity_id": "work-heishenhua",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "-1:4497:854071096911:2025/8/2 18:54",
+   "text": "我是在看狐尾新书旧狱怪诞，受书友推荐慕名而来",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 4,
+     "end": 6,
+     "surface": "狐尾",
+     "entity_id": "person-huwei",
+     "status": "confirmed"
+    },
+    {
+     "start": 8,
+     "end": 12,
+     "surface": "旧狱怪诞",
+     "entity_id": "work-jiuyuguaidan",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "144:4506:120253720311:2025/4/7 22:26",
+   "text": "美丽国2077[fn=10]",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 7,
+     "surface": "美丽国2077",
+     "entity_id": "work-cyberpunk2077",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "131:4542:2421231515:2025/3/15 5:26",
+   "text": "我嘞个黑吗喽",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 3,
+     "end": 6,
+     "surface": "黑吗喽",
+     "entity_id": "work-heishenhua",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "131:5402:119190030767:2024/12/11 18:31",
+   "text": "黑神话悟空",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 5,
+     "surface": "黑神话悟空",
+     "entity_id": "work-heishenhua",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "-1:4602:2456048919:2024/11/15 8:52",
+   "text": "和狐尾的赛博精神病有点像",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 1,
+     "end": 3,
+     "surface": "狐尾",
+     "entity_id": "person-huwei",
+     "status": "confirmed"
+    },
+    {
+     "start": 4,
+     "end": 9,
+     "surface": "赛博精神病",
+     "entity_id": "setting-cyberpsychosis",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "131:4701:800141360080:2024/11/7 18:07",
+   "text": "黑神话一点都不黑，B站有采访黑神话策划的视频，里面有说，本来想做一个大闹天空的章节，最后还是放弃了。至于为什么放弃，大家参考影视剧，为什么导演都一窝蜂的拍抗日神剧，就是因为能过审，能过审就能赚钱，要不然你就是阵容再大，剧情再好，投资再多，你不能过审，不能上映都是白扯，国内就这环境，懂得都懂",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 3,
+     "surface": "黑神话",
+     "entity_id": "work-heishenhua",
+     "status": "confirmed"
+    },
+    {
+     "start": 14,
+     "end": 17,
+     "surface": "黑神话",
+     "entity_id": "work-heishenhua",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "26:5127:800010534977:2024/12/3 7:49",
+   "text": "故障乌托邦?",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 5,
+     "surface": "故障乌托邦",
+     "entity_id": "work-guzhangwutuobang",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "131:5342:997626265:2026/1/12 15:01",
+   "text": "大圣觉得这里比黑吗喽的世界更需要你拯救，就把你送来这里了",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 7,
+     "end": 10,
+     "surface": "黑吗喽",
+     "entity_id": "work-heishenhua",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "144:5422:2899946573:2024/12/3 22:54",
+   "text": "赛博修真2077",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 8,
+     "surface": "赛博修真2077",
+     "entity_id": "work-cyberpunk2077",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "131:5790:2665398016:2024/11/10 0:10",
+   "text": "卧槽，原来你一直在玩黑猴",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 10,
+     "end": 12,
+     "surface": "黑猴",
+     "entity_id": "work-heishenhua",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "26:5808:120336868182:2025/2/6 14:52",
+   "text": "这跟故障乌托邦，你是否愿意为公司切掉生育能力一样！[fn=54]",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 2,
+     "end": 7,
+     "surface": "故障乌托邦",
+     "entity_id": "work-guzhangwutuobang",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "26:39:1290428162:2024/11/11 11:08",
+   "text": "现在最颠的是狐尾，不接受反驳",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 6,
+     "end": 8,
+     "surface": "狐尾",
+     "entity_id": "person-huwei",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "28:5851:120031209261:2024/11/27 10:02",
+   "text": "和故障乌托邦一模一样的剧情哎？只是把公司改成了学校",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 1,
+     "end": 6,
+     "surface": "故障乌托邦",
+     "entity_id": "work-guzhangwutuobang",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "28:1129:120418083725:2024/12/2 13:19",
+   "text": "tmd故障乌托邦还在追我",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 3,
+     "end": 8,
+     "surface": "故障乌托邦",
+     "entity_id": "work-guzhangwutuobang",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "51:6031:854006226649:2024/11/16 10:02",
+   "text": "王艳兵这才意识到……",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 3,
+     "surface": "王艳兵",
+     "entity_id": "character-wangyanbing",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "112:6236:1941513561:2024/12/3 23:20",
+   "text": "一种故障乌托邦和导轨一线合体的感觉",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 2,
+     "end": 7,
+     "surface": "故障乌托邦",
+     "entity_id": "work-guzhangwutuobang",
+     "status": "confirmed"
+    },
+    {
+     "start": 8,
+     "end": 12,
+     "surface": "导轨一线",
+     "entity_id": "work-guidaiyixian",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "131:6389:120476878876:2025/7/26 21:51",
+   "text": "黑悟空",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 3,
+     "surface": "黑悟空",
+     "entity_id": "work-heishenhua",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "144:6505:2583249060:2025/2/17 16:29",
+   "text": "赛博修仙2077是吧",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 8,
+     "surface": "赛博修仙2077",
+     "entity_id": "work-cyberpunk2077",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "131:6755:120111365919:2025/4/22 18:28",
+   "text": "还真是黑吗喽啊！",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 3,
+     "end": 6,
+     "surface": "黑吗喽",
+     "entity_id": "work-heishenhua",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "131:6779:3301957762:2026/7/19 10:11",
+   "text": "黑吗喽是什么",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 3,
+     "surface": "黑吗喽",
+     "entity_id": "work-heishenhua",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "131:6402:854049617035:2026/7/21 19:49",
+   "text": "黑神话悟空，一款电脑游戏",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 5,
+     "surface": "黑神话悟空",
+     "entity_id": "work-heishenhua",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "121:7012:854002525543:2026/3/7 14:18",
+   "text": "赛博修仙2077",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 8,
+     "surface": "赛博修仙2077",
+     "entity_id": "work-cyberpunk2077",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "131:7095:120190530810:2026/7/12 20:15",
+   "text": "现在被搞得听见大圣，悟空就反感?",
+   "status": "completed",
+   "mentions": [],
+   "note": "大圣/悟空为通用神话人物，非特定作品，不标"
+  },
+  {
+   "comment_id": "43:7174:854022456708:2024/12/1 10:47",
+   "text": "今年是到底怎么了，这么多癫子小说，《越反越对》，《错练邪功》，《道诡异仙》，《法宝都是规则系》[fn=39]",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 18,
+     "end": 22,
+     "surface": "越反越对",
+     "entity_id": "work-yuefanyuedui",
+     "status": "confirmed"
+    },
+    {
+     "start": 25,
+     "end": 29,
+     "surface": "错练邪功",
+     "entity_id": "work-cuolianxiegong",
+     "status": "confirmed"
+    },
+    {
+     "start": 32,
+     "end": 36,
+     "surface": "道诡异仙",
+     "entity_id": "work-daoguiyixian",
+     "status": "confirmed"
+    },
+    {
+     "start": 39,
+     "end": 46,
+     "surface": "法宝都是规则系",
+     "entity_id": "work-fabao",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "43:220:2534670441:2024/12/5 18:45",
+   "text": "你去看熊狼狗以前的小说，人家才是最早写癫子文的，只不过是道诡异仙火了，你就反过来嘲讽熊狼狗跟风啊",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 28,
+     "end": 32,
+     "surface": "道诡异仙",
+     "entity_id": "work-daoguiyixian",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "43:1608:854008594998:2024/12/24 6:00",
+   "text": "看的少了，不少作者一直是这种风格，只不过道诡癫的太狠出圈了",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 20,
+     "end": 22,
+     "surface": "道诡",
+     "entity_id": "work-daoguiyixian",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "43:3726:2019415233:2024/12/8 18:40",
+   "text": "法宝都是规则系完整名字是哪个[fn=31]",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 7,
+     "surface": "法宝都是规则系",
+     "entity_id": "work-fabao",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "43:6439:855115719974:2025/3/9 18:47",
+   "text": "道诡这也算拓圈了[fn=4]",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 2,
+     "surface": "道诡",
+     "entity_id": "work-daoguiyixian",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "131:7178:900005543076:2024/12/13 23:24",
+   "text": "怎么穿越了哈哈，玩黑吗喽猝死了",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 9,
+     "end": 12,
+     "surface": "黑吗喽",
+     "entity_id": "work-heishenhua",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "19:7393:120233748734:2025/1/20 7:28",
+   "text": "然而，此时的王艳兵才意识到....",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 6,
+     "end": 9,
+     "surface": "王艳兵",
+     "entity_id": "character-wangyanbing",
+     "status": "confirmed"
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "records": 100,
+  "mentions": 113,
+  "underlined": 111,
+  "entities": 25,
+  "status_counts": {
+   "completed": 100
+  },
+  "entity_status_counts": {
+   "ready": 23,
+   "uncertain": 2
+  }
+ }
+}
