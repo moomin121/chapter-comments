@@ -1132,23 +1132,29 @@ chk('楼中楼展开', tg.parentElement.querySelector('.cm-sub').style.display !
   var glF = glVis()[0]; glF.click();
   chk('筛选视图可打开卡片', glCard.getAttribute('data-open'), '1');
   glF.click();
-  // 官方页按钮：起点小说 → 「起点读书 ↗」指向规范书页；作者 → 「起点作者页 ↗」；无官方页的实体不出按钮
+  // 官方页：不起大按钮，只在来源列表第一条以「名称（起点中文网）」出现
   var glByEnt = function(id){ return glVis().filter(function(el){ return el.getAttribute('data-entity') === id; })[0]; };
+  var glSrcs = function(){ return $$('#cmGlossaryCard .cm-gl-sources li').map(function(li){ var a = li.querySelector('a'); return a.textContent + ' ' + a.href; }); };
   var glQd = glByEnt('work-guzhangwutuobang');
   chk('有故障乌托邦名词', !!glQd, true);
   if(glQd){ glQd.click();
-    chk('起点小说卡片有「起点读书」按钮', !!glCard.querySelector('.cm-gl-official') && glCard.querySelector('.cm-gl-official').textContent, '起点读书 ↗');
-    chk('起点链接为规范书页', !!glCard.querySelector('.cm-gl-official') && glCard.querySelector('.cm-gl-official').href, 'https://book.qidian.com/info/1038465154/');
-    chk('起点链接新窗口+noopener', !!glCard.querySelector('.cm-gl-official') && glCard.querySelector('.cm-gl-official').target === '_blank' && glCard.querySelector('.cm-gl-official').rel.indexOf('noopener') >= 0, true);
+    chk('卡片无大按钮', $$('#cmGlossaryCard .cm-gl-official').length, 0);
+    chk('来源第一条是起点中文网', glSrcs()[0], '故障乌托邦（起点中文网） https://book.qidian.com/info/1038465154/');
+    var glA0 = $('#cmGlossaryCard .cm-gl-sources a');   // 只断言属性，不在测试里真点外链（无头浏览器会直接导航走）
+    chk('起点链接新窗口+noopener', glA0.target === '_blank' && glA0.rel.indexOf('noopener') >= 0, true);
     glQd.click(); }
   var glAu = glByEnt('person-huwei');
   chk('有狐尾的笔名词', !!glAu, true);
   if(glAu){ glAu.click();
-    chk('作者卡片有「起点作者页」按钮', !!glCard.querySelector('.cm-gl-official') && glCard.querySelector('.cm-gl-official').textContent, '起点作者页 ↗');
+    chk('作者卡片来源第一条是起点作者页', glSrcs()[0], '狐尾的笔（起点中文网作者页） https://my.qidian.com/author/402481273/');
     glAu.click(); }
+  var glJy = glByEnt('work-jiuyuguaidan');
+  if(glJy){ glJy.click();
+    chk('来源已有同地址不重复', glSrcs().filter(function(x){ return x.indexOf('book.qidian.com/info/1045191725/') >= 0; }).length, 1);
+    glJy.click(); }
   var glNo = glByEnt('work-fabao') || glByEnt('work-cyberpunk2077');
   if(glNo){ glNo.click();
-    chk('无官方页的实体不出按钮（法宝都是规则系起点同名书非本人作品）', $$('#cmGlossaryCard .cm-gl-official').length, 0);
+    chk('无官方页的实体不自动加来源', glSrcs().every(function(x){ return x.indexOf('（起点中文网') < 0 && x.indexOf('（官方页面）') < 0; }), true);
     glNo.click(); }
   glTagLeaf('全部').click(); await wait(400);
   chk('还原后名词数', $$('.cm-term').length, 29);

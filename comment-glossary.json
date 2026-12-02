@@ -2,7 +2,7 @@
  "schema": "comment-glossary/v1",
  "run_id": "没钱修什么仙-第1章-面试/glossary-v1",
  "id_scheme": "chapter-comments/commentKey/v1",
- "generated_at": "2026-12-02T08:58:16Z",
+ "generated_at": "2026-12-02T09:31:02Z",
  "source": {
   "kind": "site_comment_data",
   "file": "/Users/moomin/WorkBuddy/编辑器/chapter-comments/comment-data.json",
@@ -180,7 +180,7 @@
    "sources": [
     {
      "title": "术师手册（起点中文网）",
-     "url": "https://www.qidian.com/book/1025990049/"
+     "url": "https://book.qidian.com/info/1025990049/"
     },
     {
      "title": "《术师手册》的完本报告（听日）",
@@ -320,7 +320,7 @@
    "sources": [
     {
      "title": "十方武圣（起点中文网，作者滚开）",
-     "url": "https://www.qidian.com/book/1024088056/"
+     "url": "https://book.qidian.com/info/1024088056/"
     },
     {
      "title": "滚开全部小说作品（起点中文网作者页）",
@@ -523,7 +523,7 @@
    "sources": [
     {
      "title": "旧域怪诞（起点中文网）",
-     "url": "https://www.qidian.com/book/1045191725/"
+     "url": "https://book.qidian.com/info/1045191725/"
     },
     {
      "title": "旧域怪诞（百度百科）",
@@ -590,7 +590,7 @@
    "sources": [
     {
      "title": "他们越反对，越是说明我做对了（起点中文网）",
-     "url": "https://www.qidian.com/book/1038970972/"
+     "url": "https://book.qidian.com/info/1038970972/"
     }
    ],
    "media": [],
@@ -610,11 +610,11 @@
    "sources": [
     {
      "title": "错练邪功，法天象地（起点中文网）",
-     "url": "https://www.qidian.com/book/1040496866/"
+     "url": "https://book.qidian.com/info/1040496866/"
     },
     {
      "title": "错练邪功：江湖癫，但我更癫！（起点中文网）",
-     "url": "https://www.qidian.com/book/1042623106/"
+     "url": "https://book.qidian.com/info/1042623106/"
     }
    ],
    "media": [],
