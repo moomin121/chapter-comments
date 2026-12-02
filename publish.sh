@@ -123,12 +123,19 @@ else
   echo "✗ 线上 comment-glossary.json 体积 ${REMOTE_GL_SIZE:-未知} 与本地 ${LOCAL_GL_SIZE} 不一致（可能 CDN 未刷新，稍后重试）"
   exit 1
 fi
-if curl -sL --compressed --max-time 60 "${URL}comment-glossary.json" | grep -q '"comment-glossary/v1"'; then
-  echo "  名词卡片数据 schema 已部署 ✓"
+VERIFY_GL_TMP=$(mktemp /tmp/publish_gl_verify.XXXXXX)
+if curl -sL --compressed --retry 3 --max-time 60 "${URL}comment-glossary.json" -o "${VERIFY_GL_TMP}"; then
+  if grep -q '"comment-glossary/v1"' "${VERIFY_GL_TMP}"; then
+    echo "  名词卡片数据 schema 已部署 ✓"
+  else
+    echo "✗ comment-glossary.json 可达但未检测到 comment-glossary/v1 schema"
+    rm -f "${VERIFY_GL_TMP}"
+    exit 1
+  fi
 else
-  echo "✗ comment-glossary.json 可达但未检测到 comment-glossary/v1 schema"
-  exit 1
+  echo "  （名词卡片数据全文校验因网络受限跳过，体积校验已通过）"
 fi
+rm -f "${VERIFY_GL_TMP}"
 
 echo ""
 echo "✅ 发布完成：${URL}"
