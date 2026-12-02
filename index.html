@@ -2777,19 +2777,25 @@ window.addEventListener('app:switch-chapter', function(ev){
     else{ var anchor = card.querySelector('.cm-gl-video-link, .cm-gl-sources'); if(anchor) card.insertBefore(host, anchor); else card.appendChild(host); }
     positionGlossaryCard(card, glossaryActiveTerm);      // 高度变化后重新定位
   }
-  /* 卡片优先出现在词语下方，空间不足时翻到上方；整体限制在视口内 */
+  /* 卡片优先出现在词语上方，空间不足时翻到下方；
+     最大高度 GLOSSARY_MAX_H，且不超过所在一侧的可用空间 → 内容再长也在卡片内部滚动，绝不遮挡 hover 的名词
+     （仅当两侧都放不下 GLOSSARY_MIN_H 时退化为取较大一侧并夹在视口内） */
+  var GLOSSARY_MAX_H = 420, GLOSSARY_MIN_H = 120;
   function positionGlossaryCard(card, term){
     if(!term || !term.isConnected){ doCloseGlossaryCard(); return; }
     var r = term.getBoundingClientRect();
     var margin = 8, gap = 8;
     var vw = window.innerWidth, vh = window.innerHeight;
-    card.style.visibility = 'hidden'; card.style.left = '0px'; card.style.top = '0px';
-    card.style.maxHeight = Math.min(420, vh - margin * 2) + 'px';
-    var w = card.offsetWidth, h = card.offsetHeight;
-    var left = Math.round(Math.min(Math.max(margin, r.left), vw - w - margin));
     var spaceBelow = vh - r.bottom - gap - margin, spaceAbove = r.top - gap - margin;
-    var top = r.bottom + gap;
-    if(h > spaceBelow && spaceAbove > spaceBelow) top = r.top - gap - h;      // 下方放不下且上方更宽敞 → 翻转
+    var above = spaceAbove >= GLOSSARY_MIN_H || spaceAbove >= spaceBelow;     // 上方优先；上方连最小高度都放不下且下方更宽敞 → 下方
+    var avail = above ? spaceAbove : spaceBelow;
+    var maxH = Math.round(Math.max(GLOSSARY_MIN_H, Math.min(GLOSSARY_MAX_H, avail, vh - margin * 2)));
+    card.style.visibility = 'hidden'; card.style.left = '0px'; card.style.top = '0px';
+    card.style.maxHeight = maxH + 'px';
+    card.setAttribute('data-side', above ? 'above' : 'below');
+    var w = card.offsetWidth, h = card.offsetHeight;                           // h <= maxH：超出部分在卡片内滚动
+    var left = Math.round(Math.min(Math.max(margin, r.left), vw - w - margin));
+    var top = above ? r.top - gap - h : r.bottom + gap;
     var maxTop = vh - h - margin;
     top = Math.round(maxTop < margin ? margin : Math.min(Math.max(margin, top), maxTop));
     card.style.left = left + 'px'; card.style.top = top + 'px'; card.style.visibility = '';
@@ -2805,6 +2811,7 @@ window.addEventListener('app:switch-chapter', function(ev){
     card.setAttribute('data-open', '1'); card.setAttribute('aria-hidden', 'false');
     positionGlossaryCard(card, term);
   }
+  window.__glossaryPosition = positionGlossaryCard;   // 测试钩子：对任意定位元素重算卡片位置
   function doCloseGlossaryCard(){
     var card = $('#cmGlossaryCard');
     if(!card) return;

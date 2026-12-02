@@ -1009,11 +1009,20 @@ chk('楼中楼展开', tg.parentElement.querySelector('.cm-sub').style.display !
   chk('卡片有释义', !!glCard.querySelector('.cm-gl-summary') && glCard.querySelector('.cm-gl-summary').textContent.length > 0, true);
   chk('卡片来源链接均为 HTTPS+noopener', $$('#cmGlossaryCard .cm-gl-sources a').length > 0
     && $$('#cmGlossaryCard .cm-gl-sources a').every(function(a){ return a.href.indexOf('https://') === 0 && a.rel.indexOf('noopener') >= 0; }), true);
-  // 下方优先；仅当下方放不下(h > spaceBelow)且上方更宽敞时翻转
-  var glR = glCard.getBoundingClientRect(), glTR = glTerm.getBoundingClientRect();
-  var glSB = innerHeight - glTR.bottom - 16, glSA = glTR.top - 16;
-  var glExpectBelow = !(glR.height > glSB && glSA > glSB);
-  chk('卡片位置规则(下方优先/不足翻转)', glExpectBelow ? glR.top >= glTR.bottom - 1 : glR.bottom <= glTR.top + 1, true);
+  // 上方优先(上方空间 >= 120px 或不小于下方)；最大高度 <= 所在一侧可用空间 → 不遮挡名词，超出部分卡片内滚动
+  var glRule = function(el){
+    var r = glCard.getBoundingClientRect(), t = el.getBoundingClientRect();
+    var sB = innerHeight - t.bottom - 16, sA = t.top - 16;
+    var expectAbove = sA >= 120 || sA >= sB;
+    return {above: r.bottom <= t.top + 1, below: r.top >= t.bottom - 1, expectAbove: expectAbove,
+            fits: r.height <= (expectAbove ? sA : sB) + 1, side: glCard.getAttribute('data-side'), h: r.height};
+  };
+  var glP0 = glRule(glTerm);
+  chk('卡片位置规则(上方优先/不足翻转)', glP0.expectAbove ? glP0.above : glP0.below, true);
+  chk('卡片不遮挡名词(高度<=该侧空间)', glP0.fits, true);
+  chk('卡片高度不超过 420', glP0.h <= 420, true);
+  chk('卡片 data-side 与位置一致', glP0.side, glP0.expectAbove ? 'above' : 'below');
+  chk('卡片内容区可内部滚动', getComputedStyle(glCard).overflowY, 'auto');
   chk('卡片在视口内', glInVp(), true);
   chk('未点击前无播放器', $$('#cmGlossaryCard iframe').length, 0);
   chk('图片懒加载', $$('#cmGlossaryCard .cm-gl-img').every(function(im){ return im.getAttribute('loading') === 'lazy'; }), true);
@@ -1043,15 +1052,40 @@ chk('楼中楼展开', tg.parentElement.querySelector('.cm-sub').style.display !
   glTerm.click(); var glList = $('#cmList'); glList.scrollTop += 40; await wait(120);
   chk('滚动评论区域关闭', glCard.getAttribute('data-open'), null);
 
-  // 翻转：名词靠近列表底部 → 卡片翻到上方且仍在视口内
-  var glLow = glVis().pop();
-  var glR0 = glLow.getBoundingClientRect(), glLB = glList.getBoundingClientRect();
-  glList.scrollTop += (glR0.bottom - glLB.bottom) + 12; await wait(120);
-  glLow.click(); await wait(60);
-  chk('靠底部时卡片翻到上方', glCard.getBoundingClientRect().bottom <= glLow.getBoundingClientRect().top + 1, true);
-  chk('翻转后仍在视口内', glInVp(), true);
-  glLow.click();
+  // 中位：名词距视口顶 200px → 上方可用 184px，卡片在上方且被压到 <= 184px 内部滚动
+  var glMid = glVis()[0], glLB = glList.getBoundingClientRect();
+  glList.scrollTop += glMid.getBoundingClientRect().top - 200; await wait(120);
+  glMid.click(); await wait(60);
+  var glPM = glRule(glMid);
+  chk('上方 184px 时卡片仍在上方', glPM.above, true);
+  chk('上方 184px 时卡片高度被限制在空间内', glPM.fits && glPM.h <= 185, true);
+  chk('内容超出时卡片可滚动', glCard.scrollHeight > glCard.clientHeight || glPM.h < 184, true);
+  var glSh0 = glCard.scrollTop; glCard.scrollTop = 30; await wait(60);
+  chk('卡片内滚动不会关闭卡片', glCard.getAttribute('data-open'), '1');
+  glMid.click();
+  // 翻转分支：真实布局下列表顶部距视口顶 >120px，永远走上方；用假名词直接驱动定位函数验证「上方 <120px 翻到下方」
+  var glFake = document.createElement('div');
+  glFake.style.cssText = 'position:fixed;left:240px;top:20px;width:60px;height:18px;';
+  document.body.appendChild(glFake);
+  glVis()[0].click();                                   // 先打开一张卡（内容就绪）
+  window.__glossaryPosition(glCard, glFake); await wait(30);
+  var glPF = glRule(glFake);
+  chk('贴顶假名词判定为翻转到下方', glPF.expectAbove, false);
+  chk('贴顶假名词卡片翻到下方', glPF.side === 'below' && glPF.below, true);
+  chk('翻转到下方后不遮挡且在视口内', glPF.fits && glInVp(), true);
+  glFake.style.top = '150px'; window.__glossaryPosition(glCard, glFake); await wait(30);   // 上方 134px ≥ 120 → 上方且压到 134px 内
+  var glPF2 = glRule(glFake);
+  chk('上方 134px 时回到上方且被压缩', glPF2.side === 'above' && glPF2.above && glPF2.fits && glPF2.h <= 135, true);
+  glFake.remove();
+  document.dispatchEvent(new KeyboardEvent('keydown', {key: 'Escape', bubbles: true}));
   chk('翻转用例后卡片关闭', glCard.getAttribute('data-open'), null);
+  // 名词靠底部：上方空间充足 → 保持在上方
+  var glLow = glVis().pop();
+  glList.scrollTop += (glLow.getBoundingClientRect().bottom - glLB.bottom) + 12; await wait(120);
+  glLow.click(); await wait(60);
+  chk('靠底部时卡片在上方', glRule(glLow).above, true);
+  glLow.click();
+  chk('靠底部用例后卡片关闭', glCard.getAttribute('data-open'), null);
   chk('右栏贴右铁律(卡片流程后)', innerWidth - $('.rightrail').getBoundingClientRect().right, 0);
 
   // 视频：点击播放才建 iframe（可信 HTTPS 播放器、不自动播放），关闭即移除
