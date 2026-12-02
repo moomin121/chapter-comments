@@ -1132,6 +1132,24 @@ chk('楼中楼展开', tg.parentElement.querySelector('.cm-sub').style.display !
   var glF = glVis()[0]; glF.click();
   chk('筛选视图可打开卡片', glCard.getAttribute('data-open'), '1');
   glF.click();
+  // 官方页按钮：起点小说 → 「起点读书 ↗」指向规范书页；作者 → 「起点作者页 ↗」；无官方页的实体不出按钮
+  var glByEnt = function(id){ return glVis().filter(function(el){ return el.getAttribute('data-entity') === id; })[0]; };
+  var glQd = glByEnt('work-guzhangwutuobang');
+  chk('有故障乌托邦名词', !!glQd, true);
+  if(glQd){ glQd.click();
+    chk('起点小说卡片有「起点读书」按钮', !!glCard.querySelector('.cm-gl-official') && glCard.querySelector('.cm-gl-official').textContent, '起点读书 ↗');
+    chk('起点链接为规范书页', !!glCard.querySelector('.cm-gl-official') && glCard.querySelector('.cm-gl-official').href, 'https://book.qidian.com/info/1038465154/');
+    chk('起点链接新窗口+noopener', !!glCard.querySelector('.cm-gl-official') && glCard.querySelector('.cm-gl-official').target === '_blank' && glCard.querySelector('.cm-gl-official').rel.indexOf('noopener') >= 0, true);
+    glQd.click(); }
+  var glAu = glByEnt('person-huwei');
+  chk('有狐尾的笔名词', !!glAu, true);
+  if(glAu){ glAu.click();
+    chk('作者卡片有「起点作者页」按钮', !!glCard.querySelector('.cm-gl-official') && glCard.querySelector('.cm-gl-official').textContent, '起点作者页 ↗');
+    glAu.click(); }
+  var glNo = glByEnt('work-fabao') || glByEnt('work-cyberpunk2077');
+  if(glNo){ glNo.click();
+    chk('无官方页的实体不出按钮（法宝都是规则系起点同名书非本人作品）', $$('#cmGlossaryCard .cm-gl-official').length, 0);
+    glNo.click(); }
   glTagLeaf('全部').click(); await wait(400);
   chk('还原后名词数', $$('.cm-term').length, 29);
 

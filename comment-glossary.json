@@ -2,7 +2,7 @@
  "schema": "comment-glossary/v1",
  "run_id": "没钱修什么仙-第1章-面试/glossary-v1",
  "id_scheme": "chapter-comments/commentKey/v1",
- "generated_at": "2026-12-02T06:05:44Z",
+ "generated_at": "2026-12-02T08:58:16Z",
  "source": {
   "kind": "site_comment_data",
   "file": "/Users/moomin/WorkBuddy/编辑器/chapter-comments/comment-data.json",
@@ -143,7 +143,8 @@
     }
    ],
    "media": [],
-   "verified_at": "2026-12-02"
+   "verified_at": "2026-12-02",
+   "official_url": "https://book.qidian.com/info/1038465154/"
   },
   {
    "id": "setting-jiulong",
@@ -187,7 +188,8 @@
     }
    ],
    "media": [],
-   "verified_at": "2026-12-02"
+   "verified_at": "2026-12-02",
+   "official_url": "https://book.qidian.com/info/1025990049/"
   },
   {
    "id": "character-wangyanbing",
@@ -283,7 +285,8 @@
     }
    ],
    "media": [],
-   "verified_at": "2026-12-02"
+   "verified_at": "2026-12-02",
+   "official_url": "https://my.qidian.com/author/402481273/"
   },
   {
    "id": "character-davidmom",
@@ -320,12 +323,13 @@
      "url": "https://www.qidian.com/book/1024088056/"
     },
     {
-     "title": "滚开（起点作家主页）",
-     "url": "https://www.qidian.com/author/2660272/"
+     "title": "滚开全部小说作品（起点中文网作者页）",
+     "url": "https://my.qidian.com/author/2660272/"
     }
    ],
    "media": [],
-   "verified_at": "2026-12-02"
+   "verified_at": "2026-12-02",
+   "official_url": "https://my.qidian.com/author/2660272/"
   },
   {
    "id": "work-doom",
@@ -398,7 +402,8 @@
     }
    ],
    "media": [],
-   "verified_at": "2026-12-02"
+   "verified_at": "2026-12-02",
+   "official_url": "https://book.qidian.com/info/1031794030/"
   },
   {
    "id": "setting-santi",
@@ -526,7 +531,8 @@
     }
    ],
    "media": [],
-   "verified_at": "2026-12-02"
+   "verified_at": "2026-12-02",
+   "official_url": "https://book.qidian.com/info/1045191725/"
   },
   {
    "id": "setting-cyberpsychosis",
@@ -588,7 +594,8 @@
     }
    ],
    "media": [],
-   "verified_at": "2026-12-02"
+   "verified_at": "2026-12-02",
+   "official_url": "https://book.qidian.com/info/1038970972/"
   },
   {
    "id": "work-cuolianxiegong",

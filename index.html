@@ -663,6 +663,11 @@
   .cm-glossary-card[data-open="1"]{display:block;}
   .cm-gl-name{font-size:14px;font-weight:600;color:#141E29;}
   .cm-gl-sub{font-size:11.5px;color:var(--ink-64);margin-top:2px;}
+  .cm-gl-official{
+    display:inline-flex;align-items:center;gap:4px;margin-top:7px;padding:3px 11px;border-radius:999px;font-size:12.5px;font-weight:600;
+    color:var(--brand);background:#fff;border:1px solid var(--brand);text-decoration:none;
+  }
+  .cm-gl-official:hover,.cm-gl-official:focus-visible{background:var(--brand);color:#fff;}
   .cm-gl-alias{margin-top:4px;font-size:11.5px;color:var(--ink-64);}
   .cm-gl-summary{margin-top:6px;}
   .cm-gl-fig{margin:8px 0 0;}
@@ -2595,6 +2600,12 @@ window.addEventListener('app:switch-chapter', function(ev){
     }
     return null;
   }
+  /* 官方页按钮文案：起点书页 / 起点作者页按地址识别，其它站点统称「官方页面」 */
+  function glossaryOfficialLabel(u){
+    if(/^https:\/\/book\.qidian\.com\/info\/\d+\//.test(u)) return '起点读书';
+    if(/^https:\/\/my\.qidian\.com\/author\/\d+\//.test(u)) return '起点作者页';
+    return '官方页面';
+  }
   /* 归一化：校验 schema、按 code point 自检偏移、只保留 confirmed+ready 的标注，建 comment_id 索引。非法返回 null。 */
   function normalizeGlossary(data){
     if(!data || data.schema !== 'comment-glossary/v1' || !Array.isArray(data.records) || !Array.isArray(data.entities)) return null;
@@ -2725,6 +2736,20 @@ window.addEventListener('app:switch-chapter', function(ev){
     if(GLOSSARY_TYPE_LABELS[ent.type]) parts.push(GLOSSARY_TYPE_LABELS[ent.type]);
     if(ent.work) parts.push(ent.work);
     if(parts.length){ var sub = document.createElement('div'); sub.className = 'cm-gl-sub'; sub.textContent = parts.join(' · '); card.appendChild(sub); }
+    // 官方页（可选）：起点小说/作者 → 「起点读书 ↗」「起点作者页 ↗」；其它站点 → 「官方页面 ↗」
+    if(ent.official_url && glossarySafeUrl(ent.official_url)){
+      var oa = document.createElement('a'); oa.className = 'cm-gl-official'; oa.href = ent.official_url;
+      oa.target = '_blank'; oa.rel = 'noopener noreferrer';
+      oa.textContent = (ent.official_label || glossaryOfficialLabel(ent.official_url)) + ' ↗';
+      card.appendChild(oa);
+    }
+    // 官方页（可选）：起点小说/作者 → 「起点读书 ↗」「起点作者页 ↗」；其它站点 → 「官方页面 ↗」
+    if(ent.official_url && glossarySafeUrl(ent.official_url)){
+      var oa = document.createElement('a'); oa.className = 'cm-gl-official'; oa.href = ent.official_url;
+      oa.target = '_blank'; oa.rel = 'noopener noreferrer';
+      oa.textContent = (ent.official_label || glossaryOfficialLabel(ent.official_url)) + ' ↗';
+      card.appendChild(oa);
+    }
     var aliases = (Array.isArray(ent.aliases) ? ent.aliases : []).filter(function(a){ return typeof a === 'string' && a && a !== ent.name; });
     if(aliases.length){ var al = document.createElement('div'); al.className = 'cm-gl-alias'; al.textContent = '别称：' + aliases.join('、'); card.appendChild(al); }
     var sum = document.createElement('div'); sum.className = 'cm-gl-summary'; sum.textContent = ent.summary || ''; card.appendChild(sum);
