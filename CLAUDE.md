@@ -64,6 +64,7 @@ chapter-comments/comment-data-ch3.json       # ch3 夜无疆_杀穿诸敌 评论
 chapter-comments/comment-data-ch4.json       # ch4 廓晋_涨水（中） 评论数据（脚本生成）
 chapter-comments/comment-data-ch5.json       # ch5 剑烛大荒_小章居士 评论数据（脚本生成）
 chapter-comments/comment-data-ch6.json       # ch6 诳言法师的十三试炼_无光之神是为妖 评论数据（脚本生成）
+chapter-comments/comment-glossary.json       # ch1 评论名词知识卡片数据（comment-glossary/v1，skill comment-glossary 生成，勿手改）
 chapter-comments/scripts/build_comment_data.py     # ch1 CSV → 元数据块 + comment-data.json
 chapter-comments/scripts/build_chapter2_data.py    # ch2 CSV → comment-data-ch2.json
 chapter-comments/scripts/build_chapter3_data.py    # ch3 CSV → comment-data-ch3.json（含 OCR 修正/分段重建）
@@ -71,7 +72,7 @@ chapter-comments/scripts/build_chapter4_data.py    # ch4 CSV → comment-data-ch
 chapter-comments/scripts/build_chapter5_data.py    # ch5 CSV → comment-data-ch5.json（前缀锚定+缺失段注入）
 chapter-comments/scripts/build_chapter6_data.py    # ch6 CSV → comment-data-ch6.json（模糊前缀容错+章末缺失注入）
 chapter-comments/scripts/build_font_subset.py      # 字体子集重建（接入新章节后必跑）
-chapter-comments/test/smoke-test.sh          # 冒烟测试 v2（419 项，pre-commit 强制跑）
+chapter-comments/test/smoke-test.sh          # 冒烟测试 v2（494 项，pre-commit 强制跑）
 chapter-comments/prd.md                      # 产品需求（数据契约/验收标准）
 chapter-comments/doc/技术方案.md              # 技术方案（路线/排序策略/测试方案）
 chapter-comments/CLAUDE.md                   # 本文件
@@ -97,6 +98,8 @@ chapter-comments/README.md                   # 人类开发文档
 | `// 5) 渲染全部评论` | `renderAllComments()` AI 卡 + 章节标题评论 + 按段聚合 + 未匹配兜底 |
 | `// 6) 段评 tab` | `renderParagraphsOverview()` 段评导航 |
 | `// 7) 模式控制：评论模式开关` | `setCommentMode(on)` / `switchCmTab(name)` |
+| `评论名词知识卡片（comment-glossary/v1）` | 名词卡片 JS 模块起始：`normalizeGlossary` / `loadGlossary` / `commentBodyHtml`（按码点切分加 `.cm-term`）/ `openGlossaryCard` / `positionGlossaryCard` / `bindGlossaryEvents` |
+| `.cm-term{` / `.cm-glossary-card{` | 名词下划线与卡片 CSS |
 
 ## 数据契约
 
@@ -131,6 +134,7 @@ var CHAPTER = {
   1. **md 是修订文本，与站点原文有个别单字差**——quote（站点原文）"神也会迎来陌路"，md 已是"末路"（读者捉虫后的修正）；"传修/转修"同型。因此**不做 quote 引导反向修正**（会把 md 改回错字），锚定改用模糊前缀容错（行前 len(quote) 字符 vs quote，ratio>=0.92 且 quote 归一长度>=12），正文以 md 为权威；
   2. **md 比站点少结尾约 20 段**——md 止于约站点 sid 200，sid 201~220 结尾区 13 段以 quote 为权威注入章末（含 sid220"原来你一直在我身旁。"97 条评论）；无 quote 的 sid（200/204/209~211/214/216/217）无法恢复，属数据边界；
   3. sid 为本章级编号（1~220，与 ugc_level3_id 100% 一致）；sid=-10/-110 混入他章评论 → 未匹配 2 块；章评 44 = sid-1(27) + sid0(17)。quote 有繁体，t2s 归一后匹配。
+- **名词知识卡片（2026-12-02）**：`CHAPTERS[chN].glossaryUrl` 可选（当前仅 ch1 = `comment-glossary.json`），切章/开评论模式后 `loadGlossary()` 异步加载并缓存，失败 404 静默降级为普通正文。数据由独立 skill `~/.workbuddy/skills/comment-glossary/` 产出（prep → 模型写草稿 → resolve → build+validate），`comment_id` 用 `commentKey(c)`（回复继承主评 targetId），`records[].text` 必须与 `c.body` 逐字相等否则该条跳过——**改评论正文后必须重跑 skill**。只有 confirmed+ready 的标注才渲染，uncertain 实体不上线。详见 `doc/技术方案.md` §5.12。
 - **接入新章节清单**：写 `scripts/build_chapterN_data.py` → 生成 `comment-data-chN.json` → index.html 的 CHAPTER_TREE 加目录项 + CHAPTERS 注册（含 aiSummary）→ 重跑 `build_font_subset.py` → smoke-test.sh 加 N 章断言块（含"目录仅N个可切换章节"锚点更新）→ 全量跑通 → commit。
 
 **评论数据已接入真实 CSV**（2026-09-04）：
@@ -207,11 +211,13 @@ cd chapter-comments
 ./test/smoke-test.sh
 ```
 
-`test/smoke-test.sh` v2（2026-09-04 重写）分两段：
+`test/smoke-test.sh` v2（2026-09-04 重写）分三段：
 
 **A. 数据预处理段**（无浏览器）：跑 build 脚本校验统计（4465 一级 / 2365 挂载回复 / 663 孤儿 / 172 有评段）+ 校验 `index.html` 轻量元数据块和 `comment-data.json` 与 CSV 最新构建一致（防止改了 CSV 忘记 `--update-all`）。
 
-**B. 页面渲染段**（agent-browser）：390 项断言覆盖 PRD §16 十二条验收 + 多章节切换：
+**C. glossary 静默降级段**：把站点复制到临时目录、`glossaryUrl` 改成不存在的文件，另起端口断言 `__glossaryError==='HTTP 404'` 且评论照常渲染、0 名词。
+
+**B. 页面渲染段**（agent-browser）：覆盖 PRD §16 十二条验收 + 多章节切换 + 名词知识卡片（当前合计 494 项）：
 
 | 类别 | 断言 |
 |---|---|
@@ -222,6 +228,7 @@ cd chapter-comments
 | 标签筛选 | 真实标签"这不就是现实/网贷还债太真实"过滤生效 / 全部还原 |
 | 定位 | hover 临时高亮 + 不改筛选状态 / 点击进单对象视图 |
 | 布局铁律 | 图标栏贴右 gap==0（抽屉开、关两态） |
+| 名词卡片 | 加载统计 / 虚线下划线样式 / hover 200ms·150ms 时序 / 卡片内容与 HTTPS 来源 / 下方优先与翻转 / 点击·外部·Escape·滚动关闭 / 视频点击才建 iframe、关闭即移除 / `__glossaryNormalize` 坏数据丢弃 / 筛选视图·分页·单对象视图 / 切章关闭与缓存复用 |
 
 **加新功能时同步往这个脚本里加断言**，别只手动点两下就说完成。
 
@@ -283,6 +290,7 @@ agent-browser eval "document.querySelectorAll('.para').length"
 - [x] **ch4 廓晋_涨水（中）接入**（2026-10-13）：comment-data-ch4.json（1151 主评 + 949 回复，章评 66，60 段全有评）；sid 为本章级编号（=ugc_level3_id）；固定/内容同名标签合并（建议 34、好评 5）；sid 13/20 短对话行缺失归未匹配（2 块）；字体子集重建（898KB）；冒烟测试扩到 359 项
 - [x] **ch5 剑烛大荒_小章居士接入**（2026-10-13）：comment-data-ch5.json（1539 主评 + 415 回复 + 2 孤儿，章评 106 = sid-1 67 + sid0 39；103 段 = 96 正文行 - 6 广告行 + 1 行内切分 + 6 quote 注入缺失段；80 段有评、未匹配 0）；确定性前缀锚定匹配替代五阶段模糊匹配；章末 PS 段（sid105，157 条评论）注入；字体子集重建（898KB）；冒烟测试扩到 390 项
 - [x] **ch6 诳言法师的十三试炼_无光之神是为妖接入**（2026-10-21）：comment-data-ch6.json（758 主评 + 251 回复，0 孤儿，章评 44 = sid-1 27 + sid0 17；213 段 = md 200 行 + 13 个 quote 注入缺失段（sid201~220 结尾区，md 比站点少结尾；sid220"原来你一直在我身旁。"97 条评论挂载成功）；131 段有评、未匹配 2 块 = sid-10 3 条 + sid-110 1 条他章评论）；md 修订文本（末路/转修）用模糊前缀容错锚定、不做 quote 反向修正；字体子集重建（4065 字符 898KB，新增兮/帷幔/弑/曦等 25 个原缺字）；冒烟测试扩到 419 项
+- [x] **评论名词知识卡片**（2026-12-02）：ch1 100 条跨作品评论 / 113 处标注 / 111 处下划线 / 25 实体（23 ready 上线，2 uncertain 不上线）；页面级共享悬浮卡（hover/键盘/触屏、下方优先翻转、视频点击才建播放器）；独立 skill `comment-glossary` 产出数据（26 项回归测试）；smoke-test 增 75 项至 494 项（含 404 降级段）。修复：Escape 关闭后回焦名词会被 focusin 重开（加 `glossaryRefocusTerm` 跳过一次）
 
 未做 / 待定：
 

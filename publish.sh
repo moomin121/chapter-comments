@@ -114,5 +114,21 @@ else
 fi
 rm -f "${VERIFY_DATA_TMP}"
 
+# 名词卡片数据（comment-glossary/v1）：体积一致 + schema 标记
+LOCAL_GL_SIZE=$(wc -c < comment-glossary.json | tr -d ' ')
+REMOTE_GL_SIZE=$(curl -sIL "${URL}comment-glossary.json" | tr -d '\r' | awk 'tolower($1)=="content-length:"{s=$2} END{print s}')
+if [ "${REMOTE_GL_SIZE}" = "${LOCAL_GL_SIZE}" ]; then
+  echo "  comment-glossary.json 体积 ${REMOTE_GL_SIZE} 字节 = 本地 ✓"
+else
+  echo "✗ 线上 comment-glossary.json 体积 ${REMOTE_GL_SIZE:-未知} 与本地 ${LOCAL_GL_SIZE} 不一致（可能 CDN 未刷新，稍后重试）"
+  exit 1
+fi
+if curl -sL --compressed --max-time 60 "${URL}comment-glossary.json" | grep -q '"comment-glossary/v1"'; then
+  echo "  名词卡片数据 schema 已部署 ✓"
+else
+  echo "✗ comment-glossary.json 可达但未检测到 comment-glossary/v1 schema"
+  exit 1
+fi
+
 echo ""
 echo "✅ 发布完成：${URL}"

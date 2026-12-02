@@ -17,12 +17,13 @@
 ```
 chapter-comments/
 ├── index.html        # 静态应用入口：HTML + CSS + JS + 轻量评论元数据
-├── comment-data.json # 异步加载的完整评论数据（已去重/瘦身）
+├── comment-data*.json # 异步加载的完整评论数据（已去重/瘦身；ch1 为 comment-data.json，其余带 -ch2~-ch6）
+├── comment-glossary.json # 第1章评论里的跨作品名词卡片数据（comment-glossary/v1，hover 名词出解释）
 ├── publish.sh        # 一键发布：冒烟测试 → commit → push → 验证 Pages
 ├── README.md         # 本文件
 ├── CLAUDE.md         # 给 Codex / Claude 看的项目约定
 ├── scripts/          # build_comment_data.py 等：各章 CSV → comment-data-chN.json
-├── test/             # smoke-test.sh：390 项浏览器断言冒烟测试
+├── test/             # smoke-test.sh：494 项断言冒烟测试
 └── screenshots/      # 渲染效果截图（可选）
 ```
 
@@ -70,6 +71,8 @@ open http://127.0.0.1:8211/index.html
 | 排序 tab：默认 / 最热 / 最新 / 长评 | 全部评论 + 单对象视图共用，默认按 sortValue 升序、对象总评论数降序、`createdAt` 倒序、正文字数倒序 |
 | hover 筛选按钮 / 更多按钮 / 评论者头像 | 弹出菜单（MVP），菜单项点击除「此读者所有评论」外提示「开发中」 |
 | 点击菜单「此读者所有评论」 | 跳转到此读者视图，按默认排序展示其全部一级评论 |
+| hover / Tab 聚焦评论里带虚线下划线的名词 | 弹出名词解释卡片：名称、类型（作品/角色/设定/人物…）、一句话释义、封面图、来源链接；有视频的实体点「▶ 播放视频」才加载播放器 |
+| 点击名词 / 点卡片外 / Esc / 滚动评论 | 触屏点名词开、再点关；键盘 Esc 关并回到该名词；滚动或切章自动关并停止视频 |
 
 ## 排序模式
 
@@ -126,6 +129,7 @@ open http://127.0.0.1:8211/index.html
 | `#cmFilterBtn` / `#cmMoreBtn` | toolbar 右侧按钮；hover 弹出 popover 菜单 |
 | `#cmToast` | 全局 toast（MVP：菜单点击「开发中」提示） |
 | `#chapterList` | 左侧章节列表容器 |
+| `#cmGlossaryCard` | 名词解释悬浮卡（全页唯一，`position:fixed`，挂在 body 下，事件委托在 document） |
 
 ## 开发注意事项
 

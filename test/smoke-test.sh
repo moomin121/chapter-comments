@@ -4,9 +4,10 @@
 # 用法： ./test/smoke-test.sh
 # 依赖： agent-browser（/opt/homebrew/bin/agent-browser）、python3
 #
-# 两段断言：
+# 三段断言：
 #   A. 数据预处理 —— CSV → COMMENT_DATA 统计校验（不依赖浏览器）
-#   B. 页面渲染 —— PRD §16 十二条验收的浏览器断言
+#   B. 页面渲染 —— PRD §16 十二条验收的浏览器断言 + 评论名词知识卡片（comment-glossary/v1）
+#   C. glossary 静默降级 —— comment-glossary.json 404 时评论照常渲染、无名词
 #
 # ⚠️ 断言锚点是当前 CSV 数据快照（4465 一级 / 3028 回复 / 172 有评段 /
 #    章评 621 / 段评 6209）。CSV 更新后需同步改锚点并重新生成数据块。
@@ -975,6 +976,170 @@ chk('楼中楼展开', tg.parentElement.querySelector('.cm-sub').style.display !
     chk('ch6切回后目录高亮恢复', $('.lp-item.active').getAttribute('data-cid'), 'ch1');
   }
 
+  // === 评论名词知识卡片（comment-glossary/v1）===
+  // 前置：当前在 ch1（上面 ch6 块已切回），默认聚合视图
+  chk('glossary 已加载', !!window.__glossaryReady, true);
+  chk('glossary 无错误', window.__glossaryError, null);
+  chk('glossary 实体数', window.__glossaryStats && window.__glossaryStats.entities, 25);
+  chk('glossary 可下划线标注数', window.__glossaryStats && window.__glossaryStats.terms, 111);
+  chk('默认视图下划线名词数', $$('.cm-term').length, 29);
+  chk('名词全部带 data-entity', $$('.cm-term').every(function(el){ return !!el.getAttribute('data-entity'); }), true);
+  chk('名词可键盘聚焦(tabindex=0)', $$('.cm-term').every(function(el){ return el.getAttribute('tabindex') === '0'; }), true);
+  chk('名词颜色继承正文', getComputedStyle($('.cm-term')).color, getComputedStyle($('.cm-term').parentNode).color);
+  chk('名词为虚线下划线', getComputedStyle($('.cm-term')).textDecorationStyle, 'dotted');
+  chk('名词文本未被改动(黑吗喽)', $$('.cm-term').some(function(el){ return el.textContent === '黑吗喽' || el.textContent === '故障乌托邦'; }), true);
+  chk('正文无脚注残留', $$('.cm-item .content').some(function(el){ return /\[fn=\d+\]/.test(el.textContent); }), false);
+  chk('首屏评论正常渲染(未被 glossary 阻塞)', $$('.cm-item').length, 1505);
+  chk('卡片容器唯一', $$('#cmGlossaryCard').length, 1);
+  chk('卡片挂在 body 下', $('#cmGlossaryCard').parentNode === document.body, true);
+  chk('卡片初始关闭', $('#cmGlossaryCard').getAttribute('data-open'), null);
+  chk('卡片 fixed 定位', getComputedStyle($('#cmGlossaryCard')).position, 'fixed');
+
+  // hover：200ms 前不打开，之后打开；内容为纯文本；来源 HTTPS
+  var glCard = $('#cmGlossaryCard');
+  var glVis = function(){ return $$('.cm-term').filter(function(el){ return el.getBoundingClientRect().height > 0; }); };
+  var glInVp = function(){ var r = glCard.getBoundingClientRect(); return r.left >= 0 && r.right <= innerWidth && r.top >= 0 && r.bottom <= innerHeight + 1; };
+  var glTerm = glVis().filter(function(el){ return innerHeight - el.getBoundingClientRect().bottom > 360; })[0] || glVis()[0];
+  glTerm.dispatchEvent(new MouseEvent('mouseover', {bubbles: true, relatedTarget: glTerm.parentNode}));
+  await wait(60);
+  chk('hover 60ms 未打开', glCard.getAttribute('data-open'), null);
+  await wait(220);
+  chk('hover 260ms 已打开', glCard.getAttribute('data-open'), '1');
+  chk('卡片名称非空', !!glCard.querySelector('.cm-gl-name') && glCard.querySelector('.cm-gl-name').textContent.length > 0, true);
+  chk('卡片有释义', !!glCard.querySelector('.cm-gl-summary') && glCard.querySelector('.cm-gl-summary').textContent.length > 0, true);
+  chk('卡片来源链接均为 HTTPS+noopener', $$('#cmGlossaryCard .cm-gl-sources a').length > 0
+    && $$('#cmGlossaryCard .cm-gl-sources a').every(function(a){ return a.href.indexOf('https://') === 0 && a.rel.indexOf('noopener') >= 0; }), true);
+  // 下方优先；仅当下方放不下(h > spaceBelow)且上方更宽敞时翻转
+  var glR = glCard.getBoundingClientRect(), glTR = glTerm.getBoundingClientRect();
+  var glSB = innerHeight - glTR.bottom - 16, glSA = glTR.top - 16;
+  var glExpectBelow = !(glR.height > glSB && glSA > glSB);
+  chk('卡片位置规则(下方优先/不足翻转)', glExpectBelow ? glR.top >= glTR.bottom - 1 : glR.bottom <= glTR.top + 1, true);
+  chk('卡片在视口内', glInVp(), true);
+  chk('未点击前无播放器', $$('#cmGlossaryCard iframe').length, 0);
+  chk('图片懒加载', $$('#cmGlossaryCard .cm-gl-img').every(function(im){ return im.getAttribute('loading') === 'lazy'; }), true);
+  glTerm.dispatchEvent(new MouseEvent('mouseout', {bubbles: true, relatedTarget: glCard}));
+  await wait(80);
+  chk('鼠标移入卡片保持打开', glCard.getAttribute('data-open'), '1');
+  glCard.dispatchEvent(new MouseEvent('mouseleave', {bubbles: false}));
+  await wait(60);
+  chk('离开 60ms 仍打开', glCard.getAttribute('data-open'), '1');
+  await wait(180);
+  chk('离开 240ms 已关闭', glCard.getAttribute('data-open'), null);
+
+  // 点击打开 / 再点关闭 / 点外部关闭 / Escape 关闭 / 滚动关闭
+  glTerm.click();
+  chk('点击打开', glCard.getAttribute('data-open'), '1');
+  glTerm.click();
+  chk('再点关闭', glCard.getAttribute('data-open'), null);
+  glTerm.click(); document.body.click();
+  chk('点外部关闭', glCard.getAttribute('data-open'), null);
+  glTerm.click();
+  document.dispatchEvent(new KeyboardEvent('keydown', {key: 'Escape', bubbles: true}));
+  chk('Escape 关闭', glCard.getAttribute('data-open'), null);
+  await wait(50);
+  glTerm.click();
+  chk('Escape 后可再次打开', glCard.getAttribute('data-open'), '1');
+  glTerm.click();
+  glTerm.click(); var glList = $('#cmList'); glList.scrollTop += 40; await wait(120);
+  chk('滚动评论区域关闭', glCard.getAttribute('data-open'), null);
+
+  // 翻转：名词靠近列表底部 → 卡片翻到上方且仍在视口内
+  var glLow = glVis().pop();
+  var glR0 = glLow.getBoundingClientRect(), glLB = glList.getBoundingClientRect();
+  glList.scrollTop += (glR0.bottom - glLB.bottom) + 12; await wait(120);
+  glLow.click(); await wait(60);
+  chk('靠底部时卡片翻到上方', glCard.getBoundingClientRect().bottom <= glLow.getBoundingClientRect().top + 1, true);
+  chk('翻转后仍在视口内', glInVp(), true);
+  glLow.click();
+  chk('翻转用例后卡片关闭', glCard.getAttribute('data-open'), null);
+  chk('右栏贴右铁律(卡片流程后)', innerWidth - $('.rightrail').getBoundingClientRect().right, 0);
+
+  // 视频：点击播放才建 iframe（可信 HTTPS 播放器、不自动播放），关闭即移除
+  var glVideoTerm = glVis().filter(function(el){ return el.getAttribute('data-entity') === 'work-heishenhua'; })[0];
+  if(!glVideoTerm){ $$('.sub-toggle').forEach(function(b){ b.click(); }); await wait(200);
+    glVideoTerm = glVis().filter(function(el){ return el.getAttribute('data-entity') === 'work-heishenhua'; })[0]; }
+  chk('有黑神话名词可见', !!glVideoTerm, true);
+  if(glVideoTerm){
+    glVideoTerm.click();
+    chk('黑神话卡片有播放入口', !!glCard.querySelector('.cm-gl-play'), true);
+    chk('点击播放前无 iframe', $$('#cmGlossaryCard iframe').length, 0);
+    glCard.querySelector('.cm-gl-play').click();
+    var glIfr = glCard.querySelector('iframe');
+    chk('点击后创建播放器', !!glIfr, true);
+    chk('嵌入地址为 B 站 HTTPS 播放器', !!glIfr && glIfr.src.indexOf('https://player.bilibili.com/player.html') === 0, true);
+    chk('禁止自动播放', !!glIfr && !/autoplay=1/.test(glIfr.src), true);
+    chk('播放器创建后卡片仍在视口内', glInVp(), true);
+    glVideoTerm.click();
+    chk('关闭后播放器移除(视频停止)', $$('#cmGlossaryCard iframe').length, 0);
+  }
+
+  // 坏数据 / 正文不一致（只读探针 __glossaryNormalize / __glossaryMentionsFor）
+  var glN = window.__glossaryNormalize, glM = window.__glossaryMentionsFor;
+  chk('坏 schema 被拒绝', glN({schema: 'x'}), null);
+  var glG = glN({schema: 'comment-glossary/v1',
+    entities: [{id: 'e1', name: '甲', type: 'work', status: 'ready', aliases: ['甲']},
+               {id: 'e2', name: '乙', type: 'work', status: 'uncertain', aliases: ['乙']}],
+    records: [{comment_id: 'r', text: '甲乙😀甲', status: 'completed', mentions: [
+      {start: 0, end: 1, surface: '甲', entity_id: 'e1', status: 'confirmed'},
+      {start: 1, end: 2, surface: '乙', entity_id: 'e2', status: 'confirmed'},   // uncertain 卡片 → 丢弃
+      {start: 2, end: 3, surface: '甲', entity_id: 'e1', status: 'confirmed'},   // 偏移与正文不符(😀) → 丢弃
+      {start: 0, end: 1, surface: '甲', entity_id: 'ghost', status: 'confirmed'}  // 悬空 → 丢弃
+    ]}]});
+  chk('归一化只保留有效标注', glG.index.r.mentions.length, 1);
+  var glKey = {targetId: 144, rowIndex: 11, userGuid: '120481469263', createdAt: '2025/5/18 19:23'};
+  chk('正文不一致时跳过标注', glM(Object.assign({}, glKey, {body: '被改过的正文'})), null);
+  chk('未知 comment_id 跳过标注', glM({targetId: 99999, rowIndex: 1, userGuid: 'x', createdAt: '', body: '修仙朋克2077'}), null);
+  chk('正文一致时使用标注', (glM(Object.assign({}, glKey, {body: '修仙朋克2077'})) || []).length, 1);
+
+  // 标签筛选视图（提及其他作品）：名词更多且可打开
+  var glTagLeaf = function(txt){ return $$('#cmTags .cm-tag-label').filter(function(el){ return el.textContent.indexOf(txt) >= 0; })[0]; };
+  glTagLeaf('提及其他').click(); await wait(500);
+  chk('筛选视图名词数', $$('.cm-term').length, 66);
+  var glF = glVis()[0]; glF.click();
+  chk('筛选视图可打开卡片', glCard.getAttribute('data-open'), '1');
+  glF.click();
+  glTagLeaf('全部').click(); await wait(400);
+  chk('还原后名词数', $$('.cm-term').length, 29);
+
+  // 分页后新增评论可打开（最新 tab：跨作品评论较旧，翻 4 页后才出现）
+  $('#cmSort .cm-tab[data-sort="latest"]').click(); await wait(400);
+  for(var pi = 0; pi < 12 && $$('.cm-term').length === 0; pi++){ $('#cmList').scrollTop = $('#cmList').scrollHeight; await wait(450); }
+  var glNew = glVis()[0];
+  chk('分页加载后出现名词', !!glNew, true);
+  if(glNew){
+    glNew.dispatchEvent(new MouseEvent('mouseover', {bubbles: true, relatedTarget: glNew.parentNode})); await wait(260);
+    chk('分页新增名词 hover 打开', glCard.getAttribute('data-open'), '1');
+    glNew.click();
+  }
+  $('#cmSort .cm-tab[data-sort="default"]').click(); await wait(300);
+  chk('切回默认名词数', $$('.cm-term').length, 29);
+
+  // 单对象视图：段 131（黑吗喽评论集中）全部一级评论里名词可打开
+  $('.para-bubble[data-idx="131"]').click(); await wait(400);
+  chk('单对象视图有名词', glVis().length > 0, true);
+  var glS = glVis()[0]; glS.click();
+  chk('单对象视图可打开卡片', glCard.getAttribute('data-open'), '1');
+  glS.click();
+  chk('单对象视图右栏贴右', innerWidth - $('.rightrail').getBoundingClientRect().right, 0);
+  $('.cm-quote-back').click(); await wait(400);
+  chk('返回后名词数', $$('.cm-term').length, 29);
+
+  // 切章：打开卡片并播放视频 → 切到 ch2 关闭并移除播放器；ch2 无名词；切回 ch1 从缓存复用
+  var glVT = glVis().filter(function(el){ return el.getAttribute('data-entity') === 'work-heishenhua'; })[0];
+  if(!glVT){ $$('.sub-toggle').forEach(function(b){ b.click(); }); await wait(200);
+    glVT = glVis().filter(function(el){ return el.getAttribute('data-entity') === 'work-heishenhua'; })[0]; }
+  if(glVT){ glVT.click(); if(glCard.querySelector('.cm-gl-play')) glCard.querySelector('.cm-gl-play').click(); }
+  $('.lp-item[data-cid="ch2"]').click(); await wait(1800);
+  chk('切章后卡片关闭', glCard.getAttribute('data-open'), null);
+  chk('切章后播放器移除', $$('#cmGlossaryCard iframe').length, 0);
+  chk('ch2 无名词', $$('.cm-term').length, 0);
+  chk('ch2 评论正常', $$('.cm-item').length, 858);
+  $('.lp-item[data-cid="ch1"]').click(); await wait(1500);
+  chk('切回 ch1 名词从缓存复用', $$('.cm-term').length, 29);
+  chk('切回后 glossary 无错误', window.__glossaryError, null);
+  chk('切回后右栏贴右', innerWidth - $('.rightrail').getBoundingClientRect().right, 0);
+
+
   return out.join('\n');
 })()
 JSEOF
@@ -984,6 +1149,34 @@ RESULT=$($BROWSER eval "$JS" 2>&1 | tail -n +1)
 
 # agent-browser 可能把结果包在一层引号里，去掉首尾引号与转义
 RESULT=$(printf '%s' "$RESULT" | sed -e 's/^"//' -e 's/"$//' -e 's/\\n/\n/g' -e 's/\\"/"/g')
+
+# ---------- C. glossary 静默降级（404）：复制站点到临时目录，把 glossaryUrl 指向不存在的文件 ----------
+PORT2=$((PORT+1))
+TMPD=$(mktemp -d)
+cp "$DIR/index.html" "$DIR"/comment-data*.json "$TMPD/"
+cp -R "$DIR/avatars" "$DIR/fonts" "$DIR/icons" "$TMPD/" 2>/dev/null
+python3 - "$TMPD/index.html" <<'PY404'
+import pathlib, sys
+p = pathlib.Path(sys.argv[1]); s = p.read_text(encoding="utf-8")
+p.write_text(s.replace("glossaryUrl: 'comment-glossary.json'", "glossaryUrl: 'comment-glossary-missing.json'"), encoding="utf-8")
+PY404
+grep -q "comment-glossary-missing.json" "$TMPD/index.html" || { echo "FAIL: 临时副本未改到 glossaryUrl"; rm -rf "$TMPD"; exit 1; }
+python3 -m http.server "$PORT2" --directory "$TMPD" >/dev/null 2>&1 &
+SERVER_PID2=$!
+trap 'kill $SERVER_PID 2>/dev/null; wait $SERVER_PID 2>/dev/null; kill $SERVER_PID2 2>/dev/null; $BROWSER close >/dev/null 2>&1; rm -rf "$TMPD"' EXIT
+sleep 1.5
+$BROWSER open "http://127.0.0.1:${PORT2}/index.html" >/dev/null 2>&1
+sleep 4
+RESULT2=$($BROWSER eval "(function(){ var o=[]; function c(n,a,e){ o.push((String(a)===String(e)?'PASS':'FAIL')+'|'+n+'|'+a+'|'+e); }
+  c('glossary404错误标记', window.__glossaryError, 'HTTP 404');
+  c('glossary404不阻塞评论', document.querySelectorAll('.cm-item').length, 1505);
+  c('glossary404无名词', document.querySelectorAll('.cm-term').length, 0);
+  c('glossary404无卡片内容', document.getElementById('cmGlossaryCard').getAttribute('data-open'), null);
+  return o.join('\n'); })()" 2>&1)
+RESULT2=$(printf '%s' "$RESULT2" | sed -e 's/^"//' -e 's/"$//' -e 's/\\n/\n/g')
+RESULT="$RESULT
+$RESULT2"
+kill $SERVER_PID2 2>/dev/null; wait $SERVER_PID2 2>/dev/null; rm -rf "$TMPD"
 
 # ---------- 输出结果 ----------
 PASS=0; FAIL=0
