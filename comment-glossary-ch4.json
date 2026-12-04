@@ -1,0 +1,1373 @@
+{
+ "schema": "comment-glossary/v1",
+ "run_id": "廓晋_涨水（中）/glossary-v1",
+ "id_scheme": "chapter-comments/commentKey/v1",
+ "generated_at": "2026-12-04T07:47:53Z",
+ "source": {
+  "kind": "site_comment_data",
+  "file": "/Users/moomin/WorkBuddy/编辑器/chapter-comments/comment-data-ch4.json",
+  "tags": [
+   "明确提及其他书籍/作者/其他领域的作品如游戏影视",
+   "提及其他作者或其他作品",
+   "引用旧作或其他作品"
+  ],
+  "file_name": "tagged_comments.csv",
+  "main_count": 1151,
+  "text_source": "site_comment_data"
+ },
+ "entities": [
+  {
+   "id": "work-shaosong",
+   "name": "绍宋",
+   "type": "work",
+   "work": "榴弹怕水 · 起点",
+   "summary": "榴弹怕水的历史架空小说（2019–2021，起点），主角穿越成为南宋初年的皇帝。",
+   "status": "ready",
+   "aliases": [
+    "绍宋"
+   ],
+   "sources": [
+    {
+     "title": "绍宋（起点中文网）",
+     "url": "https://book.qidian.com/info/1017281778/"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04",
+   "official_url": "https://book.qidian.com/info/1017281778/"
+  },
+  {
+   "id": "work-chulong",
+   "name": "黜龙",
+   "type": "work",
+   "work": "榴弹怕水 · 起点",
+   "summary": "榴弹怕水的历史架空小说（起点），背景在隋末乱世，主角领导名为「黜龙帮」的势力。",
+   "status": "ready",
+   "aliases": [
+    "黜龙帮",
+    "黜龙"
+   ],
+   "sources": [
+    {
+     "title": "黜龙（起点中文网）",
+     "url": "https://book.qidian.com/info/1031516087/"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04",
+   "official_url": "https://book.qidian.com/info/1031516087/"
+  },
+  {
+   "id": "person-xionglanggou",
+   "name": "熊狼狗",
+   "type": "person",
+   "work": "网络作家（起点中文网）",
+   "summary": "网络作家，代表作《谁让他修仙？》《没钱修什么仙？》。",
+   "status": "ready",
+   "aliases": [
+    "熊狼狗"
+   ],
+   "sources": [
+    {
+     "title": "熊狼狗（起点中文网作者页）",
+     "url": "https://my.qidian.com/author/4370099/"
+    },
+    {
+     "title": "没钱修什么仙？（起点中文网）",
+     "url": "https://book.qidian.com/info/1042256511/"
+    },
+    {
+     "title": "熊狼狗（百度百科）",
+     "url": "https://baike.baidu.com/item/%E7%86%8A%E7%8B%BC%E7%8B%97"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04",
+   "official_url": "https://my.qidian.com/author/4370099/"
+  },
+  {
+   "id": "character-liyunlong",
+   "name": "李云龙",
+   "type": "character",
+   "work": "《亮剑》",
+   "summary": "《亮剑》主角，八路军独立团团长，以「发大财」形容缴获战利品。",
+   "status": "ready",
+   "aliases": [
+    "李云龙"
+   ],
+   "sources": [
+    {
+     "title": "李云龙（中文维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/%E6%9D%8E%E4%BA%91%E9%BE%99"
+    },
+    {
+     "title": "亮剑（中文维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/%E4%BA%AE%E5%89%91"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "character-gongsunxun",
+   "name": "公孙珣",
+   "type": "character",
+   "work": "《覆汉》",
+   "summary": "《覆汉》主角，穿越者之子，在东汉末年逐步争夺天下。",
+   "status": "ready",
+   "aliases": [
+    "公孙珣",
+    "阿珣",
+    "珣狗"
+   ],
+   "sources": [
+    {
+     "title": "覆汉（起点中文网）",
+     "url": "https://book.qidian.com/info/1011526746/"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "work-fuhan",
+   "name": "覆汉",
+   "type": "work",
+   "work": "榴弹怕水 · 起点",
+   "summary": "榴弹怕水的历史架空小说（起点），讲述公孙珣在东汉末年争夺天下的故事。",
+   "status": "ready",
+   "aliases": [
+    "覆汉"
+   ],
+   "sources": [
+    {
+     "title": "覆汉（起点中文网）",
+     "url": "https://book.qidian.com/info/1011526746/"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04",
+   "official_url": "https://book.qidian.com/info/1011526746/"
+  },
+  {
+   "id": "work-sanguo",
+   "name": "三国演义",
+   "type": "work",
+   "work": "罗贯中 · 中国古典小说",
+   "summary": "罗贯中所著中国古典历史演义小说，描写东汉末年至三国时期的政治与战争。",
+   "status": "ready",
+   "aliases": [
+    "三国演义"
+   ],
+   "sources": [
+    {
+     "title": "三国演义（中文维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/%E4%B8%89%E5%9B%BD%E6%BC%94%E4%B9%89"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "work-jinmochangjian",
+   "name": "晋末长剑",
+   "type": "work",
+   "work": "孤独麦客 · 起点",
+   "summary": "孤独麦客的历史架空小说，以两晋之际为背景，主角邵勋。",
+   "status": "ready",
+   "aliases": [
+    "晋末长剑"
+   ],
+   "sources": [
+    {
+     "title": "晋末长剑（起点中文网）",
+     "url": "https://book.qidian.com/info/1038188187/"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04",
+   "official_url": "https://book.qidian.com/info/1038188187/"
+  },
+  {
+   "id": "work-shiguoqianjiao",
+   "name": "十国千娇",
+   "type": "work",
+   "work": "西风紧 · 网络小说",
+   "summary": "西风紧的历史架空小说，以五代十国为背景，主角郭绍。",
+   "status": "ready",
+   "aliases": [
+    "十国千娇"
+   ],
+   "sources": [
+    {
+     "title": "十国千娇（百度百科）",
+     "url": "https://baike.baidu.com/item/%E5%8D%81%E5%9B%BD%E5%8D%83%E5%A8%87/16002098"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "character-shaoxun",
+   "name": "邵勋",
+   "type": "character",
+   "work": "《晋末长剑》",
+   "summary": "《晋末长剑》主角，读者戏称「邵贼」「绍贼」。",
+   "status": "ready",
+   "aliases": [
+    "邵贼",
+    "绍贼",
+    "姓邵的"
+   ],
+   "sources": [
+    {
+     "title": "晋末长剑（起点中文网）",
+     "url": "https://book.qidian.com/info/1038188187/"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "work-zhuixu",
+   "name": "赘婿",
+   "type": "work",
+   "work": "愤怒的香蕉 · 起点",
+   "summary": "愤怒的香蕉的历史架空小说（2011 起，起点），讲述穿越者宁毅从商户赘婿起步、卷入天下变局的故事。",
+   "status": "ready",
+   "aliases": [
+    "赘婿"
+   ],
+   "sources": [
+    {
+     "title": "赘婿（起点中文网）",
+     "url": "https://book.qidian.com/info/1979049/"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04",
+   "official_url": "https://book.qidian.com/info/1979049/"
+  },
+  {
+   "id": "setting-baoquan",
+   "name": "《保全》（《绍宋》章节名）",
+   "type": "setting",
+   "work": "《绍宋》",
+   "summary": "《绍宋》中一个章节的标题，读者常用它来调侃「保住某个人」的情节。",
+   "status": "ready",
+   "aliases": [
+    "保全"
+   ],
+   "sources": [
+    {
+     "title": "绍宋（起点中文网）",
+     "url": "https://book.qidian.com/info/1017281778/"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "work-bilanhangxian",
+   "name": "碧蓝航线",
+   "type": "work",
+   "work": "蛮啾网络、勇仕网络 · 手机游戏",
+   "summary": "舰船拟人题材的手机游戏（2017 起），玩家称其中角色为「舰娘」。",
+   "status": "ready",
+   "aliases": [
+    "碧蓝航线"
+   ],
+   "sources": [
+    {
+     "title": "Azur Lane（英文维基百科）",
+     "url": "https://en.wikipedia.org/wiki/Azur_Lane"
+    },
+    {
+     "title": "碧蓝航线（百度百科）",
+     "url": "https://baike.baidu.com/item/%E7%A2%A7%E8%93%9D%E8%88%AA%E7%BA%BF"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "work-youjunshaonv",
+   "name": "闪耀！优俊少女",
+   "type": "work",
+   "work": "Cygames · 手机游戏",
+   "summary": "Cygames 开发的赛马拟人手机游戏（日版名《赛马娘 Pretty Derby》，2021 年），玩家称其中角色为「马娘」。",
+   "status": "ready",
+   "aliases": [
+    "闪耀优俊少女",
+    "闪耀！优俊少女"
+   ],
+   "sources": [
+    {
+     "title": "赛马娘 Pretty Derby（百度百科）",
+     "url": "https://baike.baidu.com/item/%E8%B5%9B%E9%A9%AC%E5%A8%98%20Pretty%20Derby/555372"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "work-qianfu",
+   "name": "潜伏",
+   "type": "work",
+   "work": "中国大陆谍战剧（2009）",
+   "summary": "2009 年播出的中国大陆谍战剧，孙红雷、姚晨主演，讲述余则成潜伏在军统（后为保密局）天津站的故事。",
+   "status": "ready",
+   "aliases": [
+    "潜伏"
+   ],
+   "sources": [
+    {
+     "title": "潜伏 (电视剧)（中文维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/%E6%BD%9C%E4%BC%8F_(%E7%94%B5%E8%A7%86%E5%89%A7)"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "character-luqiaoshan",
+   "name": "陆桥山",
+   "type": "character",
+   "work": "《潜伏》",
+   "summary": "《潜伏》中军统天津站情报处处长，与李涯明争暗斗。",
+   "status": "ready",
+   "aliases": [
+    "陆桥山"
+   ],
+   "sources": [
+    {
+     "title": "潜伏 (电视剧)（中文维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/%E6%BD%9C%E4%BC%8F_(%E7%94%B5%E8%A7%86%E5%89%A7)"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "character-yuzecheng",
+   "name": "余则成",
+   "type": "character",
+   "work": "《潜伏》",
+   "summary": "《潜伏》男主角，潜伏在军统天津站的地下党员，观众昵称「老余」。",
+   "status": "ready",
+   "aliases": [
+    "余则成",
+    "老余"
+   ],
+   "sources": [
+    {
+     "title": "潜伏 (电视剧)（中文维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/%E6%BD%9C%E4%BC%8F_(%E7%94%B5%E8%A7%86%E5%89%A7)"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "character-luya",
+   "name": "李涯",
+   "type": "character",
+   "work": "《潜伏》",
+   "summary": "《潜伏》中保密局天津站行动队队长，余则成的主要对手。",
+   "status": "ready",
+   "aliases": [
+    "李涯"
+   ],
+   "sources": [
+    {
+     "title": "潜伏 (电视剧)（中文维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/%E6%BD%9C%E4%BC%8F_(%E7%94%B5%E8%A7%86%E5%89%A7)"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "character-qiansiming",
+   "name": "钱思明",
+   "type": "character",
+   "work": "《潜伏》",
+   "summary": "《潜伏》中的大学教授，不愿去台湾，余则成设法营救他。",
+   "status": "ready",
+   "aliases": [
+    "钱思明"
+   ],
+   "sources": [
+    {
+     "title": "潜伏 (电视剧)（中文维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/%E6%BD%9C%E4%BC%8F_(%E7%94%B5%E8%A7%86%E5%89%A7)"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "character-liushan",
+   "name": "刘闪",
+   "type": "character",
+   "work": "《潜伏》",
+   "summary": "《潜伏》中的小人物，李涯安插在钱思明教授身边负责监视的学生。",
+   "status": "ready",
+   "aliases": [
+    "刘闪"
+   ],
+   "sources": [
+    {
+     "title": "刘闪（百度百科）",
+     "url": "https://baike.baidu.com/item/%E5%88%98%E9%97%AA"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "work-shuihu",
+   "name": "水浒传",
+   "type": "work",
+   "work": "施耐庵 · 中国古典小说",
+   "summary": "施耐庵所著中国古典小说，讲述北宋末年梁山泊好汉的故事。",
+   "status": "ready",
+   "aliases": [
+    "水浒传"
+   ],
+   "sources": [
+    {
+     "title": "水浒传（中文维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/%E6%B0%B4%E6%B5%92%E4%BC%A0"
+    }
+   ],
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Shuihu7.PNG/500px-Shuihu7.PNG",
+     "source_page": "https://zh.wikipedia.org/wiki/%E6%B0%B4%E6%B5%92%E4%BC%A0",
+     "caption": "《水浒传》插图",
+     "credit": "图片来自 Wikipedia（非自由使用，仅作识别）"
+    }
+   ],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "work-xueseyiguan",
+   "name": "血色衣冠",
+   "type": "work",
+   "work": "《三国志11威力加强版》Mod",
+   "summary": "玩家为《三国志11威力加强版》制作的大型历史假想 Mod，把中国历代名人加入游戏，李世民、刘秀在其中的能力值极高。",
+   "status": "ready",
+   "aliases": [
+    "血色衣冠"
+   ],
+   "sources": [
+    {
+     "title": "三国志11血色衣冠五维总计榜（网易）",
+     "url": "https://www.163.com/dy/article/LCOMN9SM05566SDB_pdya11y.html"
+    },
+    {
+     "title": "血色衣冠（百度百科）",
+     "url": "https://baike.baidu.com/item/%E8%A1%80%E8%89%B2%E8%A1%A3%E5%86%A0"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "character-zhaojiu",
+   "name": "赵玖",
+   "type": "character",
+   "work": "《绍宋》",
+   "summary": "《绍宋》主角，穿越成为建炎皇帝（赵构）的年轻人。",
+   "status": "ready",
+   "aliases": [
+    "赵玖"
+   ],
+   "sources": [
+    {
+     "title": "绍宋（起点中文网）",
+     "url": "https://book.qidian.com/info/1017281778/"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  }
+ ],
+ "records": [
+  {
+   "comment_id": "2:33:854016748895:2026-09-06 07:25:32",
+   "text": "勒胡马开局",
+   "status": "completed",
+   "mentions": [],
+   "note": "「勒胡马」未能确认是作品名还是作者名，未标"
+  },
+  {
+   "comment_id": "2:304:854015409462:2026-09-07 22:02:04",
+   "text": "独阅读呢，又订了他3本",
+   "status": "completed",
+   "mentions": [],
+   "note": "无名词"
+  },
+  {
+   "comment_id": "2:363:120000658202:2026-09-06 22:19:32",
+   "text": "赤军又咋了？好久没看他的书了，勒胡马感觉还可以。",
+   "status": "completed",
+   "mentions": [],
+   "note": "「赤军」未能确认是作者名，未标"
+  },
+  {
+   "comment_id": "2:1487:854003712548:2026-09-06 19:19:16",
+   "text": "赤军可以肯定屁股不正了，估计也是个邵敏作者，亏我以前还全订了勒胡马，起点能退订就好了",
+   "status": "completed",
+   "mentions": [],
+   "note": "同上"
+  },
+  {
+   "comment_id": "12:523:120012947770:2026-09-06 00:14:02",
+   "text": "突然想到了绍宋后期最精彩的那个人配角，西夏的老臣，是啥名字忘记了",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 5,
+     "end": 7,
+     "surface": "绍宋",
+     "entity_id": "work-shaosong",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "12:768:835703793:2026-09-06 10:21:16",
+   "text": "人保中",
+   "status": "completed",
+   "mentions": [],
+   "note": "「人保中」无法确认所指"
+  },
+  {
+   "comment_id": "12:2014:800131717896:2026-09-06 00:15:58",
+   "text": "仁多保忠，后来改叫仁保忠",
+   "status": "completed",
+   "mentions": [],
+   "note": "历史人物，不标"
+  },
+  {
+   "comment_id": "24:29:900066336248:2026-09-06 01:04:36",
+   "text": "完颜构赵亮，真是一对奇妙的对手",
+   "status": "completed",
+   "mentions": [],
+   "note": "历史人物与昵称，不标"
+  },
+  {
+   "comment_id": "24:861:854008716315:2026-09-12 22:19:30",
+   "text": "这就是历史优秀的匹配机制，你有完颜构，我有赵亮",
+   "status": "completed",
+   "mentions": [],
+   "note": "同上"
+  },
+  {
+   "comment_id": "24:1406:1548783362:2026-09-06 00:24:25",
+   "text": "到了赵亮杀了一大波[fn=32]",
+   "status": "completed",
+   "mentions": [],
+   "note": "同上"
+  },
+  {
+   "comment_id": "17:246:112000213823:2026-09-06 03:06:28",
+   "text": "黜龙帮曾经致敬过这段",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 3,
+     "surface": "黜龙帮",
+     "entity_id": "work-chulong",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "11:265:119191732763:2026-09-06 00:23:53",
+   "text": "黜龙里不是改得很好嘛哈哈哈，改成蒋捍吧，捍和子翼也有关联",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 2,
+     "surface": "黜龙",
+     "entity_id": "work-chulong",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "59:798:900066336248:2026-09-06 18:21:39",
+   "text": "希望不要熊狼狗化就行，看小说其实最怕的就是不稳定",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 4,
+     "end": 7,
+     "surface": "熊狼狗",
+     "entity_id": "person-xionglanggou",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "16:461:854051830859:2026-09-06 00:12:05",
+   "text": "有点玖勉励汪伯彦做京兆尹的感觉",
+   "status": "completed",
+   "mentions": [],
+   "note": "本书情节相关，无其他作品名词"
+  },
+  {
+   "comment_id": "3:470:37954031:2026-09-06 07:00:15",
+   "text": "是勋：哎玛，好悬啊。",
+   "status": "completed",
+   "mentions": [],
+   "note": "「是勋」无法确认所指作品"
+  },
+  {
+   "comment_id": "47:516:765278531:2026-09-06 00:15:01",
+   "text": "和李云龙一样，发大财了，整整一个骑兵营的装备建制。",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 1,
+     "end": 4,
+     "surface": "李云龙",
+     "entity_id": "character-liyunlong",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "47:830:120310370949:2026-09-06 02:30:41",
+   "text": "估计是没有旅长啥的来抢了",
+   "status": "completed",
+   "mentions": [],
+   "note": "「旅长」承接父评论的《亮剑》，此处不重复标"
+  },
+  {
+   "comment_id": "55:605:1747797231:2026-09-06 19:13:56",
+   "text": "如董卓见公孙珣项羽刃故事",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 4,
+     "end": 7,
+     "surface": "公孙珣",
+     "entity_id": "character-gongsunxun",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "59:132:854012661295:2026-09-06 08:57:41",
+   "text": "我重新去看了一遍那个情节，主要是吕布杀了曹操，诬陷贾文和，杀了自己老部下。然后珣?是打算再杀一批骑墙派的。但是还是那个说法，吕布随便怎么死，就让他正常的死法都行，车裂，腰斩，水溺都没有问题，粪杀算什么？而且后面田丰也就这个事情“质问”了珣?用，不过点到为止了",
+   "status": "completed",
+   "mentions": [],
+   "note": "吕布、曹操、贾文和、田丰为历史/《三国演义》人物，讨论的是《覆汉》情节，仅标书名与公孙珣"
+  },
+  {
+   "comment_id": "59:146:800013604461:2026-09-06 23:56:52",
+   "text": "他最初跟曹操的交往，小心翼翼的去看了那口井，很典型的怀有对天命的敬畏和向往，再想想他第一次去见袁本初？\n当然你想按自己的方式解读，没问题，只是作者显然跟你想的不一样。甚至我可以确定的说，从粪杀到保全，都是作者一脉相承的思路，都是角色逆天改命达到心里锚点的情绪投射，很体现人性，很好，人物形象立体起来了",
+   "status": "completed",
+   "mentions": [],
+   "note": "同上（「珣」字后为乱码，未标）"
+  },
+  {
+   "comment_id": "59:422:800013604461:2026-09-06 19:08:00",
+   "text": "公孙珣作为穿越者的儿子，他从小就熟知同时代所有历史名人的事迹、能力和结局，他甚至知道未来两千年的政治制度演变，那些对所有开国之君都无比重要的事情，对他来说反而没那么重要，甚至那些事都可以回去先问问老娘。那么对他重要的事情是什么？简而言之，就是曹操。他从小就熟知的位面之子，在他心中重于泰山。",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 3,
+     "surface": "公孙珣",
+     "entity_id": "character-gongsunxun",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "59:494:800013604461:2026-09-06 01:35:56",
+   "text": "既然要说书，那就按书里的设定，阿珣不是一般人，他开挂的啊，他知道所有的版本答案。除了创业初期，后面他的人生已经逐渐无趣了，这个跟其他开国之君殚精竭虑为新朝设定百年大计完全不同。",
+   "status": "completed",
+   "mentions": [],
+   "note": "同上"
+  },
+  {
+   "comment_id": "59:514:854012661295:2026-09-06 16:32:16",
+   "text": "公孙珣只是听她妈转述了一下三国演义的部分故事，对重点角色有评价与生平介绍。不像我们现代人在电视或者书本上看了多次三国演义对里面角色有偏爱。而且因为珣?的“搅风搅雨”世界线早就乱成一团，对他来说老妈的剧透只能作为参考了，每个他遇到的人都只能重新去认识，毕竟橘生淮南则为橘，生于淮北则为枳",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 3,
+     "surface": "公孙珣",
+     "entity_id": "character-gongsunxun",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "59:687:800013604461:2026-09-06 01:51:07",
+   "text": "算了，原来是你没看懂他为啥情绪失控",
+   "status": "completed",
+   "mentions": [],
+   "note": "同上"
+  },
+  {
+   "comment_id": "59:742:854012661295:2026-09-06 09:23:05",
+   "text": "申明我本人不玩三国游戏，三国就看了点电视剧，存粹小说党，对吕布只有武力天花板+三姓家奴的了解。单从《覆汉》看吕布对公孙珣是没有什么反复的，甚至有崇拜和向往。珣?从来都没把他放在自己手下过，吕布是在单干，或者在是敌人手下。自古论迹不论心，公孙珣杀他吕布可以，但是“粪杀”这种身体精神双重顶级侮辱不行。",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 50,
+     "end": 52,
+     "surface": "覆汉",
+     "entity_id": "work-fuhan",
+     "status": "confirmed"
+    },
+    {
+     "start": 57,
+     "end": 60,
+     "surface": "公孙珣",
+     "entity_id": "character-gongsunxun",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "59:759:854012661295:2026-09-06 01:38:17",
+   "text": "要黑的人，如新燕书里高光时刻都要暗搓搓阴阳怪气。要吹捧的人怎么都能吹。珣?可以怒，可以正大光明整治吕布，这样还可以警告其余反复无常的小人，这个粪杀算什么。反而会被一些爱惜珣?羽毛的大臣刻意隐藏这件事。珣?是个土生土长的大汉人，对于“生死”是很看重的，一死足以警示世人了。",
+   "status": "completed",
+   "mentions": [],
+   "note": "同上"
+  },
+  {
+   "comment_id": "59:806:854012661295:2026-09-06 01:07:11",
+   "text": "比如粪杀吕布什么的，就不像即将成帝的珣?做的事，公孙珣后期做的事可以说是无事不可与人言，没必要为了这么个货色脏手。而且比较曾经有过一段交集，没必要",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 24,
+     "end": 27,
+     "surface": "公孙珣",
+     "entity_id": "character-gongsunxun",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "59:877:800013604461:2026-09-06 19:01:46",
+   "text": "你所有的理解，都基于阿珣是一个正常的开国之君，正常来说，他人生中最重要的时刻是登基，最重要的事情有很多，新朝的制度建设、人事任用都重于泰山，曹操不过是争霸路上的一个过客，赢了就翻篇，成为过眼云烟，对不对？然而并不是，你这个前提就错了，阿珣并不是一个正常的开国之君，请记住，我再说一遍，阿珣是个挂逼！",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 10,
+     "end": 12,
+     "surface": "阿珣",
+     "entity_id": "character-gongsunxun",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "59:1022:854012661295:2026-09-06 16:23:05",
+   "text": "你这说的我就更不懂了，杀曹操怎么了？珣?自己下令杀的曹操啊，怎么可能为了曹操，要虐杀张三李四之辈。说实话曹操，刘备等人的政治理念和公孙珣不同，但都是为了平定天下探索不同道路的先驱。所以曹操死，刘备死，公孙珣是有准备，而且是一定会死的。总不能说三国演义里曹操杀吕布情节，因为珣?干涉反转所以发怒吧",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 65,
+     "end": 68,
+     "surface": "公孙珣",
+     "entity_id": "character-gongsunxun",
+     "status": "confirmed"
+    },
+    {
+     "start": 121,
+     "end": 125,
+     "surface": "三国演义",
+     "entity_id": "work-sanguo",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "59:1030:854012661295:2026-09-06 01:44:39",
+   "text": "他没有开挂，他妈这么多年都被同化了，他更没有切身感受了，他的性格底色是大汉这个环境造就的。珣?出仕以后基本和大娘聚少离多，书里很多次提到他有时候听不太懂大娘的有些现代话。珣?是一直知道吕布是条养不熟的白眼狼，怎么可能对于一个既定事实有那么大的情绪起伏，只会觉得事实验证了，然后杀了这个人警示人心",
+   "status": "completed",
+   "mentions": [],
+   "note": "同上"
+  },
+  {
+   "comment_id": "59:1156:800013604461:2026-09-06 19:14:29",
+   "text": "当公孙珣灭高句丽走上争霸路的时候，曹操就是他心中的锚点，是他追求人生价值的目标。为此他小心翼翼的尝试接近、观察、交往，书中都有详细描写，这与他对待袁本初的态度截然不同。书迷都说阿珣的英雄气写的很好，但他自己心中一定是认可曹操的英雄气的。当终于战胜曹操，达到人生锚点的时刻，就是他自认为的最重要的时刻。",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 1,
+     "end": 4,
+     "surface": "公孙珣",
+     "entity_id": "character-gongsunxun",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "59:1538:854012661295:2026-09-06 01:28:55",
+   "text": "珣?怎么可能会在乎后世言论，“知我罪我，其惟春秋”",
+   "status": "completed",
+   "mentions": [],
+   "note": "「知我罪我，其惟春秋」为《论语》典故，不标"
+  },
+  {
+   "comment_id": "59:1552:854012661295:2026-09-06 09:30:22",
+   "text": "不过尊重个人想法，我主要是为了讲清楚我个人对吕布死法不当的观点。在我这里吕布不过是个无足轻重的配角，没必要让公孙珣白璧微瑕，后世天下人想起这个惊世骇人的死法时，公孙珣怎么可能不被提及。可以说没有这个死法，吕布在这个时空不过是朵大浪花，但这个别致死法和珣?开国皇帝让他名流史册了。酷吏也想不出这法子",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 54,
+     "end": 57,
+     "surface": "公孙珣",
+     "entity_id": "character-gongsunxun",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "59:1564:854012661295:2026-09-06 22:54:38",
+   "text": "写太多了，搞了个长图。我没看三国演义的书，对书里的人物没有明显偏向，这可能导致我们两个观点的不同。我觉得我和珣?的思想状态相似，都是对那些三国人物一知半解，只知道一个评价一点事迹，所以我认为珣?对曹操的感情是故交，是安民为重政策的同志，却也是争霸路上的敌人，类似对待许攸的感觉。",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 14,
+     "end": 18,
+     "surface": "三国演义",
+     "entity_id": "work-sanguo",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "59:1603:854012661295:2026-09-06 01:27:21",
+   "text": "建立新朝本来就要严肃法度，最起码要批层皮吧，那个时候珣?都40多了吧，说实话久居高位的人，没这么情绪化。珣?的作为本来就是再造乾坤，就是尧舜，文景一样的人物。",
+   "status": "completed",
+   "mentions": [],
+   "note": "同上"
+  },
+  {
+   "comment_id": "59:1611:854012661295:2026-09-06 01:49:34",
+   "text": "之前黄巾之乱有个张太守（职务不记得了）觊觎 甄大隐的妻子和家财 珣?不就是让娄圭下暗手沉江了？他对于看不惯的人或者极度厌恶的人从来都不惧怕杀人，但是不会特意想个别出心裁的方法去杀",
+   "status": "completed",
+   "mentions": [],
+   "note": "同上"
+  },
+  {
+   "comment_id": "59:1654:854012661295:2026-09-06 23:08:59",
+   "text": "你太看重大娘的剧透了，公孙珣的挂是知道哪些人是有才并放心可用的，安利号数十年的积累，老妈高屋建瓴的见识，以及他自己文武双全的能力。剧透作用在何进身死后基本废掉，后续历史轨迹因公孙珣完全偏向另一个方向。珣?眼里三国的曹操致死都未摆脱汉臣身份，而他要覆汉并“以我为主”再造乾坤，所以曹操没那么重要",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 11,
+     "end": 14,
+     "surface": "公孙珣",
+     "entity_id": "character-gongsunxun",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "59:1798:800013604461:2026-09-06 01:22:57",
+   "text": "不不不，这段很好，阿珣后期简直圣人一般，后世儒生怕不是要吹捧成尧舜，然而粪杀就很情绪化，活生生的人",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 9,
+     "end": 11,
+     "surface": "阿珣",
+     "entity_id": "character-gongsunxun",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "59:1830:854012661295:2026-09-06 01:07:40",
+   "text": "希望覆汉实体书可以改掉这个粪杀部分",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 2,
+     "end": 4,
+     "surface": "覆汉",
+     "entity_id": "work-fuhan",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "59:1845:800013604461:2026-09-06 15:06:40",
+   "text": "你还是没看透，“吕布怎么死都行”，你只看懂了表面，这事儿甚至跟吕布都没太大关系，换张三李四来做这件事都会让阿珣破防，进而被泄愤式的虐杀，大约只有刘备能例外，因为问题的根源在曹操，明白吗？",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 53,
+     "end": 55,
+     "surface": "阿珣",
+     "entity_id": "character-gongsunxun",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "59:2005:854012661295:2026-09-06 09:15:26",
+   "text": "可以说公孙珣到了这个地步天下谁都可以杀，怎么杀随心所欲了。但这就是需要法度或者自己的准则来约束皇帝自我的时候了，我不知道作者为什么要专门创造个粪杀来。纵观历史这种反复无常的小人比比皆是，中原死法基本是枭首，就地处决等，直接杀了就完了（另简单问了ai，是否有粪杀这种刑法，可阅截图。）粪杀主要是虐待精神",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 3,
+     "end": 6,
+     "surface": "公孙珣",
+     "entity_id": "character-gongsunxun",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "59:2100:800013604461:2026-09-06 19:19:58",
+   "text": "公孙珣可以接受曹操自戕，也可以接受曹操死于自己的军令，但总而言之，曹操的生死，只能决于他们两人之间，大约就是天下英雄唯操与珣。然而这时候，吕布亦或者其他什么阿猫阿狗跳出来，以近乎儿戏的方式，搅乱了阿珣人生中最重要的仪式感，对他个人来说，大抵相当于在登基大典上撒尿——你算哪根葱啊？于是情绪失控顺理成章",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 3,
+     "surface": "公孙珣",
+     "entity_id": "character-gongsunxun",
+     "status": "confirmed"
+    },
+    {
+     "start": 98,
+     "end": 100,
+     "surface": "阿珣",
+     "entity_id": "character-gongsunxun",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "0:611:1355780929:2026-09-06 03:24:04",
+   "text": "想到隔壁晋末长剑，石勒被锤到土里",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 4,
+     "end": 8,
+     "surface": "晋末长剑",
+     "entity_id": "work-jinmochangjian",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "40:354:854019448339:2026-09-09 21:40:37",
+   "text": "十国千娇，郭绍打萧喜哥吧",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 4,
+     "surface": "十国千娇",
+     "entity_id": "work-shiguoqianjiao",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "40:799:1332405943:2026-09-07 10:19:11",
+   "text": "你记混了，是邵贼长安一战，把胡人雇佣兵堵在长安全杀了",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 6,
+     "end": 8,
+     "surface": "邵贼",
+     "entity_id": "character-shaoxun",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "40:1349:854073162032:2026-09-06 20:18:25",
+   "text": "好像晋末长剑里面的一个场景，胡人在城里强劫，城门落下开杀",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 2,
+     "end": 6,
+     "surface": "晋末长剑",
+     "entity_id": "work-jinmochangjian",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "40:1545:1478423200:2026-09-06 20:35:38",
+   "text": "绍贼堵城直接啥5000",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 2,
+     "surface": "绍贼",
+     "entity_id": "character-shaoxun",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "15:857:800132191860:2026-09-06 11:09:38",
+   "text": "如果是这样以作者过去之信用还是可能在一两年內完本的。最怕就是像赘婿的作者那样，前期小说节奏快的确精彩，后期坠入思想文化社会制度建设的魔怔之中（知识分子想追寻个制度以为万世开太平的普遍情结），现在小说写的是纠结沉重情节拖拉几乎烂尾令人失望。",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 31,
+     "end": 33,
+     "surface": "赘婿",
+     "entity_id": "work-zhuixu",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "15:1986:800132191860:2026-09-06 10:32:58",
+   "text": "其实本书最精彩的部分到此已经过了大半，从破烂北流小子如何靠智慧勇气一步步走到高位，与那时代最优秀的人物交往互动，走向历史舞台的中心。而刘乘一旦大权在握开始争霸其实爽点就开始下降了，情节还是快点好。千万别写成三国，群英辈出，一打几十上百年。覆汉为了让三国英杰们多些出镜成悲剧英雄，后面情节就有些拖拉了。",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 119,
+     "end": 121,
+     "surface": "覆汉",
+     "entity_id": "work-fuhan",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "10:822:120000111746:2026-09-06 00:12:30",
+   "text": "章节名就叫《保全》好了[fn=31]",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 6,
+     "end": 8,
+     "surface": "保全",
+     "entity_id": "setting-baoquan",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "10:334:120472723692:2026-09-09 10:57:38",
+   "text": "绷不住了",
+   "status": "completed",
+   "mentions": [],
+   "note": "无可标注的其他作品名词"
+  },
+  {
+   "comment_id": "10:1519:2499425672:2026-09-06 16:51:21",
+   "text": "绍宋好就好在保全这一章[fn=58]",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 2,
+     "surface": "绍宋",
+     "entity_id": "work-shaosong",
+     "status": "confirmed"
+    },
+    {
+     "start": 6,
+     "end": 8,
+     "surface": "保全",
+     "entity_id": "setting-baoquan",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "10:1970:854022678793:2026-09-06 07:14:16",
+   "text": "[fn=31]如绍宋故事",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 8,
+     "end": 10,
+     "surface": "绍宋",
+     "entity_id": "work-shaosong",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "-1:1001:800176386956:2026-09-06 00:24:18",
+   "text": "完蛋，这几部书，也就是绍宋救驾有好报，其余都……",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 11,
+     "end": 13,
+     "surface": "绍宋",
+     "entity_id": "work-shaosong",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "12:1019:917628421:2026-09-06 13:19:32",
+   "text": "老蒋：将来我和贾诩仁保忠陈斌坐一桌，看看谁写的忠字最好看",
+   "status": "completed",
+   "mentions": [],
+   "note": "历史人物，不标"
+  },
+  {
+   "comment_id": "21:1210:120313347075:2026-09-06 01:34:00",
+   "text": "上一个能文能武是祖安王曲端吧？",
+   "status": "completed",
+   "mentions": [],
+   "note": "历史人物，不标"
+  },
+  {
+   "comment_id": "1:1350:1332405943:2026-09-07 10:02:23",
+   "text": "哈哈，然后全便宜了一个姓邵的叼毛，老婆家产都被人偷了",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 11,
+     "end": 14,
+     "surface": "姓邵的",
+     "entity_id": "character-shaoxun",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "9:1592:411652547:2026-09-19 02:20:20",
+   "text": "我直接碧蓝航线+闪耀优俊少女双修[fn=43]",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 3,
+     "end": 7,
+     "surface": "碧蓝航线",
+     "entity_id": "work-bilanhangxian",
+     "status": "confirmed"
+    },
+    {
+     "start": 8,
+     "end": 14,
+     "surface": "闪耀优俊少女",
+     "entity_id": "work-youjunshaonv",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "31:1495:601295906:2026-09-06 09:31:00",
+   "text": "以后不用请斩沂中了，改斩张重",
+   "status": "completed",
+   "mentions": [],
+   "note": "无法确认所指"
+  },
+  {
+   "comment_id": "35:586:835703793:2026-09-06 10:32:14",
+   "text": "潜伏里的人",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 2,
+     "surface": "潜伏",
+     "entity_id": "work-qianfu",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "35:748:120472723692:2026-09-09 11:07:55",
+   "text": "应该是陆桥山被老余他媳妇枪杀的剧情那一段，这个人是李涯的手下？",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 3,
+     "end": 6,
+     "surface": "陆桥山",
+     "entity_id": "character-luqiaoshan",
+     "status": "confirmed"
+    },
+    {
+     "start": 7,
+     "end": 9,
+     "surface": "老余",
+     "entity_id": "character-yuzecheng",
+     "status": "confirmed"
+    },
+    {
+     "start": 25,
+     "end": 27,
+     "surface": "李涯",
+     "entity_id": "character-luya",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "35:1358:854035440190:2026-09-10 12:57:58",
+   "text": "不是，是钱思明那段儿，本来李涯要把钱思明装箱子里送去台湾，结果装箱子里送过去的是刘闪[fn=31]",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 4,
+     "end": 7,
+     "surface": "钱思明",
+     "entity_id": "character-qiansiming",
+     "status": "confirmed"
+    },
+    {
+     "start": 13,
+     "end": 15,
+     "surface": "李涯",
+     "entity_id": "character-luya",
+     "status": "confirmed"
+    },
+    {
+     "start": 40,
+     "end": 42,
+     "surface": "刘闪",
+     "entity_id": "character-liushan",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "12:1732:496287313:2026-09-06 11:41:01",
+   "text": "堪比仁多保忠",
+   "status": "completed",
+   "mentions": [],
+   "note": "历史人物，不标"
+  },
+  {
+   "comment_id": "35:1747:171400824:2026-09-12 10:50:21",
+   "text": "水浒传宋江提反诗\n自幼曾攻经史，长成亦有权谋。\n恰如猛虎卧荒丘，潜伏爪牙忍受。\n不幸刺文双颊，那堪配在江州。\n他年若得报冤仇，血染浔阳江口！",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 3,
+     "surface": "水浒传",
+     "entity_id": "work-shuihu",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "1:1843:119099818003:2026-09-06 11:37:35",
+   "text": "然后媳妇裴氏被一个姓邵的黄毛拐走了",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 9,
+     "end": 12,
+     "surface": "姓邵的",
+     "entity_id": "character-shaoxun",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "34:1032:120003719148:2026-09-06 03:18:42",
+   "text": "参考血色衣冠李世民和刘秀的面板  武力估计就六七十吧",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 2,
+     "end": 6,
+     "surface": "血色衣冠",
+     "entity_id": "work-xueseyiguan",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "34:2053:935263484:2026-09-15 04:17:29",
+   "text": "可惜赵玖射歪了",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 2,
+     "end": 4,
+     "surface": "赵玖",
+     "entity_id": "character-zhaojiu",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "52:2069:120214494819:2026-09-06 00:22:58",
+   "text": "刘阿干免不了将来得一个魏子越的结果",
+   "status": "completed",
+   "mentions": [],
+   "note": "「刘阿干」「魏子越」为《覆汉》配角，查证不足，未标"
+  },
+  {
+   "comment_id": "52:600:749456191:2026-09-06 04:30:42",
+   "text": "换其他老人听到许攸那话都会把他绑回去见珣狗，偏偏是魏越[fn=40]",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 19,
+     "end": 21,
+     "surface": "珣狗",
+     "entity_id": "character-gongsunxun",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "52:941:2879513169:2026-09-06 00:41:45",
+   "text": "确实，但是魏子越现在看比刘阿干可惜很多。",
+   "status": "completed",
+   "mentions": [],
+   "note": "同上"
+  },
+  {
+   "comment_id": "10:2101:120285625313:2026-09-07 10:12:39",
+   "text": "准备行赵玖莫须有敲打之事！",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 3,
+     "end": 5,
+     "surface": "赵玖",
+     "entity_id": "character-zhaojiu",
+     "status": "confirmed"
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "records": 71,
+  "mentions": 52,
+  "underlined": 52,
+  "entities": 23,
+  "status_counts": {
+   "completed": 71
+  },
+  "entity_status_counts": {
+   "ready": 23
+  }
+ }
+}

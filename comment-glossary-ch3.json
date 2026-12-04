@@ -1,0 +1,591 @@
+{
+ "schema": "comment-glossary/v1",
+ "run_id": "夜无疆_杀穿诸敌/glossary-v1",
+ "id_scheme": "chapter-comments/commentKey/v1",
+ "generated_at": "2026-12-04T07:47:53Z",
+ "source": {
+  "kind": "site_comment_data",
+  "file": "/Users/moomin/WorkBuddy/编辑器/chapter-comments/comment-data-ch3.json",
+  "tags": [
+   "明确提及其他书籍/作者/其他领域的作品如游戏影视",
+   "提及其他作者或其他作品",
+   "引用旧作或其他作品"
+  ],
+  "file_name": "tagged_comments.csv",
+  "main_count": 1968,
+  "text_source": "site_comment_data"
+ },
+ "entities": [
+  {
+   "id": "character-wujiaowu",
+   "name": "五条悟",
+   "type": "character",
+   "work": "《咒术回战》",
+   "summary": "《咒术回战》中的特级咒术师，自称「最强」，以白发、遮眼罩的形象和「无量空处」等术式闻名；「2.5 条悟」是读者对某段剧情的戏称。",
+   "status": "ready",
+   "aliases": [
+    "五条悟",
+    "2.5条悟"
+   ],
+   "sources": [
+    {
+     "title": "咒术回战（百度百科）",
+     "url": "https://baike.baidu.com/item/%E5%92%92%E6%9C%AF%E5%9B%9E%E6%88%98"
+    },
+    {
+     "title": "五条悟（百度百科）",
+     "url": "https://baike.baidu.com/item/%E4%BA%94%E6%9D%A1%E6%82%9F"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "person-tcdn",
+   "name": "天蚕土豆",
+   "type": "person",
+   "work": "网络作家（阅文）",
+   "summary": "网络作家，代表作《斗破苍穹》《武动乾坤》《大主宰》《元尊》，以直播写作闻名，读者昵称「土豆」。",
+   "status": "ready",
+   "aliases": [
+    "天蚕土豆",
+    "土豆"
+   ],
+   "sources": [
+    {
+     "title": "天蚕土豆（起点中文网作者页）",
+     "url": "https://my.qidian.com/author/1019021/"
+    },
+    {
+     "title": "大主宰（起点中文网）",
+     "url": "https://book.qidian.com/info/2750457/"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04",
+   "official_url": "https://my.qidian.com/author/1019021/"
+  },
+  {
+   "id": "setting-shaolin72",
+   "name": "少林七十二绝技",
+   "type": "setting",
+   "work": "金庸武侠",
+   "summary": "金庸武侠小说中少林派的绝技体系，共七十二项，每项都需对应的佛法或内功心法，强练会走火入魔。",
+   "status": "ready",
+   "aliases": [
+    "少林七十二绝技"
+   ],
+   "sources": [
+    {
+     "title": "天龙八部（中文维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E9%BE%99%E5%85%AB%E9%83%A8"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "ability-borezhang",
+   "name": "般若掌",
+   "type": "ability",
+   "work": "金庸武侠",
+   "summary": "金庸武侠设定「少林七十二绝技」中的一项掌法。",
+   "status": "ready",
+   "aliases": [
+    "般若掌"
+   ],
+   "sources": [
+    {
+     "title": "天龙八部（中文维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E9%BE%99%E5%85%AB%E9%83%A8"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "person-cjdxl",
+   "name": "纯洁滴小龙",
+   "type": "person",
+   "work": "网络作家（起点中文网）",
+   "summary": "网络作家，笔名「纯洁滴小龙」，读者昵称「肥龙」，代表作《捞尸人》。",
+   "status": "ready",
+   "aliases": [
+    "纯洁滴小龙",
+    "肥龙"
+   ],
+   "sources": [
+    {
+     "title": "纯洁滴小龙（起点中文网作者页）",
+     "url": "https://my.qidian.com/author/3780268/"
+    },
+    {
+     "title": "捞尸人（起点中文网）",
+     "url": "https://book.qidian.com/info/1041637443/"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04",
+   "official_url": "https://my.qidian.com/author/3780268/"
+  },
+  {
+   "id": "work-laoshiren",
+   "name": "捞尸人",
+   "type": "work",
+   "work": "纯洁滴小龙 · 起点",
+   "summary": "纯洁滴小龙的灵异网络小说（2022 起，起点）。",
+   "status": "ready",
+   "aliases": [
+    "捞尸人"
+   ],
+   "sources": [
+    {
+     "title": "捞尸人（起点中文网）",
+     "url": "https://book.qidian.com/info/1041637443/"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04",
+   "official_url": "https://book.qidian.com/info/1041637443/"
+  },
+  {
+   "id": "item-jingubang",
+   "name": "金箍棒",
+   "type": "item",
+   "work": "《西游记》",
+   "summary": "《西游记》中孙悟空使用的兵器，原为大禹治水时的定海神针铁，可随心意变化大小。",
+   "status": "ready",
+   "aliases": [
+    "金箍棒"
+   ],
+   "sources": [
+    {
+     "title": "Journey to the West（英文维基百科）",
+     "url": "https://en.wikipedia.org/wiki/Journey_to_the_West"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "item-jiuchidingpa",
+   "name": "九齿钉耙",
+   "type": "item",
+   "work": "《西游记》",
+   "summary": "《西游记》中猪八戒的兵器，全名上宝沁金耙。",
+   "status": "ready",
+   "aliases": [
+    "九齿钉耙"
+   ],
+   "sources": [
+    {
+     "title": "Journey to the West（英文维基百科）",
+     "url": "https://en.wikipedia.org/wiki/Journey_to_the_West"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "character-bailishouyue",
+   "name": "百里守约",
+   "type": "character",
+   "work": "《王者荣耀》",
+   "summary": "《王者荣耀》中的射手英雄，以远程狙击为特色。",
+   "status": "ready",
+   "aliases": [
+    "百里守约"
+   ],
+   "sources": [
+    {
+     "title": "王者荣耀（中文维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/%E7%8E%8B%E8%80%85%E8%8D%A3%E8%80%80"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "ability-xixing",
+   "name": "吸星大法",
+   "type": "ability",
+   "work": "《笑傲江湖》",
+   "summary": "金庸《笑傲江湖》中日月神教教主任我行的武功，可吸取他人内力。",
+   "status": "ready",
+   "aliases": [
+    "吸星大法"
+   ],
+   "sources": [
+    {
+     "title": "笑傲江湖（中文维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/%E7%AC%91%E5%82%B2%E6%B1%9F%E6%B9%96"
+    },
+    {
+     "title": "任我行（中文维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/%E4%BB%BB%E6%88%91%E8%A1%8C"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "ability-qiankun",
+   "name": "乾坤大挪移",
+   "type": "ability",
+   "work": "《倚天屠龙记》",
+   "summary": "金庸《倚天屠龙记》中明教的镇教神功，共七层，可激发自身潜力并转移攻击劲力。",
+   "status": "ready",
+   "aliases": [
+    "乾坤大挪移"
+   ],
+   "sources": [
+    {
+     "title": "倚天屠龙记（中文维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/%E5%80%9A%E5%A4%A9%E5%B1%A0%E9%BE%99%E8%AE%B0"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "character-pikachu",
+   "name": "皮卡丘",
+   "type": "character",
+   "work": "《宝可梦》",
+   "summary": "《宝可梦》系列的电属性宝可梦，主角小智的搭档，绝招是十万伏特。",
+   "status": "ready",
+   "aliases": [
+    "皮卡丘"
+   ],
+   "sources": [
+    {
+     "title": "Pokémon（英文维基百科）",
+     "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon"
+    },
+    {
+     "title": "皮卡丘（中文维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/%E7%9A%AE%E5%8D%A1%E4%B8%98"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "character-xiaoyan",
+   "name": "萧炎",
+   "type": "character",
+   "work": "《斗破苍穹》",
+   "summary": "《斗破苍穹》主角，从家族中的废柴少年一步步成长为强者。",
+   "status": "ready",
+   "aliases": [
+    "萧炎"
+   ],
+   "sources": [
+    {
+     "title": "斗破苍穹（中文维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/%E6%96%97%E7%A0%B4%E8%8B%8D%E7%A9%B9"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "character-huntianti",
+   "name": "魂天帝",
+   "type": "character",
+   "work": "《斗破苍穹》",
+   "summary": "《斗破苍穹》中的最终反派，魂族族长。",
+   "status": "ready",
+   "aliases": [
+    "魂天帝"
+   ],
+   "sources": [
+    {
+     "title": "斗破苍穹（中文维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/%E6%96%97%E7%A0%B4%E8%8B%8D%E7%A9%B9"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "character-hanli",
+   "name": "韩立",
+   "type": "character",
+   "work": "《凡人修仙传》",
+   "summary": "《凡人修仙传》主角，出身平凡的修士，以谨慎稳健著称，打不过就跑，被读者戏称「韩跑跑」「韩老魔」，后期被尊称「韩天尊」。",
+   "status": "ready",
+   "aliases": [
+    "韩立",
+    "韩跑跑",
+    "韩老魔",
+    "韩天尊"
+   ],
+   "sources": [
+    {
+     "title": "凡人修仙传（起点中文网）",
+     "url": "https://book.qidian.com/info/107580/"
+    },
+    {
+     "title": "凡人修仙传（中文维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/%E5%87%A1%E4%BA%BA%E4%BF%AE%E4%BB%99%E4%BC%A0"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  }
+ ],
+ "records": [
+  {
+   "comment_id": "126:953:120482916233:2026-09-06 11:05:11",
+   "text": "2.5条悟",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 5,
+     "surface": "2.5条悟",
+     "entity_id": "character-wujiaowu",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "-1:1044:120222456315:2026-09-07 08:40:51",
+   "text": "不行你也学土豆直播写吧",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 5,
+     "end": 7,
+     "surface": "土豆",
+     "entity_id": "person-tcdn",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "92:1102:854026072909:2026-09-06 03:29:42",
+   "text": "少林七十二绝技:般若掌",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 7,
+     "surface": "少林七十二绝技",
+     "entity_id": "setting-shaolin72",
+     "status": "confirmed"
+    },
+    {
+     "start": 8,
+     "end": 11,
+     "surface": "般若掌",
+     "entity_id": "ability-borezhang",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "-1:1479:855108612866:2026-09-06 07:23:20",
+   "text": "红毛你虽不胖，但远不如肥龙稳定持久",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 11,
+     "end": 13,
+     "surface": "肥龙",
+     "entity_id": "person-cjdxl",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "-1:136:855108612866:2026-09-06 09:12:49",
+   "text": "捞尸人的作者",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 3,
+     "surface": "捞尸人",
+     "entity_id": "work-laoshiren",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "98:1740:2834219802:2026-09-06 03:11:20",
+   "text": "金箍棒比不过九齿钉耙品级，但是还看?用的人",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 3,
+     "surface": "金箍棒",
+     "entity_id": "item-jingubang",
+     "status": "confirmed"
+    },
+    {
+     "start": 6,
+     "end": 10,
+     "surface": "九齿钉耙",
+     "entity_id": "item-jiuchidingpa",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "98:1252:854053716059:2026-09-06 06:13:05",
+   "text": "光看品级确实是这样的，金箍棒是老君单独炼来量海的，九齿钉耙是太上老君炼的礼器，用来送给玉帝的，相当于贡品",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 11,
+     "end": 14,
+     "surface": "金箍棒",
+     "entity_id": "item-jingubang",
+     "status": "confirmed"
+    },
+    {
+     "start": 25,
+     "end": 29,
+     "surface": "九齿钉耙",
+     "entity_id": "item-jiuchidingpa",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "84:1816:120162008272:2026-10-11 02:46:58",
+   "text": "这就是妥妥的百里守约，经济都吃满了，一直狙，狙又狙不中，团战打完了还最后被逮到平A几下，死了",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 6,
+     "end": 10,
+     "surface": "百里守约",
+     "entity_id": "character-bailishouyue",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "58:1866:119190395645:2026-09-06 09:04:55",
+   "text": "在这里，应该叫吸星大法或者乾坤大挪移",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 7,
+     "end": 11,
+     "surface": "吸星大法",
+     "entity_id": "ability-xixing",
+     "status": "confirmed"
+    },
+    {
+     "start": 13,
+     "end": 18,
+     "surface": "乾坤大挪移",
+     "entity_id": "ability-qiankun",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "133:747:800170579461:2026-09-06 07:31:26",
+   "text": "皮卡丘好歹能十万伏特啊，齐可是拉完了",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 3,
+     "surface": "皮卡丘",
+     "entity_id": "character-pikachu",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "133:2425:854039334859:2026-09-07 08:19:36",
+   "text": "我那么可爱的皮卡丘，是这路边一条能比的",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 6,
+     "end": 9,
+     "surface": "皮卡丘",
+     "entity_id": "character-pikachu",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "48:2515:854007047391:2026-09-06 03:47:47",
+   "text": "我叫萧炎，此时我正在被魂天帝追杀，但是我一点都不方，因为他的马没有我的快[fn=31]",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 2,
+     "end": 4,
+     "surface": "萧炎",
+     "entity_id": "character-xiaoyan",
+     "status": "confirmed"
+    },
+    {
+     "start": 11,
+     "end": 14,
+     "surface": "魂天帝",
+     "entity_id": "character-huntianti",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "48:1467:855128101825:2026-09-15 09:50:24",
+   "text": "什么马来着",
+   "status": "completed",
+   "mentions": [],
+   "note": "追问上一条的「马」，无其他作品名词"
+  },
+  {
+   "comment_id": "128:2577:129824014096:2026-09-06 03:58:56",
+   "text": "杀人诛心秦老魔，救苦救难韩天尊[fn=32]",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 12,
+     "end": 15,
+     "surface": "韩天尊",
+     "entity_id": "character-hanli",
+     "status": "confirmed"
+    }
+   ],
+   "note": "「秦老魔」查无可靠来源（原句为「杀人放火厉飞雨，救苦救难韩天尊」），仅标韩天尊"
+  },
+  {
+   "comment_id": "166:2619:1420300658:2026-09-06 19:59:04",
+   "text": "捞尸人完结了之前看两本还能凑出来两张保底月票，现在只剩夜无疆了这个月底估计一个月票都凑不出来。",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 3,
+     "surface": "捞尸人",
+     "entity_id": "work-laoshiren",
+     "status": "confirmed"
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "records": 15,
+  "mentions": 19,
+  "underlined": 19,
+  "entities": 15,
+  "status_counts": {
+   "completed": 15
+  },
+  "entity_status_counts": {
+   "ready": 15
+  }
+ }
+}

@@ -1,0 +1,3560 @@
+{
+ "schema": "comment-glossary/v1",
+ "run_id": "剑烛大荒_小章居士/glossary-v1",
+ "id_scheme": "chapter-comments/commentKey/v1",
+ "generated_at": "2026-12-04T07:47:53Z",
+ "source": {
+  "kind": "site_comment_data",
+  "file": "/Users/moomin/WorkBuddy/编辑器/chapter-comments/comment-data-ch5.json",
+  "tags": [
+   "明确提及其他书籍/作者/其他领域的作品如游戏影视",
+   "提及其他作者或其他作品",
+   "引用旧作或其他作品"
+  ],
+  "file_name": "tagged_comments.csv",
+  "main_count": 1539,
+  "text_source": "site_comment_data"
+ },
+ "entities": [
+  {
+   "id": "person-fenghuo",
+   "name": "烽火戏诸侯",
+   "type": "person",
+   "work": "网络作家（起点中文网）",
+   "summary": "网络作家，代表作《雪中悍刀行》《剑来》《陈二狗的妖孽人生》。",
+   "status": "ready",
+   "aliases": [
+    "烽火戏诸侯",
+    "烽火"
+   ],
+   "sources": [
+    {
+     "title": "烽火戏诸侯（起点中文网作者页）",
+     "url": "https://my.qidian.com/author/4363055/"
+    },
+    {
+     "title": "剑来（起点中文网）",
+     "url": "https://book.qidian.com/info/1012261200/"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04",
+   "official_url": "https://my.qidian.com/author/4363055/"
+  },
+  {
+   "id": "person-jiangnan",
+   "name": "江南",
+   "type": "person",
+   "work": "网络作家、畅销书作家",
+   "summary": "作家江南，代表作《龙族》《九州缥缈录》《天之炽》《此间的少年》，因《龙族》系列更新缓慢常被读者催更。",
+   "status": "ready",
+   "aliases": [
+    "江南",
+    "江南老贼"
+   ],
+   "sources": [
+    {
+     "title": "江南（中文维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/%E6%B1%9F%E5%8D%97"
+    },
+    {
+     "title": "九州·缥缈录（合集）（起点中文网）",
+     "url": "https://book.qidian.com/info/1011945850/"
+    }
+   ],
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Jiangnan.png/500px-Jiangnan.png",
+     "source_page": "https://zh.wikipedia.org/wiki/%E6%B1%9F%E5%8D%97",
+     "caption": "作家江南",
+     "credit": "图片来自 Wikipedia（非自由使用，仅作识别）"
+    }
+   ],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "setting-jiguanghui",
+   "name": "极光会",
+   "type": "setting",
+   "work": "《诡秘之主》",
+   "summary": "《诡秘之主》中的隐秘组织，信奉「真实造物主」，行事狂热极端。",
+   "status": "ready",
+   "aliases": [
+    "极光会"
+   ],
+   "sources": [
+    {
+     "title": "诡秘之主（起点中文网）",
+     "url": "https://book.qidian.com/info/1010868264/"
+    },
+    {
+     "title": "诡秘之主（中文维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/%E8%AF%A1%E7%A7%98%E4%B9%8B%E4%B8%BB"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "work-xuanjian",
+   "name": "玄鉴仙族",
+   "type": "work",
+   "work": "季越人 · 起点",
+   "summary": "季越人的修仙小说（2023 起，起点），以家族修仙为题材。",
+   "status": "ready",
+   "aliases": [
+    "玄鉴仙族",
+    "玄鉴"
+   ],
+   "sources": [
+    {
+     "title": "玄鉴仙族（起点中文网）",
+     "url": "https://book.qidian.com/info/1035420986/"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04",
+   "official_url": "https://book.qidian.com/info/1035420986/"
+  },
+  {
+   "id": "person-zhaizhu",
+   "name": "宅猪",
+   "type": "person",
+   "work": "网络作家（起点中文网）",
+   "summary": "网络作家，代表作《帝尊》《独步天下》《牧神记》《光阴之外》。",
+   "status": "ready",
+   "aliases": [
+    "宅猪"
+   ],
+   "sources": [
+    {
+     "title": "宅猪（起点中文网作者页）",
+     "url": "https://my.qidian.com/author/4362125/"
+    },
+    {
+     "title": "牧神记（起点中文网）",
+     "url": "https://book.qidian.com/info/1009704712/"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04",
+   "official_url": "https://my.qidian.com/author/4362125/"
+  },
+  {
+   "id": "person-qishier",
+   "name": "七十二编",
+   "type": "person",
+   "work": "网络作家（起点中文网）",
+   "summary": "网络作家，代表作《冒牌大英雄》《裁决》。",
+   "status": "ready",
+   "aliases": [
+    "七十二编"
+   ],
+   "sources": [
+    {
+     "title": "七十二编（起点中文网作者页）",
+     "url": "https://my.qidian.com/author/4362285/"
+    },
+    {
+     "title": "冒牌大英雄（起点中文网）",
+     "url": "https://book.qidian.com/info/131957/"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04",
+   "official_url": "https://my.qidian.com/author/4362285/"
+  },
+  {
+   "id": "person-guma",
+   "name": "流浪的蛤蟆",
+   "type": "person",
+   "work": "网络作家（起点中文网）",
+   "summary": "网络作家，代表作《仙葫》，读者昵称「蛤蟆」，常被调侃「烂尾」。",
+   "status": "ready",
+   "aliases": [
+    "流浪的蛤蟆",
+    "蛤蟆",
+    "流浪蛤蟆",
+    "断尾蛤",
+    "烂尾蛤"
+   ],
+   "sources": [
+    {
+     "title": "流浪的蛤蟆（起点中文网作者页）",
+     "url": "https://my.qidian.com/author/421/"
+    },
+    {
+     "title": "仙葫（起点中文网）",
+     "url": "https://book.qidian.com/info/1475169/"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04",
+   "official_url": "https://my.qidian.com/author/421/"
+  },
+  {
+   "id": "work-santi",
+   "name": "三体",
+   "type": "work",
+   "work": "刘慈欣 · 科幻小说",
+   "summary": "刘慈欣的科幻小说三部曲，讲述人类文明与三体文明接触的故事。",
+   "status": "ready",
+   "aliases": [
+    "三体"
+   ],
+   "sources": [
+    {
+     "title": "三体全集（全三册）（起点中文网）",
+     "url": "https://book.qidian.com/info/1001535146/"
+    },
+    {
+     "title": "三体 (小说)（中文维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/%E4%B8%89%E4%BD%93_(%E5%B0%8F%E8%AF%B4)"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "person-togashi",
+   "name": "富㭴义博",
+   "type": "person",
+   "work": "日本漫画家",
+   "summary": "日本漫画家，代表作《幽游白书》《全职猎人》（Hunter × Hunter），《全职猎人》以频繁长期休刊著称。",
+   "status": "ready",
+   "aliases": [
+    "富坚义博",
+    "富坚",
+    "富奸",
+    "富坚老贼"
+   ],
+   "sources": [
+    {
+     "title": "Yoshihiro Togashi（英文维基百科）",
+     "url": "https://en.wikipedia.org/wiki/Yoshihiro_Togashi"
+    },
+    {
+     "title": "富㭴义博（百度百科）",
+     "url": "https://baike.baidu.com/item/%E5%AF%8C%E3%AD%B4%E4%B9%89%E5%8D%9A/65027584"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "person-miura",
+   "name": "三浦建太郎",
+   "type": "person",
+   "work": "日本漫画家",
+   "summary": "日本漫画家，代表作《剑风传奇》（BERSERK），2021 年去世，作品尚未完结。",
+   "status": "ready",
+   "aliases": [
+    "三浦建太郎",
+    "三浦"
+   ],
+   "sources": [
+    {
+     "title": "三浦建太郎（中文维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/%E4%B8%89%E6%B5%A6%E5%BB%BA%E5%A4%AA%E9%83%8E"
+    },
+    {
+     "title": "Kentaro Miura（英文维基百科）",
+     "url": "https://en.wikipedia.org/wiki/Kentaro_Miura"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "person-luoshui",
+   "name": "洛水",
+   "type": "person",
+   "work": "网络作家（起点中文网）",
+   "summary": "网络作家洛水，代表作《知北游》，以更新缓慢著称。",
+   "status": "ready",
+   "aliases": [
+    "洛水"
+   ],
+   "sources": [
+    {
+     "title": "洛水（起点中文网作者页）",
+     "url": "https://my.qidian.com/author/4363003/"
+    },
+    {
+     "title": "知北游（起点中文网）",
+     "url": "https://book.qidian.com/info/18636/"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04",
+   "official_url": "https://my.qidian.com/author/4363003/"
+  },
+  {
+   "id": "work-zhibeiyou",
+   "name": "知北游",
+   "type": "work",
+   "work": "洛水 · 起点",
+   "summary": "洛水的仙侠网络小说（起点）。",
+   "status": "ready",
+   "aliases": [
+    "知北游"
+   ],
+   "sources": [
+    {
+     "title": "知北游（起点中文网）",
+     "url": "https://book.qidian.com/info/18636/"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04",
+   "official_url": "https://book.qidian.com/info/18636/"
+  },
+  {
+   "id": "work-guhuoniao",
+   "name": "从姑获鸟开始",
+   "type": "work",
+   "work": "活儿该 · 起点",
+   "summary": "活儿该的玄幻网络小说（2021 起，起点）。",
+   "status": "ready",
+   "aliases": [
+    "从姑获鸟开始",
+    "姑获鸟"
+   ],
+   "sources": [
+    {
+     "title": "从姑获鸟开始（起点中文网）",
+     "url": "https://book.qidian.com/info/1011321110/"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04",
+   "official_url": "https://book.qidian.com/info/1011321110/"
+  },
+  {
+   "id": "work-longzu",
+   "name": "龙族",
+   "type": "work",
+   "work": "江南 · 奇幻小说",
+   "summary": "江南的奇幻小说系列（2010 起），讲述普通少年路明非卷入屠龙世界的故事。",
+   "status": "ready",
+   "aliases": [
+    "龙族",
+    "龙5",
+    "龙族6"
+   ],
+   "sources": [
+    {
+     "title": "江南（中文维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/%E6%B1%9F%E5%8D%97"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "character-kelaen",
+   "name": "克莱恩·莫雷蒂（愚者）",
+   "type": "character",
+   "work": "《诡秘之主》",
+   "summary": "《诡秘之主》主角，读者昵称「小克」；他在神秘学集会「塔罗会」中隐藏身份，以「愚者」之名被成员尊称为愚者先生。",
+   "status": "ready",
+   "aliases": [
+    "克莱恩",
+    "小克",
+    "愚者"
+   ],
+   "sources": [
+    {
+     "title": "诡秘之主（起点中文网）",
+     "url": "https://book.qidian.com/info/1010868264/"
+    },
+    {
+     "title": "诡秘之主（中文维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/%E8%AF%A1%E7%A7%98%E4%B9%8B%E4%B8%BB"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "person-fangxiang",
+   "name": "方想",
+   "type": "person",
+   "work": "网络作家（起点中文网）",
+   "summary": "网络作家，代表作《卡徒》《师士传说》《不败战神》《修真世界》，以更新慢著称。",
+   "status": "ready",
+   "aliases": [
+    "方想"
+   ],
+   "sources": [
+    {
+     "title": "方想（起点中文网作者页）",
+     "url": "https://my.qidian.com/author/4362261/"
+    },
+    {
+     "title": "卡徒（起点中文网）",
+     "url": "https://book.qidian.com/info/1031950/"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04",
+   "official_url": "https://my.qidian.com/author/4362261/"
+  },
+  {
+   "id": "person-zhaoziyue",
+   "name": "赵子曰",
+   "type": "person",
+   "work": "网络作家",
+   "summary": "网络作家，代表作《蚁贼》《三国之最风流》。",
+   "status": "ready",
+   "aliases": [
+    "赵子曰"
+   ],
+   "sources": [
+    {
+     "title": "蚁贼（百度百科）",
+     "url": "https://baike.baidu.com/item/%E8%9A%81%E8%B4%BC/7286477"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "work-yizei",
+   "name": "蚁贼",
+   "type": "work",
+   "work": "赵子曰 · 网络小说",
+   "summary": "赵子曰的历史小说，以元末红巾军起义为背景，长期未完结。",
+   "status": "ready",
+   "aliases": [
+    "蚁贼"
+   ],
+   "sources": [
+    {
+     "title": "蚁贼（百度百科）",
+     "url": "https://baike.baidu.com/item/%E8%9A%81%E8%B4%BC/7286477"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "person-sanjue",
+   "name": "三天两觉",
+   "type": "person",
+   "work": "网络作家（起点中文网）",
+   "summary": "网络作家，代表作《贩罪》《惊悚乐园》，读者昵称「三渣」。",
+   "status": "ready",
+   "aliases": [
+    "三天两觉",
+    "三渣"
+   ],
+   "sources": [
+    {
+     "title": "三天两觉（起点中文网作者页）",
+     "url": "https://my.qidian.com/author/1389462/"
+    },
+    {
+     "title": "惊悚乐园（起点中文网）",
+     "url": "https://book.qidian.com/info/2597043/"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04",
+   "official_url": "https://my.qidian.com/author/1389462/"
+  },
+  {
+   "id": "person-maibao",
+   "name": "卖报小郎君",
+   "type": "person",
+   "work": "网络作家（起点中文网）",
+   "summary": "网络作家，代表作《大奉打更人》。",
+   "status": "ready",
+   "aliases": [
+    "卖报小郎君"
+   ],
+   "sources": [
+    {
+     "title": "卖报小郎君（起点中文网作者页）",
+     "url": "https://my.qidian.com/author/9639927/"
+    },
+    {
+     "title": "大奉打更人（起点中文网）",
+     "url": "https://book.qidian.com/info/1019664125/"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04",
+   "official_url": "https://my.qidian.com/author/9639927/"
+  },
+  {
+   "id": "work-wudaozongshi",
+   "name": "武道宗师",
+   "type": "work",
+   "work": "爱潜水的乌贼 · 起点",
+   "summary": "爱潜水的乌贼的都市武侠网络小说（2016–2017，起点），主角楼成。",
+   "status": "ready",
+   "aliases": [
+    "武道宗师"
+   ],
+   "sources": [
+    {
+     "title": "武道宗师（起点中文网）",
+     "url": "https://book.qidian.com/info/1004142144/"
+    },
+    {
+     "title": "诡秘之主（中文维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/%E8%AF%A1%E7%A7%98%E4%B9%8B%E4%B8%BB"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04",
+   "official_url": "https://book.qidian.com/info/1004142144/"
+  },
+  {
+   "id": "character-feiduan",
+   "name": "飞段",
+   "type": "character",
+   "work": "《火影忍者》",
+   "summary": "《火影忍者》中「晓」组织的成员，信奉邪神教，以不死之身和诅咒仪式作战。",
+   "status": "ready",
+   "aliases": [
+    "飞段"
+   ],
+   "sources": [
+    {
+     "title": "Naruto（英文维基百科）",
+     "url": "https://en.wikipedia.org/wiki/Naruto"
+    },
+    {
+     "title": "Hidan（英文维基百科）",
+     "url": "https://en.wikipedia.org/wiki/Hidan"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "person-huwei",
+   "name": "狐尾的笔",
+   "type": "person",
+   "work": "网络作家（阅文集团白金作家）",
+   "summary": "阅文集团白金作家，本名胡炜，代表作《道诡异仙》《故障乌托邦》《旧域怪诞》，以「癫狂叙事」著称，读者常简称「狐尾」。",
+   "status": "ready",
+   "aliases": [
+    "狐尾的笔",
+    "狐尾",
+    "狐尾佬"
+   ],
+   "sources": [
+    {
+     "title": "狐尾的笔（百度百科）",
+     "url": "https://baike.baidu.com/item/%E7%8B%90%E5%B0%BE%E7%9A%84%E7%AC%94/62275440"
+    },
+    {
+     "title": "做过游戏代练、当过验光师，网文作家「狐尾的笔」（正观新闻）",
+     "url": "https://wap.zhengguannews.cn/news/353274"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04",
+   "official_url": "https://my.qidian.com/author/402481273/"
+  },
+  {
+   "id": "person-huogai",
+   "name": "活儿该",
+   "type": "person",
+   "work": "网络作家（起点中文网）",
+   "summary": "网络作家，代表作《从姑获鸟开始》。",
+   "status": "ready",
+   "aliases": [
+    "活儿该"
+   ],
+   "sources": [
+    {
+     "title": "活儿该（起点中文网作者页）",
+     "url": "https://my.qidian.com/author/401161921/"
+    },
+    {
+     "title": "从姑获鸟开始（起点中文网）",
+     "url": "https://book.qidian.com/info/1011321110/"
+    },
+    {
+     "title": "活儿该（百度百科）",
+     "url": "https://baike.baidu.com/item/%E6%B4%BB%E5%84%BF%E8%AF%A5"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04",
+   "official_url": "https://my.qidian.com/author/401161921/"
+  },
+  {
+   "id": "setting-xidalu",
+   "name": "西大陆（《诡秘之主》）",
+   "type": "setting",
+   "work": "《诡秘之主》",
+   "summary": "《诡秘之主》世界观里尚未正式展开的大陆。读者常拿「西大陆篇」调侃作者迟迟未写的续作。",
+   "status": "ready",
+   "aliases": [
+    "西大陆"
+   ],
+   "sources": [
+    {
+     "title": "诡秘之主（起点中文网）",
+     "url": "https://book.qidian.com/info/1010868264/"
+    },
+    {
+     "title": "诡秘之主（中文维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/%E8%AF%A1%E7%A7%98%E4%B9%8B%E4%B8%BB"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "work-naruto",
+   "name": "火影忍者",
+   "type": "work",
+   "work": "岸本齐史 · 日本漫画／动画",
+   "summary": "岸本齐史的日本漫画（1999–2014）及同名动画，讲述忍者漩涡鸣人的成长故事。",
+   "status": "ready",
+   "aliases": [
+    "火影忍者",
+    "火影"
+   ],
+   "sources": [
+    {
+     "title": "Naruto（英文维基百科）",
+     "url": "https://en.wikipedia.org/wiki/Naruto"
+    },
+    {
+     "title": "火影忍者（中文维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85"
+    }
+   ],
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Naruto_logo.svg/500px-Naruto_logo.svg.png",
+     "source_page": "https://zh.wikipedia.org/wiki/%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85",
+     "caption": "《火影忍者》标志",
+     "credit": "图片来自 Wikipedia（非自由使用，仅作识别）"
+    }
+   ],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "work-tianxing",
+   "name": "天醒之路",
+   "type": "work",
+   "work": "蝴蝶蓝 · 起点",
+   "summary": "蝴蝶蓝的玄幻小说（起点）。",
+   "status": "ready",
+   "aliases": [
+    "天醒之路"
+   ],
+   "sources": [
+    {
+     "title": "天醒之路（起点中文网）",
+     "url": "https://book.qidian.com/info/3206900/"
+    },
+    {
+     "title": "天醒之路（中文维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E9%86%92%E4%B9%8B%E8%B7%AF"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04",
+   "official_url": "https://book.qidian.com/info/3206900/"
+  },
+  {
+   "id": "person-najiao",
+   "name": "愤怒的香蕉",
+   "type": "person",
+   "work": "网络作家（起点中文网）",
+   "summary": "网络作家，代表作《赘婿》《隐杀》。",
+   "status": "ready",
+   "aliases": [
+    "愤怒的香蕉",
+    "香蕉"
+   ],
+   "sources": [
+    {
+     "title": "愤怒的香蕉（起点中文网作者页）",
+     "url": "https://my.qidian.com/author/4362458/"
+    },
+    {
+     "title": "赘婿（起点中文网）",
+     "url": "https://book.qidian.com/info/1979049/"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04",
+   "official_url": "https://my.qidian.com/author/4362458/"
+  },
+  {
+   "id": "character-ishida",
+   "name": "石田雨龙",
+   "type": "character",
+   "work": "《BLEACH》",
+   "summary": "《BLEACH》（死神／境·界）中的灭却师，主角黑崎一护的同学。",
+   "status": "ready",
+   "aliases": [
+    "石田雨龙",
+    "雨龙"
+   ],
+   "sources": [
+    {
+     "title": "Bleach (manga)（英文维基百科）",
+     "url": "https://en.wikipedia.org/wiki/Bleach_(manga)"
+    },
+    {
+     "title": "BLEACH（中文维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/BLEACH"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "character-haschwalth",
+   "name": "雨葛兰·哈斯沃德",
+   "type": "character",
+   "work": "《BLEACH》",
+   "summary": "《BLEACH》千年血战篇中敌方组织「星十字骑士团」的干部。",
+   "status": "ready",
+   "aliases": [
+    "哈斯沃德"
+   ],
+   "sources": [
+    {
+     "title": "Bleach (manga)（英文维基百科）",
+     "url": "https://en.wikipedia.org/wiki/Bleach_(manga)"
+    },
+    {
+     "title": "哈斯沃德（百度百科）",
+     "url": "https://baike.baidu.com/item/%E9%9B%A8%E8%91%9B%E5%85%B0%C2%B7%E5%93%88%E6%96%AF"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "person-grrm",
+   "name": "乔治·R·R·马丁",
+   "type": "person",
+   "work": "美国小说家",
+   "summary": "美国奇幻小说家，《冰与火之歌》的作者，因续作出版缓慢常被读者催更。",
+   "status": "ready",
+   "aliases": [
+    "乔治啊啊马丁",
+    "乔治马丁",
+    "乔治·马丁",
+    "马丁"
+   ],
+   "sources": [
+    {
+     "title": "George R. R. Martin（英文维基百科）",
+     "url": "https://en.wikipedia.org/wiki/George_R._R._Martin"
+    },
+    {
+     "title": "乔治·马丁（中文维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/%E4%B9%94%E6%B2%BB%C2%B7%E9%A9%AC%E4%B8%81"
+    }
+   ],
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/George_R._R._Martin_%2854743316729%29_%28cropped%29.jpg/500px-George_R._R._Martin_%2854743316729%29_%28cropped%29.jpg",
+     "source_page": "https://en.wikipedia.org/wiki/George_R._R._Martin",
+     "caption": "乔治·R·R·马丁",
+     "credit": "图片来自 Wikipedia（非自由使用，仅作识别）"
+    }
+   ],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "work-yingxiongzhi",
+   "name": "英雄志",
+   "type": "work",
+   "work": "孙晓 · 武侠小说",
+   "summary": "台湾作家孙晓的武侠小说（1996 起），长期未完结。",
+   "status": "ready",
+   "aliases": [
+    "英雄志"
+   ],
+   "sources": [
+    {
+     "title": "英雄志（中文维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E9%9B%84%E5%BF%97"
+    },
+    {
+     "title": "英雄志（中文维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E9%9B%84%E5%BF%97"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "work-mieyun",
+   "name": "灭运图录",
+   "type": "work",
+   "work": "爱潜水的乌贼 · 起点",
+   "summary": "爱潜水的乌贼早期的仙侠网络小说（2010 年起，起点）。",
+   "status": "ready",
+   "aliases": [
+    "灭运图录",
+    "灭运"
+   ],
+   "sources": [
+    {
+     "title": "灭运图录（起点中文网）",
+     "url": "https://book.qidian.com/info/2182740/"
+    },
+    {
+     "title": "诡秘之主（中文维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/%E8%AF%A1%E7%A7%98%E4%B9%8B%E4%B8%BB"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04",
+   "official_url": "https://book.qidian.com/info/2182740/"
+  },
+  {
+   "id": "work-xianhu",
+   "name": "仙葫",
+   "type": "work",
+   "work": "流浪的蛤蟆 · 起点",
+   "summary": "流浪的蛤蟆的仙侠网络小说（起点）。",
+   "status": "ready",
+   "aliases": [
+    "仙葫"
+   ],
+   "sources": [
+    {
+     "title": "仙葫（起点中文网）",
+     "url": "https://book.qidian.com/info/1475169/"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04",
+   "official_url": "https://book.qidian.com/info/1475169/"
+  },
+  {
+   "id": "person-xugongzi",
+   "name": "徐公子胜治",
+   "type": "person",
+   "work": "网络作家（起点中文网）",
+   "summary": "网络作家，代表作《神游》《人欲》《太上章》《隐蛾》。",
+   "status": "ready",
+   "aliases": [
+    "徐公子胜治",
+    "徐公子"
+   ],
+   "sources": [
+    {
+     "title": "徐公子胜治（起点中文网作者页）",
+     "url": "https://my.qidian.com/author/4362751/"
+    },
+    {
+     "title": "隐蛾（起点中文网）",
+     "url": "https://book.qidian.com/info/1038364236/"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04",
+   "official_url": "https://my.qidian.com/author/4362751/"
+  },
+  {
+   "id": "work-yine",
+   "name": "隐蛾",
+   "type": "work",
+   "work": "徐公子胜治 · 起点",
+   "summary": "徐公子胜治的都市修行题材小说（2022 起，起点）。",
+   "status": "ready",
+   "aliases": [
+    "隐蛾"
+   ],
+   "sources": [
+    {
+     "title": "隐蛾（起点中文网）",
+     "url": "https://book.qidian.com/info/1038364236/"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04",
+   "official_url": "https://book.qidian.com/info/1038364236/"
+  },
+  {
+   "id": "work-guimi",
+   "name": "诡秘之主",
+   "type": "work",
+   "work": "爱潜水的乌贼 · 起点中文网",
+   "summary": "爱潜水的乌贼的西方奇幻加克苏鲁风网络小说（2018–2020，起点）：主角克莱恩·莫雷蒂卷入神秘学世界，沿「序列」体系步步晋升。",
+   "status": "ready",
+   "aliases": [
+    "诡秘之主",
+    "诡秘"
+   ],
+   "sources": [
+    {
+     "title": "诡秘之主（起点中文网）",
+     "url": "https://book.qidian.com/info/1010868264/"
+    },
+    {
+     "title": "诡秘之主（中文维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/%E8%AF%A1%E7%A7%98%E4%B9%8B%E4%B8%BB"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04",
+   "official_url": "https://book.qidian.com/info/1010868264/"
+  },
+  {
+   "id": "person-chendong",
+   "name": "辰东",
+   "type": "person",
+   "work": "网络作家（起点中文网）",
+   "summary": "网络作家，代表作《遮天》《完美世界》《圣墟》。",
+   "status": "ready",
+   "aliases": [
+    "辰东"
+   ],
+   "sources": [
+    {
+     "title": "辰东（起点中文网作者页）",
+     "url": "https://my.qidian.com/author/4362453/"
+    },
+    {
+     "title": "遮天（起点中文网）",
+     "url": "https://book.qidian.com/info/1735921/"
+    },
+    {
+     "title": "辰东（中文维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/%E8%BE%B0%E4%B8%9C"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04",
+   "official_url": "https://my.qidian.com/author/4362453/"
+  },
+  {
+   "id": "work-cisha",
+   "name": "刺杀小说家",
+   "type": "work",
+   "work": "中国大陆奇幻电影（2021）",
+   "summary": "2021 年上映的中国大陆奇幻冒险电影，改编自双雪涛的同名小说。",
+   "status": "ready",
+   "aliases": [
+    "刺杀小说家"
+   ],
+   "sources": [
+    {
+     "title": "刺杀小说家（中文维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/%E5%88%BA%E6%9D%80%E5%B0%8F%E8%AF%B4%E5%AE%B6"
+    },
+    {
+     "title": "A Writer's Odyssey（英文维基百科）",
+     "url": "https://en.wikipedia.org/wiki/A_Writer%27s_Odyssey"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "character-sasuke",
+   "name": "宇智波佐助",
+   "type": "character",
+   "work": "《火影忍者》",
+   "summary": "《火影忍者》主要角色之一，漩涡鸣人的好友与对手，宇智波一族的幸存者。",
+   "status": "ready",
+   "aliases": [
+    "佐助",
+    "宇智波佐助"
+   ],
+   "sources": [
+    {
+     "title": "Naruto（英文维基百科）",
+     "url": "https://en.wikipedia.org/wiki/Naruto"
+    },
+    {
+     "title": "Sasuke Uchiha（英文维基百科）",
+     "url": "https://en.wikipedia.org/wiki/Sasuke_Uchiha"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "character-danzo",
+   "name": "志村团藏",
+   "type": "character",
+   "work": "《火影忍者》",
+   "summary": "《火影忍者》中的木叶村高层，直属秘密组织「根」的领导者。",
+   "status": "ready",
+   "aliases": [
+    "团藏"
+   ],
+   "sources": [
+    {
+     "title": "Naruto（英文维基百科）",
+     "url": "https://en.wikipedia.org/wiki/Naruto"
+    },
+    {
+     "title": "志村团藏（百度百科）",
+     "url": "https://baike.baidu.com/item/%E5%BF%97%E6%9D%91%E5%9B%A2%E8%97%8F"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "work-weiqing",
+   "name": "危情十日",
+   "type": "work",
+   "work": "美国惊悚片（1990）",
+   "summary": "1990 年美国惊悚片（Misery），改编自斯蒂芬·金的同名小说，讲述一位被疯狂书迷囚禁的作家。",
+   "status": "ready",
+   "aliases": [
+    "危情十日"
+   ],
+   "sources": [
+    {
+     "title": "危情十日（中文维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/%E5%8D%B1%E6%83%85%E5%8D%81%E6%97%A5"
+    },
+    {
+     "title": "Misery (film)（英文维基百科）",
+     "url": "https://en.wikipedia.org/wiki/Misery_(film)"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "work-taipingji",
+   "name": "太平记",
+   "type": "work",
+   "work": "克里斯韦伯 · 起点",
+   "summary": "克里斯韦伯的历史小说（起点），长期未完结。",
+   "status": "ready",
+   "aliases": [
+    "太平记"
+   ],
+   "sources": [
+    {
+     "title": "太平记（起点中文网）",
+     "url": "https://book.qidian.com/info/1042375418/"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04",
+   "official_url": "https://book.qidian.com/info/1042375418/"
+  },
+  {
+   "id": "work-zhuixu",
+   "name": "赘婿",
+   "type": "work",
+   "work": "愤怒的香蕉 · 起点",
+   "summary": "愤怒的香蕉的历史架空小说（2011 起，起点），讲述穿越者宁毅从商户赘婿起步、卷入天下变局的故事。",
+   "status": "ready",
+   "aliases": [
+    "赘婿"
+   ],
+   "sources": [
+    {
+     "title": "赘婿（起点中文网）",
+     "url": "https://book.qidian.com/info/1979049/"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04",
+   "official_url": "https://book.qidian.com/info/1979049/"
+  },
+  {
+   "id": "person-liuanhua",
+   "name": "柳岸花又明",
+   "type": "person",
+   "work": "网络作家（起点中文网）",
+   "summary": "网络作家，代表作《我真没想重生啊》。",
+   "status": "ready",
+   "aliases": [
+    "柳岸花又明",
+    "柳暗花又明"
+   ],
+   "sources": [
+    {
+     "title": "柳岸花又明（起点中文网作者页）",
+     "url": "https://my.qidian.com/author/402631776/"
+    },
+    {
+     "title": "我真没想重生啊（起点中文网）",
+     "url": "https://book.qidian.com/info/1015648531/"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04",
+   "official_url": "https://my.qidian.com/author/402631776/"
+  },
+  {
+   "id": "work-tianzhichi",
+   "name": "天之炽",
+   "type": "work",
+   "work": "江南 · 奇幻小说",
+   "summary": "江南的奇幻小说系列，被视为《龙族》的姊妹篇。",
+   "status": "ready",
+   "aliases": [
+    "天之炽"
+   ],
+   "sources": [
+    {
+     "title": "天之炽（合集）（起点中文网）",
+     "url": "https://book.qidian.com/info/1011945856/"
+    },
+    {
+     "title": "江南（中文维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/%E6%B1%9F%E5%8D%97"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04",
+   "official_url": "https://book.qidian.com/info/1011945856/"
+  },
+  {
+   "id": "work-jiuzhou",
+   "name": "九州缥缈录",
+   "type": "work",
+   "work": "江南 · 奇幻小说",
+   "summary": "江南的奇幻小说，「九州」系列的代表作之一，主角吕归尘。",
+   "status": "ready",
+   "aliases": [
+    "九州缥缈录"
+   ],
+   "sources": [
+    {
+     "title": "九州·缥缈录（合集）（起点中文网）",
+     "url": "https://book.qidian.com/info/1011945850/"
+    },
+    {
+     "title": "江南（中文维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/%E6%B1%9F%E5%8D%97"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04",
+   "official_url": "https://book.qidian.com/info/1011945850/"
+  },
+  {
+   "id": "work-luxiaofeng-film",
+   "name": "陆小凤之决战前后",
+   "type": "work",
+   "work": "楚原执导 · 邵氏电影（1981）",
+   "summary": "1981 年楚原执导的邵氏武侠片，改编自古龙《陆小凤传奇》，讲述陆小凤与西门吹雪、叶孤城的故事。",
+   "status": "ready",
+   "aliases": [
+    "陆小凤之决战前后"
+   ],
+   "sources": [
+    {
+     "title": "陆小凤之决战前后（百度百科）",
+     "url": "https://baike.baidu.com/item/%E9%99%86%E5%B0%8F%E5%87%A4%E4%B9%8B%E5%86%B3%E6%88%98%E5%89%8D%E5%90%8E"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "person-zhouzi",
+   "name": "会说话的肘子",
+   "type": "person",
+   "work": "网络作家（起点中文网）",
+   "summary": "网络作家，代表作《大王饶命》《夜的命名术》。",
+   "status": "ready",
+   "aliases": [
+    "会说话的肘子",
+    "肘子"
+   ],
+   "sources": [
+    {
+     "title": "大王饶命（起点中文网）",
+     "url": "https://book.qidian.com/info/1010191960/"
+    },
+    {
+     "title": "会说话的肘子（百度百科）",
+     "url": "https://baike.baidu.com/item/%E4%BC%9A%E8%AF%B4%E8%AF%9D%E7%9A%84%E8%82%98%E5%AD%90"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "setting-sifengwulie",
+   "name": "四分五裂果实",
+   "type": "setting",
+   "work": "《航海王》",
+   "summary": "《航海王》中的恶魔果实（超人系），食用者身体可任意分裂，能力者是巴基。",
+   "status": "ready",
+   "aliases": [
+    "四分五裂果实"
+   ],
+   "sources": [
+    {
+     "title": "One Piece（英文维基百科）",
+     "url": "https://en.wikipedia.org/wiki/One_Piece"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "work-shanhaijing",
+   "name": "山海经",
+   "type": "work",
+   "work": "中国先秦古籍",
+   "summary": "中国先秦古籍，记载了大量神话、地理、物产与异兽。",
+   "status": "ready",
+   "aliases": [
+    "山海经"
+   ],
+   "sources": [
+    {
+     "title": "山海经（中文维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/%E5%B1%B1%E6%B5%B7%E7%BB%8F"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "work-jingjizhi",
+   "name": "荆棘王座",
+   "type": "work",
+   "work": "江南 · 奇幻小说",
+   "summary": "江南的奇幻小说，与《天之炽》共用世界观，长期未完结。",
+   "status": "ready",
+   "aliases": [
+    "荆棘王座"
+   ],
+   "sources": [
+    {
+     "title": "江南（中文维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/%E6%B1%9F%E5%8D%97"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "character-holmes",
+   "name": "夏洛克·福尔摩斯",
+   "type": "character",
+   "work": "《福尔摩斯探案集》",
+   "summary": "阿瑟·柯南·道尔笔下的侦探。当年作者让他「死亡」后因读者强烈要求而让他复活。",
+   "status": "ready",
+   "aliases": [
+    "福尔摩斯"
+   ],
+   "sources": [
+    {
+     "title": "Sherlock Holmes（英文维基百科）",
+     "url": "https://en.wikipedia.org/wiki/Sherlock_Holmes"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "work-yongbing",
+   "name": "佣兵天下",
+   "type": "work",
+   "work": "说不得大师 · 起点",
+   "summary": "说不得大师的西方奇幻网络小说（起点）。",
+   "status": "ready",
+   "aliases": [
+    "佣兵天下"
+   ],
+   "sources": [
+    {
+     "title": "佣兵天下（起点中文网）",
+     "url": "https://book.qidian.com/info/1026121482/"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04",
+   "official_url": "https://book.qidian.com/info/1026121482/"
+  },
+  {
+   "id": "work-ruilaishenzhang",
+   "name": "如来神掌",
+   "type": "work",
+   "work": "香港武侠电影／漫画中的武功",
+   "summary": "源自 1964 年香港粤语武侠片《如来神掌》的虚构武功，后被大量港漫和影视作品借用。",
+   "status": "ready",
+   "aliases": [
+    "如来神掌"
+   ],
+   "sources": [
+    {
+     "title": "如来神掌（中文维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/%E5%A6%82%E6%9D%A5%E7%A5%9E%E6%8E%8C"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "person-wenzi",
+   "name": "那一只蚊子",
+   "type": "person",
+   "work": "网络作家（起点中文网）",
+   "summary": "网络作家，代表作《轮回乐园》，曾因身体原因长期休更。",
+   "status": "ready",
+   "aliases": [
+    "那一只蚊子",
+    "蚊子"
+   ],
+   "sources": [
+    {
+     "title": "那一只蚊子（起点中文网作者页）",
+     "url": "https://my.qidian.com/author/3609041/"
+    },
+    {
+     "title": "轮回乐园（起点中文网）",
+     "url": "https://book.qidian.com/info/1009817672/"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04",
+   "official_url": "https://my.qidian.com/author/3609041/"
+  },
+  {
+   "id": "character-gengar",
+   "name": "耿鬼",
+   "type": "character",
+   "work": "《宝可梦》",
+   "summary": "《宝可梦》中的幽灵属性、毒属性宝可梦。",
+   "status": "ready",
+   "aliases": [
+    "耿鬼"
+   ],
+   "sources": [
+    {
+     "title": "Gengar（英文维基百科）",
+     "url": "https://en.wikipedia.org/wiki/Gengar"
+    },
+    {
+     "title": "Pokémon（英文维基百科）",
+     "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "person-zhttty",
+   "name": "zhttty",
+   "type": "person",
+   "work": "网络作家（起点中文网）",
+   "summary": "网络作家 zhttty，读者称「Z大」，代表作《无限恐怖》《大宇宙时代》。",
+   "status": "ready",
+   "aliases": [
+    "Z大",
+    "zhttty"
+   ],
+   "sources": [
+    {
+     "title": "zhttty（起点中文网作者页）",
+     "url": "https://my.qidian.com/author/4362811/"
+    },
+    {
+     "title": "大宇宙时代（起点中文网）",
+     "url": "https://book.qidian.com/info/2113490/"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04",
+   "official_url": "https://my.qidian.com/author/4362811/"
+  },
+  {
+   "id": "work-dazhouyu",
+   "name": "大宇宙时代",
+   "type": "work",
+   "work": "zhttty · 起点",
+   "summary": "zhttty 的科幻网络小说（起点）。",
+   "status": "ready",
+   "aliases": [
+    "大宇宙时代"
+   ],
+   "sources": [
+    {
+     "title": "大宇宙时代（起点中文网）",
+     "url": "https://book.qidian.com/info/2113490/"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "person-huoxing",
+   "name": "火星引力",
+   "type": "person",
+   "work": "网络作家",
+   "summary": "网络作家火星引力，曾因长时间停更让读者印象深刻。",
+   "status": "ready",
+   "aliases": [
+    "火星引力"
+   ],
+   "sources": [
+    {
+     "title": "火星引力（百度百科）",
+     "url": "https://baike.baidu.com/item/%E7%81%AB%E6%98%9F%E5%BC%95%E5%8A%9B"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "work-jianlai",
+   "name": "剑来",
+   "type": "work",
+   "work": "烽火戏诸侯 · 起点",
+   "summary": "烽火戏诸侯的仙侠网络小说（2017–2024，起点），主角陈平安。",
+   "status": "ready",
+   "aliases": [
+    "剑来"
+   ],
+   "sources": [
+    {
+     "title": "剑来（起点中文网）",
+     "url": "https://book.qidian.com/info/1012261200/"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04",
+   "official_url": "https://book.qidian.com/info/1012261200/"
+  },
+  {
+   "id": "person-zhangxiaohua",
+   "name": "张小花",
+   "type": "person",
+   "work": "网络作家（起点中文网）",
+   "summary": "网络作家，代表作《史上第一混乱》。",
+   "status": "ready",
+   "aliases": [
+    "张小花"
+   ],
+   "sources": [
+    {
+     "title": "张小花（起点中文网作者页）",
+     "url": "https://my.qidian.com/author/4362926/"
+    },
+    {
+     "title": "史上第一混乱（起点中文网）",
+     "url": "https://book.qidian.com/info/174075/"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04",
+   "official_url": "https://my.qidian.com/author/4362926/"
+  },
+  {
+   "id": "character-baji",
+   "name": "巴基",
+   "type": "character",
+   "work": "《航海王》",
+   "summary": "《航海王》中的角色，食用了「四分五裂果实」，身体可以任意分裂。",
+   "status": "ready",
+   "aliases": [
+    "巴基"
+   ],
+   "sources": [
+    {
+     "title": "One Piece（英文维基百科）",
+     "url": "https://en.wikipedia.org/wiki/One_Piece"
+    },
+    {
+     "title": "巴基（百度百科）",
+     "url": "https://baike.baidu.com/item/%E5%B7%B4%E5%9F%BA/6406951"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  }
+ ],
+ "records": [
+  {
+   "comment_id": "71:615:854045751347:2026-09-10 23:50:58",
+   "text": "烽火戏诸侯首诛之",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 5,
+     "surface": "烽火戏诸侯",
+     "entity_id": "person-fenghuo",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "69:13:854035032353:2026-09-05 18:04:02",
+   "text": "江南老贼看到这句话不知会作何感受",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 2,
+     "surface": "江南",
+     "entity_id": "person-jiangnan",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "101:477:120470629218:2026-09-05 14:07:00",
+   "text": "马上极光会就会过来对此负责了",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 2,
+     "end": 5,
+     "surface": "极光会",
+     "entity_id": "setting-jiguanghui",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "11:605:120203948378:2026-09-05 13:11:55",
+   "text": "超级赤礁岛?",
+   "status": "completed",
+   "mentions": [],
+   "note": "「超级赤礁岛」无法确认所指"
+  },
+  {
+   "comment_id": "11:1529:1758089345:2026-09-05 13:14:59",
+   "text": "？玄鉴的梗吗，没看听人说过",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 1,
+     "end": 3,
+     "surface": "玄鉴",
+     "entity_id": "work-xuanjian",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "64:50:120104104676:2026-09-05 13:06:23",
+   "text": "暗讽宅猪，真人",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 2,
+     "end": 4,
+     "surface": "宅猪",
+     "entity_id": "person-zhaizhu",
+     "status": "confirmed"
+    }
+   ],
+   "note": "「真人」无法确认所指作者"
+  },
+  {
+   "comment_id": "64:43:120104104676:2026-09-05 13:22:42",
+   "text": "太监了呗。真人两周没更了，宅猪5个月了",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 13,
+     "end": 15,
+     "surface": "宅猪",
+     "entity_id": "person-zhaizhu",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "64:1575:120482791037:2026-09-05 13:08:05",
+   "text": "这两位有什么事迹",
+   "status": "completed",
+   "mentions": [],
+   "note": "追问，无名词"
+  },
+  {
+   "comment_id": "64:62:119190020955:2026-09-05 14:44:02",
+   "text": "乌贼你是想砍了烽火还是七十二编，还是其他什么谁。",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 7,
+     "end": 9,
+     "surface": "烽火",
+     "entity_id": "person-fenghuo",
+     "status": "confirmed"
+    },
+    {
+     "start": 11,
+     "end": 15,
+     "surface": "七十二编",
+     "entity_id": "person-qishier",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "69:72:800008338004:2026-09-05 12:46:24",
+   "text": "山海界江南说是",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 3,
+     "end": 5,
+     "surface": "江南",
+     "entity_id": "person-jiangnan",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "63:85:129808954973:2026-09-05 23:17:20",
+   "text": "乌贼是在内涵蛤蟆吗！？",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 6,
+     "end": 8,
+     "surface": "蛤蟆",
+     "entity_id": "person-guma",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "64:87:850000753089:2026-09-09 18:29:43",
+   "text": "请问猪去哪了",
+   "status": "completed",
+   "mentions": [],
+   "note": "「猪」指宅猪，为免歧义未单标"
+  },
+  {
+   "comment_id": "64:143:855093845580:2026-09-05 14:57:53",
+   "text": "奥巴马催更三体[fn=32]",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 5,
+     "end": 7,
+     "surface": "三体",
+     "entity_id": "work-santi",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "75:152:854006792646:2026-09-05 20:15:49",
+   "text": "富坚义博＋三浦建太郎(虽然三浦已经下地狱了)[fn=12]",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 4,
+     "surface": "富坚义博",
+     "entity_id": "person-togashi",
+     "status": "confirmed"
+    },
+    {
+     "start": 5,
+     "end": 10,
+     "surface": "三浦建太郎",
+     "entity_id": "person-miura",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "75:322:854049860610:2026-09-05 20:31:22",
+   "text": "富坚老贼",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 4,
+     "surface": "富坚老贼",
+     "entity_id": "person-togashi",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "75:191:120255419010:2026-09-06 09:12:10",
+   "text": "还有人记得洛水吗",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 5,
+     "end": 7,
+     "surface": "洛水",
+     "entity_id": "person-luoshui",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "75:31:854059651772:2026-09-06 10:35:07",
+   "text": "知北游好歹写完了，催更大佬",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 3,
+     "surface": "知北游",
+     "entity_id": "work-zhibeiyou",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "75:1518:900025399905:2026-09-06 10:19:02",
+   "text": "知北游！",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 3,
+     "surface": "知北游",
+     "entity_id": "work-zhibeiyou",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "75:1653:120255419010:2026-09-06 14:44:50",
+   "text": "他的小说都是年更的，哪个去催催他[fn=32]",
+   "status": "completed",
+   "mentions": [],
+   "note": "指代上一条的洛水"
+  },
+  {
+   "comment_id": "67:244:854047280491:2026-09-05 15:32:10",
+   "text": "仿佛是在说 从姑获鸟开始",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 6,
+     "end": 12,
+     "surface": "从姑获鸟开始",
+     "entity_id": "work-guhuoniao",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "64:258:2238035173:2026-09-05 22:11:08",
+   "text": "红毛东遭遇三天帝哈哈哈",
+   "status": "completed",
+   "mentions": [],
+   "note": "「红毛东」「三天帝」无法确认所指"
+  },
+  {
+   "comment_id": "69:274:120354525486:2026-09-05 12:33:47",
+   "text": "什么江南",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 2,
+     "end": 4,
+     "surface": "江南",
+     "entity_id": "person-jiangnan",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "69:1269:3242610748:2026-09-05 12:45:26",
+   "text": "龙族作者",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 2,
+     "surface": "龙族",
+     "entity_id": "work-longzu",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "56:280:120250471863:2026-09-06 08:48:46",
+   "text": "小克的最爱[fn=31]",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 2,
+     "surface": "小克",
+     "entity_id": "character-kelaen",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "75:286:800102654911:2026-09-05 12:57:00",
+   "text": "什么 富奸",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 3,
+     "end": 5,
+     "surface": "富奸",
+     "entity_id": "person-togashi",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "64:293:120007067731:2026-09-07 19:17:50",
+   "text": "方想第二没人敢认第一",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 2,
+     "surface": "方想",
+     "entity_id": "person-fangxiang",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "64:1695:80844923:2026-09-09 07:12:26",
+   "text": "蛤蟆撇撇嘴",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 2,
+     "surface": "蛤蟆",
+     "entity_id": "person-guma",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "71:299:800187081337:2026-09-06 10:13:41",
+   "text": "我看小说这么久，最耿耿于怀的太监是赵子曰的《蚁贼》，还有闹闹不爱闹的《重生之出人头地》",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 17,
+     "end": 20,
+     "surface": "赵子曰",
+     "entity_id": "person-zhaoziyue",
+     "status": "confirmed"
+    },
+    {
+     "start": 22,
+     "end": 24,
+     "surface": "蚁贼",
+     "entity_id": "work-yizei",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "71:1601:120346837511:2026-09-06 15:18:53",
+   "text": "我最耿耿于怀的，是泥人的江山，还有小手的桂花蜜，吟心的三人行，名字有多长的我手眼通天，丹青韵，上海辣妈等等。",
+   "status": "completed",
+   "mentions": [],
+   "note": "多位作者名查证不足，未标"
+  },
+  {
+   "comment_id": "75:316:800202018336:2026-09-30 08:36:53",
+   "text": "啊，三渣",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 2,
+     "end": 4,
+     "surface": "三渣",
+     "entity_id": "person-sanjue",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "75:329:855117915901:2026-09-15 08:17:20",
+   "text": "@卖报小郎君",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 1,
+     "end": 6,
+     "surface": "卖报小郎君",
+     "entity_id": "person-maibao",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "69:333:120228154346:2026-09-05 12:59:48",
+   "text": "江南说是",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 2,
+     "surface": "江南",
+     "entity_id": "person-jiangnan",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "64:334:120335785695:2026-09-06 15:18:13",
+   "text": "蛤蟆，你的好朋友在编排你呢",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 2,
+     "surface": "蛤蟆",
+     "entity_id": "person-guma",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "64:108:800001708189:2026-09-07 08:33:41",
+   "text": "武道宗师可不敢说写完了，匆匆完本(",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 4,
+     "surface": "武道宗师",
+     "entity_id": "work-wudaozongshi",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "64:1223:854059425875:2026-09-05 13:24:49",
+   "text": "反觀隔壁",
+   "status": "completed",
+   "mentions": [],
+   "note": "无其他作品名词"
+  },
+  {
+   "comment_id": "64:1282:854046634886:2026-09-08 20:37:28",
+   "text": "看了乌贼的三四本了，每一本都这样，后期体验差非常多",
+   "status": "completed",
+   "mentions": [],
+   "note": "「乌贼」是本章作者（剑烛大荒），按规则不标"
+  },
+  {
+   "comment_id": "64:1521:3315771462:2026-09-29 10:57:56",
+   "text": "对结尾觉得有点转折太快了我还挺喜欢武道宗师的我的楼",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 17,
+     "end": 21,
+     "surface": "武道宗师",
+     "entity_id": "work-wudaozongshi",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "64:1655:800000303647:2026-09-11 19:34:20",
+   "text": "比起隔壁 姑获鸟 ，乌贼那必定长命百岁",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 5,
+     "end": 8,
+     "surface": "姑获鸟",
+     "entity_id": "work-guhuoniao",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "62:374:36362176:2026-09-05 13:19:55",
+   "text": "你是流浪的蛤蟆啊，该！",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 5,
+     "end": 7,
+     "surface": "蛤蟆",
+     "entity_id": "person-guma",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "21:390:3138408879:2026-09-20 17:09:20",
+   "text": "飞段[fn=11]",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 2,
+     "surface": "飞段",
+     "entity_id": "character-feiduan",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "64:165:854051173230:2026-09-05 14:20:24",
+   "text": "狐尾",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 2,
+     "surface": "狐尾",
+     "entity_id": "person-huwei",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "64:463:854062376688:2026-09-13 14:16:02",
+   "text": "阳小戎(ToT)",
+   "status": "completed",
+   "mentions": [],
+   "note": "「阳小戎」查无收录"
+  },
+  {
+   "comment_id": "64:573:854051173230:2026-09-05 19:42:15",
+   "text": "主要现在这本鸽太久了，连个消息都没",
+   "status": "completed",
+   "mentions": [],
+   "note": "无名词"
+  },
+  {
+   "comment_id": "64:1332:854001539101:2026-09-05 14:11:49",
+   "text": "活儿该",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 3,
+     "surface": "活儿该",
+     "entity_id": "person-huogai",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "64:1380:1970955775:2026-09-05 18:24:42",
+   "text": "狐尾应该算一次性完本",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 2,
+     "surface": "狐尾",
+     "entity_id": "person-huwei",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "64:1498:854057245805:2026-09-05 15:10:24",
+   "text": "程砚秋",
+   "status": "completed",
+   "mentions": [],
+   "note": "「程砚秋」未能确认是网文作者笔名，未标"
+  },
+  {
+   "comment_id": "64:1700:854046019426:2026-09-05 14:07:34",
+   "text": "宅猪",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 2,
+     "surface": "宅猪",
+     "entity_id": "person-zhaizhu",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "101:237:854072275214:2026-09-05 16:34:23",
+   "text": "江南炒不炒股呀，能不能破产？破产后就可以写书了",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 2,
+     "surface": "江南",
+     "entity_id": "person-jiangnan",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "40:479:855097295434:2026-09-08 10:56:04",
+   "text": "路走窄了",
+   "status": "completed",
+   "mentions": [],
+   "note": "「路走窄了」为通用梗"
+  },
+  {
+   "comment_id": "61:497:120415484218:2026-09-05 13:34:25",
+   "text": "隐匿贤者来了。",
+   "status": "completed",
+   "mentions": [],
+   "note": "「隐匿贤者」未能确认出处"
+  },
+  {
+   "comment_id": "70:498:800000500728:2026-09-05 13:36:00",
+   "text": "烂尾的就不得不说起那个蛤蟆了",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 11,
+     "end": 13,
+     "surface": "蛤蟆",
+     "entity_id": "person-guma",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "64:505:854065941975:2026-09-07 12:28:56",
+   "text": "点名姑获鸟。[fn=44]",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 2,
+     "end": 5,
+     "surface": "姑获鸟",
+     "entity_id": "work-guhuoniao",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "63:521:851000826779:2026-09-05 20:25:44",
+   "text": "原来蛤蟆号小章居士",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 2,
+     "end": 4,
+     "surface": "蛤蟆",
+     "entity_id": "person-guma",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "62:522:800013348063:2026-09-05 22:40:49",
+   "text": "蛤蟆",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 2,
+     "surface": "蛤蟆",
+     "entity_id": "person-guma",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "64:527:360442787:2026-09-07 14:54:58",
+   "text": "饕餮居士，有没有能找到他得让他把仙武道纪和死亡笔记后续写完！！！",
+   "status": "completed",
+   "mentions": [],
+   "note": "「饕餮居士」查无收录"
+  },
+  {
+   "comment_id": "64:99:360442787:2026-09-08 00:39:53",
+   "text": "他和活该不写了真的太可惜了",
+   "status": "completed",
+   "mentions": [],
+   "note": "「活该」疑为「活儿该」的笔误，未标"
+  },
+  {
+   "comment_id": "75:549:800145364700:2026-09-06 00:59:08",
+   "text": "噢，是三天两觉来了",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 3,
+     "end": 7,
+     "surface": "三天两觉",
+     "entity_id": "person-sanjue",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "71:579:800213282783:2026-09-16 22:00:28",
+   "text": "这句话对流浪的蛤蟆同样有效",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 4,
+     "end": 9,
+     "surface": "流浪的蛤蟆",
+     "entity_id": "person-guma",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "71:1649:851001486306:2026-09-05 19:42:59",
+   "text": "乌贼?：我从来没承诺过会写西大陆啊",
+   "status": "completed",
+   "mentions": [],
+   "note": "「乌贼」是本章作者，不标"
+  },
+  {
+   "comment_id": "62:590:314326267:2026-09-10 07:18:32",
+   "text": "妖物天天夜里阴森道：西大陆 西大陆",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 10,
+     "end": 13,
+     "surface": "西大陆",
+     "entity_id": "setting-xidalu",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "21:591:129818309701:2026-10-03 06:11:52",
+   "text": "火影忍者？？飞段？？？",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 4,
+     "surface": "火影忍者",
+     "entity_id": "work-naruto",
+     "status": "confirmed"
+    },
+    {
+     "start": 6,
+     "end": 8,
+     "surface": "飞段",
+     "entity_id": "character-feiduan",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "64:593:854051173230:2026-09-05 12:42:58",
+   "text": "@狐尾的笔???",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 1,
+     "end": 5,
+     "surface": "狐尾的笔",
+     "entity_id": "person-huwei",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "63:607:120348439104:2026-09-08 00:30:38",
+   "text": "有个家伙叫狐尾的笔，麻烦妖物大哥关注一下",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 5,
+     "end": 9,
+     "surface": "狐尾的笔",
+     "entity_id": "person-huwei",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "71:648:854054257679:2026-09-29 10:43:12",
+   "text": "天醒之路，遇到的第一个绝后的作品",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 4,
+     "surface": "天醒之路",
+     "entity_id": "work-tianxing",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "75:664:800218374619:2026-09-15 19:12:10",
+   "text": "香蕉，看看人家",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 2,
+     "surface": "香蕉",
+     "entity_id": "person-najiao",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "8:684:1273195393:2026-09-05 13:59:19",
+   "text": "血狼破军天天排榜也要小心了",
+   "status": "completed",
+   "mentions": [],
+   "note": "「血狼破军」无法确认所指"
+  },
+  {
+   "comment_id": "21:699:1049173181:2026-09-07 11:18:18",
+   "text": "正巧刚看完雨龙和哈斯沃德玩弹弹乐",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 5,
+     "end": 7,
+     "surface": "雨龙",
+     "entity_id": "character-ishida",
+     "status": "confirmed"
+    },
+    {
+     "start": 8,
+     "end": 12,
+     "surface": "哈斯沃德",
+     "entity_id": "character-haschwalth",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "69:738:854058361014:2026-09-05 12:48:47",
+   "text": "乔治啊啊马丁，冰火第六卷什么时候出啊？？！！！",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 6,
+     "surface": "乔治啊啊马丁",
+     "entity_id": "person-grrm",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "69:546:120475869841:2026-09-05 13:22:32",
+   "text": "还有孙野狗的英雄志",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 6,
+     "end": 9,
+     "surface": "英雄志",
+     "entity_id": "work-yingxiongzhi",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "69:1286:851001486306:2026-09-05 13:11:53",
+   "text": "有生之年系列，我和作者比命长",
+   "status": "completed",
+   "mentions": [],
+   "note": "无名词"
+  },
+  {
+   "comment_id": "64:742:854072275214:2026-09-05 16:28:02",
+   "text": "这样的书友给江南安排10个",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 6,
+     "end": 8,
+     "surface": "江南",
+     "entity_id": "person-jiangnan",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "64:101:120289695952:2026-09-05 12:51:49",
+   "text": "当年乌贼写书就有这位一分功吧",
+   "status": "completed",
+   "mentions": [],
+   "note": "「乌贼」是本章作者，不标"
+  },
+  {
+   "comment_id": "64:541:851001486306:2026-09-05 13:08:48",
+   "text": "有，灭运一开始就明牌半凡人半仙葫流的",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 2,
+     "end": 4,
+     "surface": "灭运",
+     "entity_id": "work-mieyun",
+     "status": "confirmed"
+    },
+    {
+     "start": 14,
+     "end": 16,
+     "surface": "仙葫",
+     "entity_id": "work-xianhu",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "63:1425:120130252450:2026-09-06 11:21:11",
+   "text": "这妖物适合给蛤蟆。",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 6,
+     "end": 8,
+     "surface": "蛤蟆",
+     "entity_id": "person-guma",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "75:1000:1049173181:2026-09-07 12:14:53",
+   "text": "季更？想起方想了",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 5,
+     "end": 7,
+     "surface": "方想",
+     "entity_id": "person-fangxiang",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "75:1258:120406645260:2026-09-07 16:20:42",
+   "text": "地煞七十二变断更了真的难受",
+   "status": "completed",
+   "mentions": [],
+   "note": "《地煞七十二变》未查到可靠来源页，未标"
+  },
+  {
+   "comment_id": "75:580:855107169235:2026-10-11 23:06:49",
+   "text": "徐公子的隐蛾，现在就是这个情况。",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 3,
+     "surface": "徐公子",
+     "entity_id": "person-xugongzi",
+     "status": "confirmed"
+    },
+    {
+     "start": 4,
+     "end": 6,
+     "surface": "隐蛾",
+     "entity_id": "work-yine",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "69:1073:120004919887:2026-09-05 16:28:24",
+   "text": "原来是江南啊",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 3,
+     "end": 5,
+     "surface": "江南",
+     "entity_id": "person-jiangnan",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "48:419:119190068204:2026-09-05 13:18:39",
+   "text": "想起来诡秘有声书里的小克把“人神杂处”念成了“人神杂交”哈哈哈",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 3,
+     "end": 5,
+     "surface": "诡秘",
+     "entity_id": "work-guimi",
+     "status": "confirmed"
+    },
+    {
+     "start": 10,
+     "end": 12,
+     "surface": "小克",
+     "entity_id": "character-kelaen",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "63:1092:120171363372:2026-09-05 14:40:16",
+   "text": "此处应当 @陈词滥调 @程砚秋 [fn=32]",
+   "status": "completed",
+   "mentions": [],
+   "note": "「陈词滥调」「程砚秋」查证不足，未标"
+  },
+  {
+   "comment_id": "75:1492:120000242522:2026-09-09 09:30:51",
+   "text": "你也是大风机关？",
+   "status": "completed",
+   "mentions": [],
+   "note": "「大风机关」无法确认所指"
+  },
+  {
+   "comment_id": "71:1103:1747576629:2026-09-09 13:35:47",
+   "text": "西大陆！！！！！",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 3,
+     "surface": "西大陆",
+     "entity_id": "setting-xidalu",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "62:1104:854042104530:2026-09-12 03:53:25",
+   "text": "嘴里天天叽里咕噜念着一堆人名... 活儿该... 杜停杯... 祭酒... 吃书妖... 富坚义博...",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 18,
+     "end": 21,
+     "surface": "活儿该",
+     "entity_id": "person-huogai",
+     "status": "confirmed"
+    },
+    {
+     "start": 45,
+     "end": 49,
+     "surface": "富坚义博",
+     "entity_id": "person-togashi",
+     "status": "confirmed"
+    }
+   ],
+   "note": "「杜停杯」「祭酒」「吃书妖」查证不足，未标"
+  },
+  {
+   "comment_id": "63:1110:900044520681:2026-09-05 16:35:24",
+   "text": "之前辰东把崔庚写死了，我就觉得不对劲了，应该抗议[fn=32]",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 2,
+     "end": 4,
+     "surface": "辰东",
+     "entity_id": "person-chendong",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "63:1150:1337753169:2026-09-09 13:06:00",
+   "text": "我想问问方想大大作何感想[fn=32]",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 4,
+     "end": 6,
+     "surface": "方想",
+     "entity_id": "person-fangxiang",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "63:1166:120442354338:2026-09-05 17:44:25",
+   "text": "刺杀小说家",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 5,
+     "surface": "刺杀小说家",
+     "entity_id": "work-cisha",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "69:1170:472704225:2026-09-05 19:21:17",
+   "text": "狐尾[fn=47]",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 2,
+     "surface": "狐尾",
+     "entity_id": "person-huwei",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "70:1185:800000459633:2026-09-06 20:35:23",
+   "text": "烂尾蛤正在俯视着你。",
+   "status": "completed",
+   "mentions": [],
+   "note": "无名词"
+  },
+  {
+   "comment_id": "63:1189:120007695953:2026-09-26 18:45:28",
+   "text": "能让他看一下姑获鸟吗，求求惹",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 6,
+     "end": 9,
+     "surface": "姑获鸟",
+     "entity_id": "work-guhuoniao",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "70:1193:854037511184:2026-09-05 15:15:31",
+   "text": "原来你是真写不出诡秘续集啊(?｀Д´)",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 8,
+     "end": 10,
+     "surface": "诡秘",
+     "entity_id": "work-guimi",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "13:687:853000041030:2026-09-05 23:44:04",
+   "text": "很像佐助弄团藏的战斗，",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 2,
+     "end": 4,
+     "surface": "佐助",
+     "entity_id": "character-sasuke",
+     "status": "confirmed"
+    },
+    {
+     "start": 5,
+     "end": 7,
+     "surface": "团藏",
+     "entity_id": "character-danzo",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "63:1224:120238755082:2026-09-05 13:40:26",
+   "text": "给蛤蟆的书友支个招 妙",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 1,
+     "end": 3,
+     "surface": "蛤蟆",
+     "entity_id": "person-guma",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "70:1235:2331807784:2026-09-05 21:17:37",
+   "text": "电影：危情十日。\n一个私生饭，改写结局的故事",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 3,
+     "end": 7,
+     "surface": "危情十日",
+     "entity_id": "work-weiqing",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "64:1236:120155422592:2026-09-05 21:46:43",
+   "text": "蛤蟆：骂得真脏啊",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 2,
+     "surface": "蛤蟆",
+     "entity_id": "person-guma",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "69:1295:800103487822:2026-09-05 15:09:22",
+   "text": "杀了孔公，也写不完太平记；杀了门公，也续不完bis",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 9,
+     "end": 12,
+     "surface": "太平记",
+     "entity_id": "work-taipingji",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "102:487:2804956317:2026-09-05 18:49:09",
+   "text": "我不喜欢他的设定订了首订就弃了",
+   "status": "completed",
+   "mentions": [],
+   "note": "无可标注的其他作品名词"
+  },
+  {
+   "comment_id": "102:1008:854044795793:2026-09-05 19:05:13",
+   "text": "可以，我刚看了一点，发现写的太皇了，不太喜欢，也移除书架了",
+   "status": "completed",
+   "mentions": [],
+   "note": "无可标注的其他作品名词"
+  },
+  {
+   "comment_id": "102:1770:854044795793:2026-09-05 16:23:29",
+   "text": "鹤守那本书好看吗",
+   "status": "completed",
+   "mentions": [],
+   "note": "无可标注的其他作品名词"
+  },
+  {
+   "comment_id": "62:468:120491105849:2026-09-05 19:33:33",
+   "text": "只要不差钱，心性够，四十岁以前基本都能上宗师",
+   "status": "completed",
+   "mentions": [],
+   "note": "无可标注的其他作品名词"
+  },
+  {
+   "comment_id": "21:1360:610540219:2026-09-05 13:37:26",
+   "text": "原来是飞段啊",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 3,
+     "end": 5,
+     "surface": "飞段",
+     "entity_id": "character-feiduan",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "62:421:854054173053:2026-09-05 14:23:40",
+   "text": "赘婿",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 2,
+     "surface": "赘婿",
+     "entity_id": "work-zhuixu",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "21:1376:1758089345:2026-09-05 12:49:00",
+   "text": "玄幻版飞段",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 3,
+     "end": 5,
+     "surface": "飞段",
+     "entity_id": "character-feiduan",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "64:1383:120060728167:2026-09-29 21:00:46",
+   "text": "满楼需要这样的读者",
+   "status": "completed",
+   "mentions": [],
+   "note": "「满楼」无法确认所指"
+  },
+  {
+   "comment_id": "71:1411:120207572385:2026-09-05 14:05:53",
+   "text": "你小子推荐蛤蟆书的，还好意思说话",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 5,
+     "end": 7,
+     "surface": "蛤蟆",
+     "entity_id": "person-guma",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "71:490:120207572385:2026-09-08 15:59:18",
+   "text": "推荐过",
+   "status": "completed",
+   "mentions": [],
+   "note": "无名词"
+  },
+  {
+   "comment_id": "71:669:120106435335:2026-09-05 18:48:12",
+   "text": "蛤蟆是烂尾，不是太监…",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 2,
+     "surface": "蛤蟆",
+     "entity_id": "person-guma",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "71:1742:854018311432:2026-09-08 09:08:52",
+   "text": "没推荐过流浪蛤蟆吧？",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 4,
+     "end": 8,
+     "surface": "流浪蛤蟆",
+     "entity_id": "person-guma",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "12:1320:800140609100:2026-09-15 01:04:03",
+   "text": "斩尽一切，自然超脱！",
+   "status": "completed",
+   "mentions": [],
+   "note": "「灭运」「玉景」出现在父评论中"
+  },
+  {
+   "comment_id": "64:1453:120486238057:2026-09-05 13:09:21",
+   "text": "@柳暗花又明",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 1,
+     "end": 6,
+     "surface": "柳暗花又明",
+     "entity_id": "person-liuanhua",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "21:1458:120321172296:2026-09-06 01:05:41",
+   "text": "飞段啊？？",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 2,
+     "surface": "飞段",
+     "entity_id": "character-feiduan",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "62:1467:120042702878:2026-09-05 20:56:08",
+   "text": "我只想看龙族天之炽和九州缥缈录啊???",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 4,
+     "end": 6,
+     "surface": "龙族",
+     "entity_id": "work-longzu",
+     "status": "confirmed"
+    },
+    {
+     "start": 6,
+     "end": 9,
+     "surface": "天之炽",
+     "entity_id": "work-tianzhichi",
+     "status": "confirmed"
+    },
+    {
+     "start": 10,
+     "end": 15,
+     "surface": "九州缥缈录",
+     "entity_id": "work-jiuzhou",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "62:291:120042702878:2026-09-05 20:56:19",
+   "text": "沟槽的江南",
+   "status": "completed",
+   "mentions": [],
+   "note": "「他」指代上一条的江南"
+  },
+  {
+   "comment_id": "63:1468:120268252635:2026-09-06 17:06:05",
+   "text": "蛤蟆一定要好好看看这段，他绝世妖神。",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 2,
+     "surface": "蛤蟆",
+     "entity_id": "person-guma",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "75:1479:314326267:2026-09-10 07:20:40",
+   "text": "散了吧 原来说的是三渣",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 9,
+     "end": 11,
+     "surface": "三渣",
+     "entity_id": "person-sanjue",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "101:1619:800120600965:2026-09-05 22:18:42",
+   "text": "陆小凤之决战前后，现在剧情类似这部",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 8,
+     "surface": "陆小凤之决战前后",
+     "entity_id": "work-luxiaofeng-film",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "70:1522:119101665244:2026-10-11 14:22:01",
+   "text": "让陈大总管看看这段",
+   "status": "completed",
+   "mentions": [],
+   "note": "无可标注的其他作品名词"
+  },
+  {
+   "comment_id": "69:1534:120031454786:2026-10-03 14:20:17",
+   "text": "完了，看来诡秘3西大陆篇是没指望了[fn=12]",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 5,
+     "end": 7,
+     "surface": "诡秘",
+     "entity_id": "work-guimi",
+     "status": "confirmed"
+    },
+    {
+     "start": 8,
+     "end": 11,
+     "surface": "西大陆",
+     "entity_id": "setting-xidalu",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "75:1565:120442354338:2026-09-05 17:46:19",
+   "text": "隔壁那个肘子",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 4,
+     "end": 6,
+     "surface": "肘子",
+     "entity_id": "person-zhouzi",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "71:1028:854039775627:2026-09-11 07:38:16",
+   "text": "指望真人有良知？",
+   "status": "completed",
+   "mentions": [],
+   "note": "无名词"
+  },
+  {
+   "comment_id": "75:1583:120478999232:2026-09-05 16:53:30",
+   "text": "愤怒的香蕉？",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 5,
+     "surface": "愤怒的香蕉",
+     "entity_id": "person-najiao",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "69:1591:120349657192:2026-09-05 12:37:39",
+   "text": "原来是江南",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 3,
+     "end": 5,
+     "surface": "江南",
+     "entity_id": "person-jiangnan",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "69:190:1124982981:2026-09-06 07:48:33",
+   "text": "江南要出龙族6了",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 2,
+     "surface": "江南",
+     "entity_id": "person-jiangnan",
+     "status": "confirmed"
+    },
+    {
+     "start": 4,
+     "end": 6,
+     "surface": "龙族",
+     "entity_id": "work-longzu",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "69:1121:854050312618:2026-09-06 14:45:57",
+   "text": "我也想到他",
+   "status": "completed",
+   "mentions": [],
+   "note": "无可标注的其他作品名词"
+  },
+  {
+   "comment_id": "69:1126:1049173181:2026-09-07 12:13:40",
+   "text": "？5写完了？",
+   "status": "completed",
+   "mentions": [],
+   "note": "无可标注的其他作品名词"
+  },
+  {
+   "comment_id": "69:1785:1124982981:2026-09-07 07:29:46",
+   "text": "江南在乎吗[fn=14]",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 2,
+     "surface": "江南",
+     "entity_id": "person-jiangnan",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "69:1912:573225308:2026-09-06 21:14:42",
+   "text": "龙5都还没完结吧",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 2,
+     "surface": "龙5",
+     "entity_id": "work-longzu",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "75:1592:120130727886:2026-09-05 14:15:07",
+   "text": "富坚老贼有这毅力就好了",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 4,
+     "surface": "富坚老贼",
+     "entity_id": "person-togashi",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "75:1245:851001486306:2026-09-05 14:30:50",
+   "text": "老贼是身体真不行了",
+   "status": "completed",
+   "mentions": [],
+   "note": "「老贼」指代不明，未标"
+  },
+  {
+   "comment_id": "74:1633:120008433894:2026-09-05 20:57:53",
+   "text": "哦 我懂了、四分五裂果实是取自山海经",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 6,
+     "end": 12,
+     "surface": "四分五裂果实",
+     "entity_id": "setting-sifengwulie",
+     "status": "confirmed"
+    },
+    {
+     "start": 15,
+     "end": 18,
+     "surface": "山海经",
+     "entity_id": "work-shanhaijing",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "21:1669:895554363:2026-09-07 08:20:14",
+   "text": "还有mega大食花",
+   "status": "completed",
+   "mentions": [],
+   "note": "「mega大食花」未能确认出处"
+  },
+  {
+   "comment_id": "64:1686:119090974304:2026-09-11 08:39:20",
+   "text": "乌贼之罪乃画饼之罪，西大陆呢？！",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 10,
+     "end": 13,
+     "surface": "西大陆",
+     "entity_id": "setting-xidalu",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "64:1712:120131680768:2026-09-05 12:38:37",
+   "text": "江南老贼最需要的就是这样的读者",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 2,
+     "surface": "江南",
+     "entity_id": "person-jiangnan",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "64:723:1049173181:2026-09-07 12:06:38",
+   "text": "是的，想想荆棘王座，天之炽，剧情改成啥了，更过分的是都这么改了还太监[fn=12]",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 5,
+     "end": 9,
+     "surface": "荆棘王座",
+     "entity_id": "work-jingjizhi",
+     "status": "confirmed"
+    },
+    {
+     "start": 10,
+     "end": 13,
+     "surface": "天之炽",
+     "entity_id": "work-tianzhichi",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "64:1144:120050097327:2026-09-05 14:03:31",
+   "text": "江南需要的是小邪那样能压制住他瞎搞的编辑。单纯的催更毫无意义，他自己把握不住大纲，也压不住自己乱改大纲主线的冲动，后面放飞自我写的都什么玩意",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 2,
+     "surface": "江南",
+     "entity_id": "person-jiangnan",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "64:1630:120131680768:2026-09-05 14:48:09",
+   "text": "仔细想想江南这样的就算催更写的也不会好",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 4,
+     "end": 6,
+     "surface": "江南",
+     "entity_id": "person-jiangnan",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "70:1715:854065516235:2026-09-05 14:13:40",
+   "text": "此时不得不说某陨石雨杀光所有人的神结局",
+   "status": "completed",
+   "mentions": [],
+   "note": "「陨石雨结局」未能确认所指作品"
+  },
+  {
+   "comment_id": "97:1718:855079564540:2026-09-06 11:57:30",
+   "text": "希望作者还记得国外福尔摩斯被复活事件，和佣兵天下 作者被实体催更。请认真写，且别随意刀角色。",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 9,
+     "end": 13,
+     "surface": "福尔摩斯",
+     "entity_id": "character-holmes",
+     "status": "confirmed"
+    },
+    {
+     "start": 20,
+     "end": 24,
+     "surface": "佣兵天下",
+     "entity_id": "work-yongbing",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "64:1734:119090044279:2026-09-10 18:04:05",
+   "text": "大狙也烂尾",
+   "status": "completed",
+   "mentions": [],
+   "note": "「大狙」无法确认所指"
+  },
+  {
+   "comment_id": "21:1773:120030866336:2026-09-05 19:17:58",
+   "text": "段飞？",
+   "status": "completed",
+   "mentions": [],
+   "note": "无可标注的其他作品名词"
+  },
+  {
+   "comment_id": "21:724:851001623990:2026-09-11 10:56:27",
+   "text": "段飞是如来神掌",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 3,
+     "end": 7,
+     "surface": "如来神掌",
+     "entity_id": "work-ruilaishenzhang",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "21:1289:129624189408:2026-09-05 23:56:51",
+   "text": "飞段？",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 2,
+     "surface": "飞段",
+     "entity_id": "character-feiduan",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "69:1776:855099837710:2026-09-05 12:42:33",
+   "text": "翻译一下：西大陆番外别等了，杀了乌贼他也写不出来了",
+   "status": "completed",
+   "mentions": [],
+   "note": "「乌贼」是本章作者，不标"
+  },
+  {
+   "comment_id": "69:1399:120095071974:2026-09-21 08:18:04",
+   "text": "那就写绝世塔罗吧",
+   "status": "completed",
+   "mentions": [],
+   "note": "无可标注的其他作品名词"
+  },
+  {
+   "comment_id": "69:1787:120247525667:2026-09-05 12:43:52",
+   "text": "下一本书结束后，“可能”会写。“可能”",
+   "status": "completed",
+   "mentions": [],
+   "note": "无可标注的其他作品名词"
+  },
+  {
+   "comment_id": "75:540:854072855955:2026-09-05 12:40:58",
+   "text": "不对，蚊子那确实是身体问题，这里不算。[fn=31]",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 3,
+     "end": 5,
+     "surface": "蚊子",
+     "entity_id": "person-wenzi",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "61:1815:120442354338:2026-09-05 17:44:05",
+   "text": "刺杀小说家",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 5,
+     "surface": "刺杀小说家",
+     "entity_id": "work-cisha",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "21:1822:800210619356:2026-09-05 12:38:59",
+   "text": "[fn=11]耿鬼的同命",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 7,
+     "end": 9,
+     "surface": "耿鬼",
+     "entity_id": "character-gengar",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "62:1826:120167405071:2026-09-05 20:58:43",
+   "text": "马丁！！！",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 2,
+     "surface": "马丁",
+     "entity_id": "person-grrm",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "70:1827:120250428307:2026-09-07 10:21:36",
+   "text": "这就不得不提Z大的大宇宙时代，烂尾可以，但不能腰斩啊",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 6,
+     "end": 8,
+     "surface": "Z大",
+     "entity_id": "person-zhttty",
+     "status": "confirmed"
+    },
+    {
+     "start": 9,
+     "end": 14,
+     "surface": "大宇宙时代",
+     "entity_id": "work-dazhouyu",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "21:433:119091798754:2026-09-22 13:48:13",
+   "text": "想起来有个长生的电影，里面能长生的杀死了会立刻复活还原，但没有超能力，有个女的被钉铜棺里，扔进大海深处，溺死了立马复活再溺死，持续了几百年，老惨了",
+   "status": "completed",
+   "mentions": [],
+   "note": "未能确认所指电影"
+  },
+  {
+   "comment_id": "-1:1836:120273034594:2026-09-05 21:37:51",
+   "text": "其实，我以为乌贼说的是火星引力[fn=11]毕竟当时真的让人印象深刻，在此基础上还有至今也很少见的llk情结",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 11,
+     "end": 15,
+     "surface": "火星引力",
+     "entity_id": "person-huoxing",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "-1:1577:120250471863:2026-09-06 09:00:29",
+   "text": "最后那个是啥意思[fn=39][fn=39]",
+   "status": "completed",
+   "mentions": [],
+   "note": "无名词"
+  },
+  {
+   "comment_id": "63:1863:854004651644:2026-10-02 16:51:52",
+   "text": "有一部古早的美国电影，就是变态女粉丝囚禁作者，女主还得大奖了",
+   "status": "completed",
+   "mentions": [],
+   "note": "未能确认所指电影"
+  },
+  {
+   "comment_id": "64:1864:120224502058:2026-09-05 13:11:32",
+   "text": "张恒是吧，弄死他[fn=36]",
+   "status": "completed",
+   "mentions": [],
+   "note": "「张恒」无法确认所指"
+  },
+  {
+   "comment_id": "69:1865:800212651647:2026-09-05 13:51:30",
+   "text": "这是在蛐蛐老贼的龙族吗?",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 8,
+     "end": 10,
+     "surface": "龙族",
+     "entity_id": "work-longzu",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "71:1875:120488253324:2026-09-06 10:44:51",
+   "text": "剑来作者叫啥来着，先煞",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 2,
+     "surface": "剑来",
+     "entity_id": "work-jianlai",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "63:1883:854047357554:2026-09-08 18:50:05",
+   "text": "很需要给江南来一只",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 4,
+     "end": 6,
+     "surface": "江南",
+     "entity_id": "person-jiangnan",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "62:556:120042702878:2026-09-05 20:55:34",
+   "text": "我只想看龙族天之炽和九州缥缈录啊???沟槽的江南???",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 4,
+     "end": 6,
+     "surface": "龙族",
+     "entity_id": "work-longzu",
+     "status": "confirmed"
+    },
+    {
+     "start": 6,
+     "end": 9,
+     "surface": "天之炽",
+     "entity_id": "work-tianzhichi",
+     "status": "confirmed"
+    },
+    {
+     "start": 10,
+     "end": 15,
+     "surface": "九州缥缈录",
+     "entity_id": "work-jiuzhou",
+     "status": "confirmed"
+    },
+    {
+     "start": 22,
+     "end": 24,
+     "surface": "江南",
+     "entity_id": "person-jiangnan",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "75:1918:854041105081:2026-09-06 17:13:26",
+   "text": "原来是张小花来了啊",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 3,
+     "end": 6,
+     "surface": "张小花",
+     "entity_id": "person-zhangxiaohua",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "8:1934:854033529933:2026-09-05 12:32:05",
+   "text": "巴基：这我熟",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 2,
+     "surface": "巴基",
+     "entity_id": "character-baji",
+     "status": "confirmed"
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "records": 160,
+  "mentions": 134,
+  "underlined": 134,
+  "entities": 63,
+  "status_counts": {
+   "completed": 160
+  },
+  "entity_status_counts": {
+   "ready": 63
+  }
+ }
+}

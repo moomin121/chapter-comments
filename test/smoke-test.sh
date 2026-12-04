@@ -1182,7 +1182,7 @@ chk('楼中楼展开', tg.parentElement.querySelector('.cm-sub').style.display !
   $('.cm-quote-back').click(); await wait(400);
   chk('返回后名词数', $$('.cm-term').length, 29);
 
-  // 切章：打开卡片并播放视频 → 切到 ch2 关闭并移除播放器；ch2 无名词；切回 ch1 从缓存复用
+  // 切章：打开卡片并播放视频 → 切到 ch2 关闭并移除播放器；切回 ch1 从缓存复用
   var glVT = glVis().filter(function(el){ return el.getAttribute('data-entity') === 'work-heishenhua'; })[0];
   if(!glVT){ $$('.sub-toggle').forEach(function(b){ b.click(); }); await wait(200);
     glVT = glVis().filter(function(el){ return el.getAttribute('data-entity') === 'work-heishenhua'; })[0]; }
@@ -1190,13 +1190,11 @@ chk('楼中楼展开', tg.parentElement.querySelector('.cm-sub').style.display !
   $('.lp-item[data-cid="ch2"]').click(); await wait(1800);
   chk('切章后卡片关闭', glCard.getAttribute('data-open'), null);
   chk('切章后播放器移除', $$('#cmGlossaryCard iframe').length, 0);
-  chk('ch2 无名词', $$('.cm-term').length, 0);
   chk('ch2 评论正常', $$('.cm-item').length, 858);
   $('.lp-item[data-cid="ch1"]').click(); await wait(1500);
   chk('切回 ch1 名词从缓存复用', $$('.cm-term').length, 29);
   chk('切回后 glossary 无错误', window.__glossaryError, null);
   chk('切回后右栏贴右', innerWidth - $('.rightrail').getBoundingClientRect().right, 0);
-
 
   return out.join('\n');
 })()
@@ -1207,6 +1205,52 @@ RESULT=$($BROWSER eval "$JS" 2>&1 | tail -n +1)
 
 # agent-browser 可能把结果包在一层引号里，去掉首尾引号与转义
 RESULT=$(printf '%s' "$RESULT" | sed -e 's/^"//' -e 's/"$//' -e 's/\\n/\n/g' -e 's/\\"/"/g')
+
+# ---------- B2. ch2~ch6 名词卡片数据（2026-12-04）----------
+# 单独一次 eval：一次 eval 跑太久（>40s）agent-browser 守护进程会不稳定，所以不并入上面的 B 段。
+JS2=$(cat <<'JSEOF'
+(async function(){
+  var out = [];
+  function chk(name, actual, expected){
+    out.push((String(actual)===String(expected)?'PASS':'FAIL')+'|'+name+'|'+actual+'|'+expected);
+  }
+  var $  = function(s){ return document.querySelector(s); };
+  var $$ = function(s){ return Array.prototype.slice.call(document.querySelectorAll(s)); };
+  var wait = function(ms){ return new Promise(function(r){ setTimeout(r, ms); }); };
+  var glCard = $('#cmGlossaryCard');
+  var glTagLeaf = function(txt){ return $$('#cmTags .cm-tag-label').filter(function(el){ return el.textContent.indexOf(txt) >= 0; })[0]; };
+  // 每章加载自己的 glossary（记录数不同），切章无残留错误；点「其他」类标签后出现名词，名词可打开卡片
+  var glExp = {ch2: 36, ch3: 15, ch4: 71, ch5: 160, ch6: 35};
+  var glCids = ['ch2', 'ch3', 'ch4', 'ch5', 'ch6'];
+  for(var gi = 0; gi < glCids.length; gi++){
+    var gc = glCids[gi];
+    $('.lp-item[data-cid="' + gc + '"]').click(); await wait(1800);
+    chk(gc + ' glossary 记录数', window.__glossaryStats && window.__glossaryStats.records, glExp[gc]);
+    chk(gc + ' glossary 无错误', window.__glossaryError, null);
+    var glLeaf = $$('#cmTags .cm-tag-label').filter(function(el){ return /其他/.test(el.textContent); })[0];
+    chk(gc + ' 有跨作品标签', !!glLeaf, true);
+    if(glLeaf){ glLeaf.click(); await wait(500); }
+    chk(gc + ' 筛选视图有名词', $$('.cm-term').length > 0, true);
+    var glAny = $$('.cm-term')[0];
+    if(glAny){ glAny.click(); await wait(60);
+      chk(gc + ' 名词可打开卡片', glCard.getAttribute('data-open'), '1');
+      chk(gc + ' 卡片有名称与释义', !!glCard.querySelector('.cm-gl-name') && !!glCard.querySelector('.cm-gl-summary'), true);
+      glAny.click(); await wait(60); }
+    var allLeaf = glTagLeaf('全部');
+    if(allLeaf){ allLeaf.click(); await wait(400); }
+    chk(gc + ' 切章后卡片关闭', glCard.getAttribute('data-open'), null);
+  }
+  $('.lp-item[data-cid="ch1"]').click(); await wait(1500);
+  chk('B2 切回 ch1 名词数', $$('.cm-term').length, 29);
+  chk('B2 切回后 glossary 无错误', window.__glossaryError, null);
+  return out.join('\n');
+})()
+JSEOF
+)
+RESULT_B2=$($BROWSER eval "$JS2" 2>&1 | tail -n +1)
+RESULT_B2=$(printf '%s' "$RESULT_B2" | sed -e 's/^"//' -e 's/"$//' -e 's/\\n/\n/g' -e 's/\\"/"/g')
+# 与 B 段结果拼接（C 段结果随后追加）
+RESULT="${RESULT}"$'\n'"${RESULT_B2}"
 
 # ---------- C. glossary 静默降级（404）：复制站点到临时目录，把 glossaryUrl 指向不存在的文件 ----------
 PORT2=$((PORT+1))
@@ -1246,6 +1290,19 @@ while IFS='|' read -r status name actual expected; do
     FAIL) printf '  ✗ %-28s 实际=%s 期望=%s\n' "$name" "$actual" "$expected"; FAIL=$((FAIL+1));;
   esac
 done <<< "$RESULT"
+# 守卫：eval 抛错 / 超时 / 被杀时 RESULT 不含任何断言行，不能当「0 失败」放过
+if [ "$PASS" -eq 0 ]; then
+  echo "✗ B 段未产生任何断言结果（eval 报错或超时），原始输出如下："
+  printf '%s\n' "$RESULT" | head -c 2000
+  echo
+  exit 1
+fi
+if [ "$PASS" -lt 500 ]; then
+  echo "✗ B 段断言数异常偏少（$PASS 项，预期 500+），eval 可能中途抛错，原始输出末尾如下："
+  printf '%s\n' "$RESULT" | tail -c 600
+  echo
+  exit 1
+fi
 echo "─────────────────────────────────────────────"
 echo "  通过 $PASS 项，失败 $FAIL 项"
 [ "$FAIL" -eq 0 ] || exit 1

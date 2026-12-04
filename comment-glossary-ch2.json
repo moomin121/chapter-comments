@@ -1,0 +1,1392 @@
+{
+ "schema": "comment-glossary/v1",
+ "run_id": "玄鉴仙族_相聚/glossary-v1",
+ "id_scheme": "chapter-comments/commentKey/v1",
+ "generated_at": "2026-12-04T07:47:52Z",
+ "source": {
+  "kind": "site_comment_data",
+  "file": "/Users/moomin/WorkBuddy/编辑器/chapter-comments/comment-data-ch2.json",
+  "tags": [
+   "明确提及其他书籍/作者/其他领域的作品如游戏影视",
+   "提及其他作者或其他作品",
+   "引用旧作或其他作品"
+  ],
+  "file_name": "tagged_comments.csv",
+  "main_count": 1367,
+  "text_source": "site_comment_data"
+ },
+ "entities": [
+  {
+   "id": "setting-chengshen-yishi",
+   "name": "成神仪式（《诡秘之主》）",
+   "type": "setting",
+   "work": "《诡秘之主》",
+   "summary": "《诡秘之主》的设定：晋升序列 0（真神）需要在特定条件下完成仪式，并取得该途径的「唯一性」。读者常拿它类比小说里「在别人成神的仪式上顶替」的桥段。",
+   "status": "ready",
+   "aliases": [
+    "偷盗者成神仪式",
+    "暴君途径成神仪式",
+    "晋升仪式"
+   ],
+   "sources": [
+    {
+     "title": "诡秘之主（起点中文网）",
+     "url": "https://book.qidian.com/info/1010868264/"
+    },
+    {
+     "title": "诡秘之主（中文维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/%E8%AF%A1%E7%A7%98%E4%B9%8B%E4%B8%BB"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "work-naruto",
+   "name": "火影忍者",
+   "type": "work",
+   "work": "岸本齐史 · 日本漫画／动画",
+   "summary": "岸本齐史的日本漫画（1999–2014）及同名动画，讲述忍者漩涡鸣人的成长故事。",
+   "status": "ready",
+   "aliases": [
+    "火影忍者",
+    "火影"
+   ],
+   "sources": [
+    {
+     "title": "Naruto（英文维基百科）",
+     "url": "https://en.wikipedia.org/wiki/Naruto"
+    },
+    {
+     "title": "火影忍者（中文维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85"
+    }
+   ],
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Naruto_logo.svg/500px-Naruto_logo.svg.png",
+     "source_page": "https://zh.wikipedia.org/wiki/%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85",
+     "caption": "《火影忍者》标志",
+     "credit": "图片来自 Wikipedia（非自由使用，仅作识别）"
+    }
+   ],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "setting-muye",
+   "name": "木叶村",
+   "type": "setting",
+   "work": "《火影忍者》",
+   "summary": "《火影忍者》中主角所在的忍者隐村，正式名称「木叶隐村」，位于火之国。",
+   "status": "ready",
+   "aliases": [
+    "木叶村"
+   ],
+   "sources": [
+    {
+     "title": "Naruto（英文维基百科）",
+     "url": "https://en.wikipedia.org/wiki/Naruto"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "setting-diming",
+   "name": "地鸣",
+   "type": "setting",
+   "work": "《进击的巨人》",
+   "summary": "《进击的巨人》中的设定：由大量超大型巨人踏平大地、毁灭性的力量。",
+   "status": "ready",
+   "aliases": [
+    "地鸣"
+   ],
+   "sources": [
+    {
+     "title": "Attack on Titan（英文维基百科）",
+     "url": "https://en.wikipedia.org/wiki/Attack_on_Titan"
+    },
+    {
+     "title": "进击的巨人（百度百科）",
+     "url": "https://baike.baidu.com/item/%E8%BF%9B%E5%87%BB%E7%9A%84%E5%B7%A8%E4%BA%BA"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "work-dijia",
+   "name": "迪迦奥特曼",
+   "type": "work",
+   "work": "圆谷制作 · 日本特摄剧（1996）",
+   "summary": "圆谷制作 1996 年推出的特摄剧，主角大古与远古巨人迪迦合为一体。",
+   "status": "ready",
+   "aliases": [
+    "迪迦奥特曼",
+    "迪迦"
+   ],
+   "sources": [
+    {
+     "title": "Ultraman Tiga（英文维基百科）",
+     "url": "https://en.wikipedia.org/wiki/Ultraman_Tiga"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "character-ameng",
+   "name": "阿蒙",
+   "type": "character",
+   "work": "《诡秘之主》",
+   "summary": "《诡秘之主》中的著名反派，「偷盗者」途径的天使之王，以窃取、欺诈和恶作剧闻名，标志性形象是单片眼镜。读者常用他调侃「窃取别人成果」的情节。",
+   "status": "ready",
+   "aliases": [
+    "阿蒙"
+   ],
+   "sources": [
+    {
+     "title": "诡秘之主（起点中文网）",
+     "url": "https://book.qidian.com/info/1010868264/"
+    },
+    {
+     "title": "诡秘之主（中文维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/%E8%AF%A1%E7%A7%98%E4%B9%8B%E4%B8%BB"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "setting-jiulong",
+   "name": "九龙拉棺",
+   "type": "setting",
+   "work": "遮天（辰东）",
+   "summary": "辰东小说《遮天》（2010–2013）的开篇名场面：冰冷黑暗的宇宙深处，九具庞大的龙尸拉着一口青铜古棺横渡星空，主角叶凡等人因此被卷入修真世界。「九酮拉棺」是评论里的谐音写法。",
+   "status": "ready",
+   "aliases": [
+    "九龙拉棺",
+    "九酮拉棺"
+   ],
+   "sources": [
+    {
+     "title": "遮天1·九龙拉棺（百度百科）",
+     "url": "https://baike.baidu.com/item/%E4%B9%9D%E9%BE%99%E6%8B%89%E6%A3%BA-%E9%81%AE%E5%A4%A9-1/12124704"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "setting-hextech",
+   "name": "海克斯科技",
+   "type": "setting",
+   "work": "《英雄联盟》",
+   "summary": "《英雄联盟》中的魔法科技设定：用科技装置承载并约束魔法能量，代表城市为皮尔特沃夫。",
+   "status": "ready",
+   "aliases": [
+    "海克斯科技",
+    "海克斯"
+   ],
+   "sources": [
+    {
+     "title": "League of Legends（英文维基百科）",
+     "url": "https://en.wikipedia.org/wiki/League_of_Legends"
+    },
+    {
+     "title": "英雄联盟（中文维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E9%9B%84%E8%81%94%E7%9B%9F"
+    }
+   ],
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/League_of_Legends_2019_vector.svg/500px-League_of_Legends_2019_vector.svg.png",
+     "source_page": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E9%9B%84%E8%81%94%E7%9B%9F",
+     "caption": "《英雄联盟》标志",
+     "credit": "图片来自 Wikipedia（非自由使用，仅作识别）"
+    }
+   ],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "person-tcdn",
+   "name": "天蚕土豆",
+   "type": "person",
+   "work": "网络作家（阅文）",
+   "summary": "网络作家，代表作《斗破苍穹》《武动乾坤》《大主宰》《元尊》，以直播写作闻名，读者昵称「土豆」。",
+   "status": "ready",
+   "aliases": [
+    "天蚕土豆",
+    "土豆"
+   ],
+   "sources": [
+    {
+     "title": "天蚕土豆（起点中文网作者页）",
+     "url": "https://my.qidian.com/author/1019021/"
+    },
+    {
+     "title": "大主宰（起点中文网）",
+     "url": "https://book.qidian.com/info/2750457/"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04",
+   "official_url": "https://my.qidian.com/author/1019021/"
+  },
+  {
+   "id": "work-dazhuzai",
+   "name": "大主宰",
+   "type": "work",
+   "work": "天蚕土豆 · 起点",
+   "summary": "天蚕土豆的玄幻网络小说（2013–2017，起点），主角牧尘。",
+   "status": "ready",
+   "aliases": [
+    "大主宰"
+   ],
+   "sources": [
+    {
+     "title": "大主宰（起点中文网）",
+     "url": "https://book.qidian.com/info/2750457/"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04",
+   "official_url": "https://book.qidian.com/info/2750457/"
+  },
+  {
+   "id": "work-gundam",
+   "name": "高达（Gundam）",
+   "type": "work",
+   "work": "万代南梦宫 · 日本机器人动画",
+   "summary": "日本机器人动画及模型系列，巨大人形兵器「机动战士高达」是其标志。",
+   "status": "ready",
+   "aliases": [
+    "高达"
+   ],
+   "sources": [
+    {
+     "title": "Gundam（英文维基百科）",
+     "url": "https://en.wikipedia.org/wiki/Gundam"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "setting-xulie0",
+   "name": "序列 0（《诡秘之主》）",
+   "type": "setting",
+   "work": "《诡秘之主》",
+   "summary": "《诡秘之主》的设定：「序列」是各途径内的力量等级，数字越小越强，序列 0 是每条途径的顶端，也就是真神位阶。",
+   "status": "ready",
+   "aliases": [
+    "序列0",
+    "序列零"
+   ],
+   "sources": [
+    {
+     "title": "诡秘之主（起点中文网）",
+     "url": "https://book.qidian.com/info/1010868264/"
+    },
+    {
+     "title": "诡秘之主（中文维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/%E8%AF%A1%E7%A7%98%E4%B9%8B%E4%B8%BB"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "character-yegucheng",
+   "name": "叶孤城",
+   "type": "character",
+   "work": "《陆小凤传奇》",
+   "summary": "古龙《陆小凤传奇》中的白云城主，剑术超群，与西门吹雪在紫禁之巅决战。",
+   "status": "ready",
+   "aliases": [
+    "叶孤城"
+   ],
+   "sources": [
+    {
+     "title": "叶孤城（百度百科）",
+     "url": "https://baike.baidu.com/item/%E5%8F%B6%E5%AD%A4%E5%9F%8E"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "character-kelaen",
+   "name": "克莱恩·莫雷蒂（愚者）",
+   "type": "character",
+   "work": "《诡秘之主》",
+   "summary": "《诡秘之主》主角，读者昵称「小克」；他在神秘学集会「塔罗会」中隐藏身份，以「愚者」之名被成员尊称为愚者先生。",
+   "status": "ready",
+   "aliases": [
+    "克莱恩",
+    "小克",
+    "愚者"
+   ],
+   "sources": [
+    {
+     "title": "诡秘之主（起点中文网）",
+     "url": "https://book.qidian.com/info/1010868264/"
+    },
+    {
+     "title": "诡秘之主（中文维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/%E8%AF%A1%E7%A7%98%E4%B9%8B%E4%B8%BB"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "work-zhengbatianxia",
+   "name": "争霸天下",
+   "type": "work",
+   "work": "知白 · 纵横中文网",
+   "summary": "知白创作的历史架空网络小说（纵横中文网，已完结），讲述主角方解在乱世中争霸的故事。",
+   "status": "ready",
+   "aliases": [
+    "争霸天下"
+   ],
+   "sources": [
+    {
+     "title": "争霸天下（百度百科）",
+     "url": "https://baike.baidu.com/item/%E9%92%B1%E5%92%8C%E5%88%80%E9%87%8C%E9%9D%A2%E5%87%BA%E6%94%BF%E6%9D%83:%E4%BA%89%E9%9C%B8%E5%A4%A9%E4%B8%8B/13119495"
+    },
+    {
+     "title": "知白（纵横中文网作家页）",
+     "url": "https://book.zongheng.com/baike/17.html"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "setting-huanggu",
+   "name": "荒古圣体",
+   "type": "setting",
+   "work": "《遮天》",
+   "summary": "《遮天》主角叶凡的体质，传说中的圣体，前期被视为无法修行的废体。",
+   "status": "ready",
+   "aliases": [
+    "荒古圣体"
+   ],
+   "sources": [
+    {
+     "title": "遮天（起点中文网）",
+     "url": "https://book.qidian.com/info/1735921/"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "setting-zhongjiegu",
+   "name": "终结谷",
+   "type": "setting",
+   "work": "《火影忍者》",
+   "summary": "《火影忍者》中的著名地点，正式名称「终结之谷」，两岸立有两位创立者的巨大石像，是多场重要决斗的发生地。",
+   "status": "ready",
+   "aliases": [
+    "终结谷"
+   ],
+   "sources": [
+    {
+     "title": "Naruto（英文维基百科）",
+     "url": "https://en.wikipedia.org/wiki/Naruto"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "character-hanli",
+   "name": "韩立",
+   "type": "character",
+   "work": "《凡人修仙传》",
+   "summary": "《凡人修仙传》主角，出身平凡的修士，以谨慎稳健著称，打不过就跑，被读者戏称「韩跑跑」「韩老魔」，后期被尊称「韩天尊」。",
+   "status": "ready",
+   "aliases": [
+    "韩立",
+    "韩跑跑",
+    "韩老魔",
+    "韩天尊"
+   ],
+   "sources": [
+    {
+     "title": "凡人修仙传（起点中文网）",
+     "url": "https://book.qidian.com/info/107580/"
+    },
+    {
+     "title": "凡人修仙传（中文维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/%E5%87%A1%E4%BA%BA%E4%BF%AE%E4%BB%99%E4%BC%A0"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "ability-fansheng",
+   "name": "梵圣真魔功",
+   "type": "ability",
+   "work": "《凡人修仙传》",
+   "summary": "《凡人修仙传》中韩立融合明王诀、托天魔功与梵圣真篇所创的法体双修功法，修炼需要搜集大量天材地宝，可施展三头六臂的法相金身。",
+   "status": "ready",
+   "aliases": [
+    "梵圣真魔功",
+    "梵圣真魔法相",
+    "梵圣真魔"
+   ],
+   "sources": [
+    {
+     "title": "梵圣真魔功（百度百科）",
+     "url": "https://baike.baidu.com/item/%E6%A2%B5%E5%9C%A3%E7%9C%9F%E9%AD%94%E5%8A%9F/20271639"
+    },
+    {
+     "title": "凡人修仙传（起点中文网）",
+     "url": "https://book.qidian.com/info/107580/"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "character-manhuzi",
+   "name": "蛮胡子",
+   "type": "character",
+   "work": "《凡人修仙传》",
+   "summary": "《凡人修仙传》乱星海篇的魔道修士，修炼托天魔功；元婴被韩立所救后，将托天魔功传给了韩立。",
+   "status": "ready",
+   "aliases": [
+    "蛮胡子"
+   ],
+   "sources": [
+    {
+     "title": "梵圣真魔功（百度百科）",
+     "url": "https://baike.baidu.com/item/%E6%A2%B5%E5%9C%A3%E7%9C%9F%E9%AD%94%E5%8A%9F/20271639"
+    },
+    {
+     "title": "凡人修仙传（起点中文网）",
+     "url": "https://book.qidian.com/info/107580/"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "ability-susano",
+   "name": "须佐能乎",
+   "type": "ability",
+   "work": "《火影忍者》",
+   "summary": "《火影忍者》中宇智波一族开启万花筒写轮眼后才能使用的终极瞳术，会具现出巨大的查克拉武士铠甲。",
+   "status": "ready",
+   "aliases": [
+    "须佐能乎"
+   ],
+   "sources": [
+    {
+     "title": "Naruto（英文维基百科）",
+     "url": "https://en.wikipedia.org/wiki/Naruto"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "item-chuhaoji",
+   "name": "初号机",
+   "type": "item",
+   "work": "《新世纪福音战士》",
+   "summary": "《新世纪福音战士》中的泛用人形决战兵器（EVA），通称初号机。",
+   "status": "ready",
+   "aliases": [
+    "初号机"
+   ],
+   "sources": [
+    {
+     "title": "Evangelion (mecha)（英文维基百科）",
+     "url": "https://en.wikipedia.org/wiki/Evangelion_(mecha)"
+    },
+    {
+     "title": "新世纪福音战士（中文维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/%E6%96%B0%E4%B8%96%E7%BA%AA%E7%A6%8F%E9%9F%B3%E6%88%98%E5%A3%AB"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "item-erhaoji",
+   "name": "二号机",
+   "type": "item",
+   "work": "《新世纪福音战士》",
+   "summary": "《新世纪福音战士》中的泛用人形决战兵器（EVA）二号机。",
+   "status": "ready",
+   "aliases": [
+    "二号机"
+   ],
+   "sources": [
+    {
+     "title": "Evangelion (mecha)（英文维基百科）",
+     "url": "https://en.wikipedia.org/wiki/Evangelion_(mecha)"
+    },
+    {
+     "title": "新世纪福音战士（中文维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/%E6%96%B0%E4%B8%96%E7%BA%AA%E7%A6%8F%E9%9F%B3%E6%88%98%E5%A3%AB"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "work-liezi",
+   "name": "《列子》",
+   "type": "work",
+   "work": "先秦道家典籍",
+   "summary": "先秦道家典籍，相传为列子及其后学所作；〈汤问〉篇记载了「偃师献技」——工匠偃师向周穆王献上能歌善舞的假人的故事。",
+   "status": "ready",
+   "aliases": [
+    "列子·汤问",
+    "列子"
+   ],
+   "sources": [
+    {
+     "title": "列子（中文维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/%E5%88%97%E5%AD%90"
+    },
+    {
+     "title": "Liezi（英文维基百科）",
+     "url": "https://en.wikipedia.org/wiki/Liezi"
+    }
+   ],
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Brooklyn_Museum_-_Calligraphy_Lieh_Tzu_Yang-chu_Chapter_-_Kojima_Soshin.jpg/500px-Brooklyn_Museum_-_Calligraphy_Lieh_Tzu_Yang-chu_Chapter_-_Kojima_Soshin.jpg",
+     "source_page": "https://en.wikipedia.org/wiki/Liezi",
+     "caption": "《列子》书法作品",
+     "credit": "图片来自 Wikipedia（非自由使用，仅作识别）"
+    }
+   ],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "work-gujian2",
+   "name": "古剑奇谭二：永夜初晗凝碧天",
+   "type": "work",
+   "work": "上海烛龙 · 国产单机角色扮演游戏",
+   "summary": "上海烛龙开发的国产单机角色扮演游戏（2013），游戏中「偃术」是以机关术驱使傀儡的技艺。",
+   "status": "ready",
+   "aliases": [
+    "古剑奇谭二",
+    "古剑奇谭二：永夜初晗凝碧天"
+   ],
+   "sources": [
+    {
+     "title": "古剑奇谭二：永夜初晗凝碧天（百度百科）",
+     "url": "https://baike.baidu.com/item/%E5%8F%A4%E5%89%91%E5%A5%87%E8%B0%AD%E4%BA%8C%EF%BC%9A%E6%B0%B8%E5%A4%9C%E5%88%9D%E6%99%97%E5%87%9D%E7%A2%A7%E5%A4%A9"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "character-zhenyuanzi",
+   "name": "镇元子",
+   "type": "character",
+   "work": "《西游记》",
+   "summary": "《西游记》中的地仙之祖，道场在万寿山五庄观，观中有镇元之宝人参果树。",
+   "status": "ready",
+   "aliases": [
+    "镇元子"
+   ],
+   "sources": [
+    {
+     "title": "Journey to the West（英文维基百科）",
+     "url": "https://en.wikipedia.org/wiki/Journey_to_the_West"
+    },
+    {
+     "title": "镇元子（百度百科）",
+     "url": "https://baike.baidu.com/item/%E9%95%87%E5%85%83%E5%AD%90"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "work-guimi",
+   "name": "诡秘之主",
+   "type": "work",
+   "work": "爱潜水的乌贼 · 起点中文网",
+   "summary": "爱潜水的乌贼的西方奇幻加克苏鲁风网络小说（2018–2020，起点）：主角克莱恩·莫雷蒂卷入神秘学世界，沿「序列」体系步步晋升。",
+   "status": "ready",
+   "aliases": [
+    "诡秘之主",
+    "诡秘"
+   ],
+   "sources": [
+    {
+     "title": "诡秘之主（起点中文网）",
+     "url": "https://book.qidian.com/info/1010868264/"
+    },
+    {
+     "title": "诡秘之主（中文维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/%E8%AF%A1%E7%A7%98%E4%B9%8B%E4%B8%BB"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04",
+   "official_url": "https://book.qidian.com/info/1010868264/"
+  },
+  {
+   "id": "setting-baqiji",
+   "name": "八奇技",
+   "type": "setting",
+   "work": "《一人之下》",
+   "summary": "《一人之下》中的设定：八种威力极强的绝世异术，是各方势力争夺的目标。",
+   "status": "ready",
+   "aliases": [
+    "八奇技"
+   ],
+   "sources": [
+    {
+     "title": "一人之下（中文维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/%E4%B8%80%E4%BA%BA%E4%B9%8B%E4%B8%8B"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "ability-jinguangzhou",
+   "name": "金光咒",
+   "type": "ability",
+   "work": "《一人之下》",
+   "summary": "《一人之下》中的防御性术法，源自道教同名咒语。",
+   "status": "ready",
+   "aliases": [
+    "金光咒"
+   ],
+   "sources": [
+    {
+     "title": "一人之下（中文维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/%E4%B8%80%E4%BA%BA%E4%B9%8B%E4%B8%8B"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "work-xiyouji",
+   "name": "西游记",
+   "type": "work",
+   "work": "吴承恩 · 中国古典小说",
+   "summary": "吴承恩所著中国古典神魔小说，讲述唐僧师徒四人西天取经的故事。",
+   "status": "ready",
+   "aliases": [
+    "西游记"
+   ],
+   "sources": [
+    {
+     "title": "Journey to the West（英文维基百科）",
+     "url": "https://en.wikipedia.org/wiki/Journey_to_the_West"
+    },
+    {
+     "title": "西游记（中文维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E6%B8%B8%E8%AE%B0"
+    }
+   ],
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Evl53201b_pic.jpg",
+     "source_page": "https://en.wikipedia.org/wiki/Journey_to_the_West",
+     "caption": "《西游记》古画",
+     "credit": "图片来自 Wikipedia（非自由使用，仅作识别）"
+    }
+   ],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "work-chixin",
+   "name": "赤心巡天",
+   "type": "work",
+   "work": "情何以甚 · 起点",
+   "summary": "情何以甚的东方玄幻网络小说（2019 起，起点）。",
+   "status": "ready",
+   "aliases": [
+    "赤心巡天"
+   ],
+   "sources": [
+    {
+     "title": "赤心巡天（起点中文网）",
+     "url": "https://book.qidian.com/info/1016530091/"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04",
+   "official_url": "https://book.qidian.com/info/1016530091/"
+  },
+  {
+   "id": "work-suming",
+   "name": "宿命之环",
+   "type": "work",
+   "work": "爱潜水的乌贼 · 起点中文网",
+   "summary": "爱潜水的乌贼的网络小说（2023 起，起点），与《诡秘之主》同一世界观的后续作品。",
+   "status": "ready",
+   "aliases": [
+    "宿命之环"
+   ],
+   "sources": [
+    {
+     "title": "宿命之环（起点中文网）",
+     "url": "https://book.qidian.com/info/1036370336/"
+    },
+    {
+     "title": "诡秘之主（中文维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/%E8%AF%A1%E7%A7%98%E4%B9%8B%E4%B8%BB"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04",
+   "official_url": "https://book.qidian.com/info/1036370336/"
+  },
+  {
+   "id": "work-yishi",
+   "name": "一世之尊",
+   "type": "work",
+   "work": "爱潜水的乌贼 · 起点",
+   "summary": "爱潜水的乌贼的东方玄幻网络小说（2014–2016，起点），主角孟奇。",
+   "status": "ready",
+   "aliases": [
+    "一世之尊"
+   ],
+   "sources": [
+    {
+     "title": "一世之尊（起点中文网）",
+     "url": "https://book.qidian.com/info/3249362/"
+    },
+    {
+     "title": "诡秘之主（中文维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/%E8%AF%A1%E7%A7%98%E4%B9%8B%E4%B8%BB"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04",
+   "official_url": "https://book.qidian.com/info/3249362/"
+  },
+  {
+   "id": "character-jinhuang",
+   "name": "金皇",
+   "type": "character",
+   "work": "《一世之尊》",
+   "summary": "《一世之尊》中的至强者之一，读者拿他调侃角色「一路成长到底」的走向。",
+   "status": "ready",
+   "aliases": [
+    "金皇"
+   ],
+   "sources": [
+    {
+     "title": "一世之尊（起点中文网）",
+     "url": "https://book.qidian.com/info/3249362/"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  }
+ ],
+ "records": [
+  {
+   "comment_id": "52:67:39932598:2026-09-06 09:15:02",
+   "text": "偷盗者成神仪式[fn=10]",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 7,
+     "surface": "偷盗者成神仪式",
+     "entity_id": "setting-chengshen-yishi",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "56:75:568623485:2026-09-05 20:59:52",
+   "text": "两座铜像之上打架让我想到火影了",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 12,
+     "end": 14,
+     "surface": "火影",
+     "entity_id": "work-naruto",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "1:186:119190410818:2026-09-05 21:11:50",
+   "text": "这不是我们木叶村吗",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 5,
+     "end": 8,
+     "surface": "木叶村",
+     "entity_id": "setting-muye",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "20:308:120461951768:2026-09-05 20:25:53",
+   "text": "发动地鸣",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 2,
+     "end": 4,
+     "surface": "地鸣",
+     "entity_id": "setting-diming",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "2:395:1277504275:2026-09-06 08:59:24",
+   "text": "远古巨人石像～迪迦（切）",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 7,
+     "end": 9,
+     "surface": "迪迦",
+     "entity_id": "work-dijia",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "46:456:854019132394:2026-09-05 21:25:51",
+   "text": "啊这？这不是阿蒙的升格仪式吗？",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 6,
+     "end": 8,
+     "surface": "阿蒙",
+     "entity_id": "character-ameng",
+     "status": "confirmed"
+    }
+   ],
+   "note": "「升格仪式」未能确认为《诡秘之主》的正式术语，仅标阿蒙"
+  },
+  {
+   "comment_id": "10:477:2328123160:2026-09-05 20:23:04",
+   "text": "九龙拉棺，海克斯科技入体，脑袋尖尖",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 4,
+     "surface": "九龙拉棺",
+     "entity_id": "setting-jiulong",
+     "status": "confirmed"
+    },
+    {
+     "start": 5,
+     "end": 10,
+     "surface": "海克斯科技",
+     "entity_id": "setting-hextech",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "9:1538:2418820802:2026-09-05 22:51:11",
+   "text": "总感觉这个法身不能算体修，听着有点像天蚕土豆《大主宰》那个路子，本质上修法身等于造高达",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 18,
+     "end": 22,
+     "surface": "天蚕土豆",
+     "entity_id": "person-tcdn",
+     "status": "confirmed"
+    },
+    {
+     "start": 23,
+     "end": 26,
+     "surface": "大主宰",
+     "entity_id": "work-dazhuzai",
+     "status": "confirmed"
+    },
+    {
+     "start": 41,
+     "end": 43,
+     "surface": "高达",
+     "entity_id": "work-gundam",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "15:538:119104547292:2026-09-05 20:42:59",
+   "text": "序列0影响整个途径",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 3,
+     "surface": "序列0",
+     "entity_id": "setting-xulie0",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "42:573:120177756697:2026-09-05 23:29:37",
+   "text": "叶孤城？",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 3,
+     "surface": "叶孤城",
+     "entity_id": "character-yegucheng",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "-10090:1472:39932598:2026-09-06 09:13:20",
+   "text": "刷怪猎呢[fn=14]",
+   "status": "completed",
+   "mentions": [],
+   "note": "「刷怪猎」无法确认所指作品"
+  },
+  {
+   "comment_id": "55:1268:3316682988:2026-09-05 21:43:36",
+   "text": "我出了一张阿蒙的，也是神?‍♂️",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 5,
+     "end": 7,
+     "surface": "阿蒙",
+     "entity_id": "character-ameng",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "55:2180:1514335106:2026-09-05 20:55:23",
+   "text": "最喜欢的愚者给了我这个。\n（悲愤）",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 4,
+     "end": 6,
+     "surface": "愚者",
+     "entity_id": "character-kelaen",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "59:949:120002966589:2026-09-24 04:19:10",
+   "text": "10几年前有本小说《争霸天下》，最大的反派大雪山转轮王，实力天下无敌，闲的蛋疼，就把自己劈成两半，造出一个对手，结果穿越者来了，玩翻车了，不然的话合二为一，穿越者也打不过。",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 10,
+     "end": 14,
+     "surface": "争霸天下",
+     "entity_id": "work-zhengbatianxia",
+     "status": "confirmed"
+    }
+   ],
+   "note": "「大雪山转轮王」在该书中查无此角色名（相近设定为大轮明王/罗耀），不标"
+  },
+  {
+   "comment_id": "10:1269:120005343697:2026-09-05 21:44:56",
+   "text": "荒古圣体！",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 4,
+     "surface": "荒古圣体",
+     "entity_id": "setting-huanggu",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "63:1377:120486237370:2026-09-06 12:13:49",
+   "text": "啊？终结谷一战？",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 2,
+     "end": 5,
+     "surface": "终结谷",
+     "entity_id": "setting-zhongjiegu",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "9:1407:120212328297:2026-09-05 20:30:21",
+   "text": "有一个可能不太恰当的例子，韩跑跑的梵圣真魔功。记得他到灵界为了修法身，满世界的做任务打材料，其中好些材料还不好找。",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 13,
+     "end": 16,
+     "surface": "韩跑跑",
+     "entity_id": "character-hanli",
+     "status": "confirmed"
+    },
+    {
+     "start": 17,
+     "end": 22,
+     "surface": "梵圣真魔功",
+     "entity_id": "ability-fansheng",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "9:1563:120212328297:2026-09-05 20:37:48",
+   "text": "是的，不过动漫可能最多演的就是元婴期的事情。韩立最后其实转修了蛮胡子的功法，这本功法有后续化神到大乘四个大境界的后续。修成之后危机非常恐怖，跑跑合体初期就可以刚后期，合体后期开涅槃三变可以刚一般的大乘。",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 22,
+     "end": 24,
+     "surface": "韩立",
+     "entity_id": "character-hanli",
+     "status": "confirmed"
+    },
+    {
+     "start": 31,
+     "end": 34,
+     "surface": "蛮胡子",
+     "entity_id": "character-manhuzi",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "9:2690:3259128161:2026-09-05 20:31:31",
+   "text": "就像动漫里面蛮胡子的表现形式",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 6,
+     "end": 9,
+     "surface": "蛮胡子",
+     "entity_id": "character-manhuzi",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "9:1539:800000896352:2026-09-06 00:43:16",
+   "text": "须佐能乎",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 4,
+     "surface": "须佐能乎",
+     "entity_id": "ability-susano",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "53:1593:120295484208:2026-09-05 22:42:34",
+   "text": "暴君途径成神仪式，要跟真神干架。遽气成道好一点，不用干金丹，只需要干准备求金的紫府巅峰",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 8,
+     "surface": "暴君途径成神仪式",
+     "entity_id": "setting-chengshen-yishi",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "6:1612:854060201178:2026-09-05 20:25:47",
+   "text": "初号机、二号机",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 3,
+     "surface": "初号机",
+     "entity_id": "item-chuhaoji",
+     "status": "confirmed"
+    },
+    {
+     "start": 4,
+     "end": 7,
+     "surface": "二号机",
+     "entity_id": "item-erhaoji",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "4:1617:854062755731:2026-09-06 09:32:21",
+   "text": "偃术，源头是《列子·汤问》偃师献技、人偶于穆王献舞之事。“人之巧乃可与造化者同功乎”？查了下，游戏古剑奇谭二里便有偃术偃甲之称",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 7,
+     "end": 12,
+     "surface": "列子·汤问",
+     "entity_id": "work-liezi",
+     "status": "confirmed"
+    },
+    {
+     "start": 49,
+     "end": 54,
+     "surface": "古剑奇谭二",
+     "entity_id": "work-gujian2",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "-10057:1687:120490911665:2026-09-05 21:39:36",
+   "text": "那镇元子号地仙之祖，你说你招惹他干什么",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 1,
+     "end": 4,
+     "surface": "镇元子",
+     "entity_id": "character-zhenyuanzi",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "46:1825:120484950227:2026-09-10 01:01:42",
+   "text": "有点像诡秘的阿蒙啊，替代成神，要么你成，要么我成",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 3,
+     "end": 5,
+     "surface": "诡秘",
+     "entity_id": "work-guimi",
+     "status": "confirmed"
+    },
+    {
+     "start": 6,
+     "end": 8,
+     "surface": "阿蒙",
+     "entity_id": "character-ameng",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "13:2071:119102412024:2026-09-05 20:52:59",
+   "text": "八奇技是术，金光咒也是术",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 3,
+     "surface": "八奇技",
+     "entity_id": "setting-baqiji",
+     "status": "confirmed"
+    },
+    {
+     "start": 6,
+     "end": 9,
+     "surface": "金光咒",
+     "entity_id": "ability-jinguangzhou",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "10:2126:854044902015:2026-09-05 20:32:05",
+   "text": "韩老魔的法体双休[fn=31]",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 3,
+     "surface": "韩老魔",
+     "entity_id": "character-hanli",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "10:772:851001472445:2026-09-07 08:12:16",
+   "text": "韩老魔的三头六臂紫金梵圣真魔法相",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 3,
+     "surface": "韩老魔",
+     "entity_id": "character-hanli",
+     "status": "confirmed"
+    },
+    {
+     "start": 10,
+     "end": 16,
+     "surface": "梵圣真魔法相",
+     "entity_id": "ability-fansheng",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "35:542:129614022919:2026-09-05 22:07:09",
+   "text": "少阳擅长炼制各种法宝，出自他手好像有叫个定风珠和水龙吟的玩意，上面刻着西游记里的原句，一个字都没改",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 35,
+     "end": 38,
+     "surface": "西游记",
+     "entity_id": "work-xiyouji",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "35:914:854056207908:2026-09-06 01:57:32",
+   "text": "有没有可能少阳是看了?写的西游记有感而发把字刻在上面？",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 13,
+     "end": 16,
+     "surface": "西游记",
+     "entity_id": "work-xiyouji",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "64:2391:120249921318:2026-09-05 20:59:33",
+   "text": "无上都来了，赤心巡天后期那么?史就是因为什么都伟大，只要听着牛逼的大词都往角色身上放",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 6,
+     "end": 10,
+     "surface": "赤心巡天",
+     "entity_id": "work-chixin",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "68:1884:2099452766:2026-09-06 00:25:52",
+   "text": "确实有点，之前还解释一下有些事情也有很多意外，稍微前面还解释一下太过混乱的时候大人就算不过来了，现在已经是大后期了，就和宿命之环一样，不给上修视角，或者安排，读者就已经开始不买账了，说水文啥的，不过也还行了，起码这个人物也算是立住了一半，不至于关键剧情还是背景板",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 60,
+     "end": 64,
+     "surface": "宿命之环",
+     "entity_id": "work-suming",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "53:2603:120254647416:2026-09-05 20:48:12",
+   "text": "拓拔歧天：我愚蠢的欧豆豆呦",
+   "status": "completed",
+   "mentions": [],
+   "note": "「我愚蠢的欧豆豆呦」是《火影忍者》衍生的通用网络梗，按规则不标"
+  },
+  {
+   "comment_id": "68:1788:800135056868:2026-09-09 11:45:46",
+   "text": "别忘了一世之尊，金一说不定最后和金皇一样呢",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 3,
+     "end": 7,
+     "surface": "一世之尊",
+     "entity_id": "work-yishi",
+     "status": "confirmed"
+    },
+    {
+     "start": 16,
+     "end": 18,
+     "surface": "金皇",
+     "entity_id": "character-jinhuang",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "46:2654:120316926505:2026-09-05 20:34:47",
+   "text": "偷盗者成神仪式：在别人成神的仪式上顶替他",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 7,
+     "surface": "偷盗者成神仪式",
+     "entity_id": "setting-chengshen-yishi",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "46:2670:2763726418:2026-09-24 01:09:53",
+   "text": "诡秘之主晋升仪式来的",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 4,
+     "surface": "诡秘之主",
+     "entity_id": "work-guimi",
+     "status": "confirmed"
+    },
+    {
+     "start": 4,
+     "end": 8,
+     "surface": "晋升仪式",
+     "entity_id": "setting-chengshen-yishi",
+     "status": "confirmed"
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "records": 36,
+  "mentions": 46,
+  "underlined": 46,
+  "entities": 34,
+  "status_counts": {
+   "completed": 36
+  },
+  "entity_status_counts": {
+   "ready": 34
+  }
+ }
+}

@@ -1,0 +1,1250 @@
+{
+ "schema": "comment-glossary/v1",
+ "run_id": "诳言法师的十三试炼_无光之神是为妖/glossary-v1",
+ "id_scheme": "chapter-comments/commentKey/v1",
+ "generated_at": "2026-12-04T07:48:09Z",
+ "source": {
+  "kind": "site_comment_data",
+  "file": "/Users/moomin/WorkBuddy/编辑器/chapter-comments/comment-data-ch6.json",
+  "tags": [
+   "明确提及其他书籍/作者/其他领域的作品如游戏影视",
+   "提及其他作者或其他作品",
+   "引用旧作或其他作品"
+  ],
+  "file_name": "tagged_comments.csv",
+  "main_count": 758,
+  "text_source": "site_comment_data"
+ },
+ "entities": [
+  {
+   "id": "work-tianqi",
+   "name": "天启预报",
+   "type": "work",
+   "work": "风月 · 起点",
+   "summary": "风月的都市异能网络小说（2020 年起，起点）。",
+   "status": "ready",
+   "aliases": [
+    "天启预报"
+   ],
+   "sources": [
+    {
+     "title": "天启预报（起点中文网）",
+     "url": "https://book.qidian.com/info/1014180485/"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04",
+   "official_url": "https://book.qidian.com/info/1014180485/"
+  },
+  {
+   "id": "setting-kuanghua",
+   "name": "狂化（Fate 系列）",
+   "type": "setting",
+   "work": "《Fate》系列",
+   "summary": "《Fate》系列中「狂战士」职阶的技能，以丧失理智换取能力大幅提升，等级 EX 表示超出常规。",
+   "status": "ready",
+   "aliases": [
+    "狂化",
+    "狂化EX"
+   ],
+   "sources": [
+    {
+     "title": "Fate/stay night（中文维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/Fate/stay_night"
+    },
+    {
+     "title": "狂化（百度百科）",
+     "url": "https://baike.baidu.com/item/%E7%8B%82%E5%8C%96"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "setting-xiangxiangxiang",
+   "name": "幻想乡",
+   "type": "setting",
+   "work": "《东方Project》",
+   "summary": "《东方Project》的舞台，一个被结界与外界隔开的东方世界，居住着人类、妖怪与神明。",
+   "status": "ready",
+   "aliases": [
+    "幻想乡"
+   ],
+   "sources": [
+    {
+     "title": "Touhou Project（英文维基百科）",
+     "url": "https://en.wikipedia.org/wiki/Touhou_Project"
+    },
+    {
+     "title": "幻想乡（百度百科）",
+     "url": "https://baike.baidu.com/item/%E5%B9%BB%E6%83%B3%E4%B9%A1/1167429"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "setting-bolidajiejie",
+   "name": "博丽大结界",
+   "type": "setting",
+   "work": "《东方Project》",
+   "summary": "《东方Project》中的设定：分隔幻想乡与外界常识的结界。",
+   "status": "ready",
+   "aliases": [
+    "博丽大结界"
+   ],
+   "sources": [
+    {
+     "title": "Touhou Project（英文维基百科）",
+     "url": "https://en.wikipedia.org/wiki/Touhou_Project"
+    },
+    {
+     "title": "博丽大结界（百度百科）",
+     "url": "https://baike.baidu.com/item/%E5%8D%9A%E4%B8%BD%E5%A4%A7%E7%BB%93%E7%95%8C"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "character-dagu",
+   "name": "圆大古",
+   "type": "character",
+   "work": "《迪迦奥特曼》",
+   "summary": "《迪迦奥特曼》主角，胜利队队员，能与迪迦奥特曼合为一体。",
+   "status": "ready",
+   "aliases": [
+    "大古",
+    "圆大古"
+   ],
+   "sources": [
+    {
+     "title": "Ultraman Tiga（英文维基百科）",
+     "url": "https://en.wikipedia.org/wiki/Ultraman_Tiga"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "setting-rocket-motto",
+   "name": "火箭队开场白（宝可梦）",
+   "type": "setting",
+   "work": "《宝可梦》",
+   "summary": "《宝可梦》动画中反派组合「火箭队」的登场台词，「可爱又迷人的反派角色」是其中的名句。",
+   "status": "ready",
+   "aliases": [
+    "可爱又迷人的反派角色"
+   ],
+   "sources": [
+    {
+     "title": "Pokémon（英文维基百科）",
+     "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "character-malenia",
+   "name": "玛莲妮亚",
+   "type": "character",
+   "work": "《艾尔登法环》",
+   "summary": "《艾尔登法环》中的著名Boss，「女武神」，以高难度著称。",
+   "status": "ready",
+   "aliases": [
+    "玛莲妮亚",
+    "玛莲妮娅"
+   ],
+   "sources": [
+    {
+     "title": "Elden Ring（英文维基百科）",
+     "url": "https://en.wikipedia.org/wiki/Elden_Ring"
+    },
+    {
+     "title": "玛莲妮亚（百度百科）",
+     "url": "https://baike.baidu.com/item/%E7%8E%9B%E8%8E%B2%E5%A6%AE%E4%BA%9A"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "item-yueguang",
+   "name": "月光大剑",
+   "type": "item",
+   "work": "FromSoftware 游戏系列",
+   "summary": "FromSoftware《黑暗之魂》《血源诅咒》等作品中反复登场的蓝色大剑，是系列的招牌武器之一。",
+   "status": "ready",
+   "aliases": [
+    "月光大剑"
+   ],
+   "sources": [
+    {
+     "title": "Dark Souls（英文维基百科）",
+     "url": "https://en.wikipedia.org/wiki/Dark_Souls"
+    },
+    {
+     "title": "Bloodborne（英文维基百科）",
+     "url": "https://en.wikipedia.org/wiki/Bloodborne"
+    },
+    {
+     "title": "月光大剑（百度百科）",
+     "url": "https://baike.baidu.com/item/%E6%9C%88%E5%85%89%E5%A4%A7%E5%89%91"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "character-ludwig",
+   "name": "路德维希",
+   "type": "character",
+   "work": "《血源诅咒》",
+   "summary": "《血源诅咒》DLC 中的首领（Boss），手持月光大剑，被称为「圣剑路德维希」。",
+   "status": "ready",
+   "aliases": [
+    "路德维希"
+   ],
+   "sources": [
+    {
+     "title": "Bloodborne（英文维基百科）",
+     "url": "https://en.wikipedia.org/wiki/Bloodborne"
+    },
+    {
+     "title": "血源诅咒（中文维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/%E8%A1%80%E6%BA%90%E8%AF%85%E5%92%92"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "setting-wankai",
+   "name": "卍解",
+   "type": "setting",
+   "work": "《BLEACH》",
+   "summary": "《BLEACH》中的设定：斩魄刀的第二阶段解放形态，可大幅提升使用者的力量。",
+   "status": "ready",
+   "aliases": [
+    "卍解"
+   ],
+   "sources": [
+    {
+     "title": "Bleach (manga)（英文维基百科）",
+     "url": "https://en.wikipedia.org/wiki/Bleach_(manga)"
+    },
+    {
+     "title": "BLEACH（中文维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/BLEACH"
+    },
+    {
+     "title": "卍解（百度百科）",
+     "url": "https://baike.baidu.com/item/%E5%8D%8D%E8%A7%A3"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "ability-senbonzakura",
+   "name": "千本樱景严",
+   "type": "ability",
+   "work": "《BLEACH》",
+   "summary": "《BLEACH》中朽木白哉的斩魄刀「千本樱」的卍解。",
+   "status": "ready",
+   "aliases": [
+    "千本樱景严"
+   ],
+   "sources": [
+    {
+     "title": "Bleach (manga)（英文维基百科）",
+     "url": "https://en.wikipedia.org/wiki/Bleach_(manga)"
+    },
+    {
+     "title": "千本樱景严（百度百科）",
+     "url": "https://baike.baidu.com/item/%E5%8D%83%E6%9C%AC%E6%A8%B1%E6%99%AF%E4%B8%A5/"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "person-fengyue",
+   "name": "风月",
+   "type": "person",
+   "work": "网络作家（起点中文网）",
+   "summary": "网络作家，代表作《天启预报》。",
+   "status": "ready",
+   "aliases": [
+    "风月"
+   ],
+   "sources": [
+    {
+     "title": "风月（起点中文网作者页）",
+     "url": "https://my.qidian.com/author/4374001/"
+    },
+    {
+     "title": "天启预报（起点中文网）",
+     "url": "https://book.qidian.com/info/1014180485/"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04",
+   "official_url": "https://my.qidian.com/author/4374001/"
+  },
+  {
+   "id": "work-weisuan",
+   "name": "微酸学园ABC",
+   "type": "work",
+   "work": "ftp1976 · 网络小说",
+   "summary": "ftp1976 创作的校园题材网络小说（2000 年起），被不少读者视为早期中文校园轻小说的代表作，长期断更。",
+   "status": "ready",
+   "aliases": [
+    "微酸学园ABC",
+    "微酸学院ABC"
+   ],
+   "sources": [
+    {
+     "title": "微酸学园abc（百度百科）",
+     "url": "https://baike.baidu.com/item/%E5%BE%AE%E9%85%B8%E5%AD%A6%E5%9B%ADabc"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "character-menghuwang",
+   "name": "猛虎王",
+   "type": "character",
+   "work": "《洛洛历险记》",
+   "summary": "《洛洛历险记》中猛兽族三大战王之一。「猛虎王来了，又一座城池要沦陷了」是剧中急先锋的名台词。",
+   "status": "ready",
+   "aliases": [
+    "猛虎王"
+   ],
+   "sources": [
+    {
+     "title": "百变机兽之洛洛历险记（百度百科）",
+     "url": "https://baike.baidu.com/item/%E7%99%BE%E5%8F%98%E6%9C%BA%E5%85%BD%E4%B9%8B%E6%B4%9B%E6%B4%9B%E5%8E%86%E9%99%A9%E8%AE%B0"
+    },
+    {
+     "title": "洛洛历险记：急先锋的一句话，让猛虎王笑掉了大牙（新浪）",
+     "url": "https://k.sina.com.cn/article_3205394965_bf0e721500100esdt.html"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "setting-zanmei",
+   "name": "赞美太阳（Praise the Sun）",
+   "type": "setting",
+   "work": "《黑暗之魂》",
+   "summary": "《黑暗之魂》中骑士索拉尔的标志性动作与台词「赞美太阳！」，后来成为玩家间的流行梗。",
+   "status": "ready",
+   "aliases": [
+    "赞美太阳"
+   ],
+   "sources": [
+    {
+     "title": "Dark Souls（英文维基百科）",
+     "url": "https://en.wikipedia.org/wiki/Dark_Souls"
+    },
+    {
+     "title": "Solaire of Astora（英文维基百科）",
+     "url": "https://en.wikipedia.org/wiki/Solaire_of_Astora"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "character-xinye",
+   "name": "井上心叶",
+   "type": "character",
+   "work": "《文学少女》",
+   "summary": "野村美月轻小说《文学少女》的男主角，读者常拿「心叶，你一定不懂吧」这句台词玩梗。",
+   "status": "ready",
+   "aliases": [
+    "心叶"
+   ],
+   "sources": [
+    {
+     "title": "文学少女（百度百科）",
+     "url": "https://baike.baidu.com/item/%E6%96%87%E5%AD%A6%E5%B0%91%E5%A5%B3/27390"
+    },
+    {
+     "title": "心叶（百度百科）",
+     "url": "https://baike.baidu.com/item/%E5%BF%83%E5%8F%B6"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "character-ygritte",
+   "name": "耶哥蕊特",
+   "type": "character",
+   "work": "《冰与火之歌》",
+   "summary": "《冰与火之歌》中的野人女子，琼恩·雪诺的恋人，名台词是「你什么都不懂，琼恩·雪诺」。",
+   "status": "ready",
+   "aliases": [
+    "野人妹",
+    "耶哥蕊特"
+   ],
+   "sources": [
+    {
+     "title": "Jon Snow (character)（英文维基百科）",
+     "url": "https://en.wikipedia.org/wiki/Jon_Snow_(character)"
+    },
+    {
+     "title": "耶哥蕊特（百度百科）",
+     "url": "https://baike.baidu.com/item/%E8%80%B6%E5%93%A5%E8%95%8A%E7%89%B9"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "character-jonsnow",
+   "name": "琼恩·雪诺",
+   "type": "character",
+   "work": "《冰与火之歌》",
+   "summary": "《冰与火之歌》及其改编剧《权力的游戏》中的主要角色，守夜人。",
+   "status": "ready",
+   "aliases": [
+    "琼恩",
+    "琼恩·雪诺"
+   ],
+   "sources": [
+    {
+     "title": "Jon Snow (character)（英文维基百科）",
+     "url": "https://en.wikipedia.org/wiki/Jon_Snow_(character)"
+    },
+    {
+     "title": "A Song of Ice and Fire（英文维基百科）",
+     "url": "https://en.wikipedia.org/wiki/A_Song_of_Ice_and_Fire"
+    },
+    {
+     "title": "琼恩·雪诺（百度百科）",
+     "url": "https://baike.baidu.com/item/%E7%90%BC%E6%81%A9%C2%B7%E9%9B%AA%E8%AF%BA/943"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "setting-kingcrimson",
+   "name": "绯红之王",
+   "type": "setting",
+   "work": "《JoJo的奇妙冒险》",
+   "summary": "《JoJo的奇妙冒险：黄金之风》中反派的替身，能力与「消除时间」有关；网友用「绯红之王」调侃「刚才的事被跳过了」。",
+   "status": "ready",
+   "aliases": [
+    "绯红之王"
+   ],
+   "sources": [
+    {
+     "title": "JoJo的奇妙冒险（中文维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/JoJo%E7%9A%84%E5%A5%87%E5%A6%99%E5%86%92%E9%99%A9"
+    },
+    {
+     "title": "绯红之王（百度百科）",
+     "url": "https://baike.baidu.com/item/%E7%BB%AF%E7%BA%A2%E4%B9%8B%E7%8E%8B/18909907"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "setting-lingzhou",
+   "name": "令咒",
+   "type": "setting",
+   "work": "《Fate》系列",
+   "summary": "《Fate》系列中的设定：出现在御主手上的印记，可用来命令从者，共有三次机会。",
+   "status": "ready",
+   "aliases": [
+    "令咒"
+   ],
+   "sources": [
+    {
+     "title": "Fate/stay night（中文维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/Fate/stay_night"
+    },
+    {
+     "title": "令咒（百度百科）",
+     "url": "https://baike.baidu.com/item/%E4%BB%A4%E5%92%92"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "work-mhwilds",
+   "name": "怪物猎人：荒野",
+   "type": "work",
+   "work": "卡普空 · 动作游戏",
+   "summary": "卡普空的狩猎动作游戏（2025），《怪物猎人》系列作品之一，玩家可选用双刀、大剑等多种武器。",
+   "status": "ready",
+   "aliases": [
+    "荒野"
+   ],
+   "sources": [
+    {
+     "title": "Monster Hunter（英文维基百科）",
+     "url": "https://en.wikipedia.org/wiki/Monster_Hunter"
+    },
+    {
+     "title": "怪物猎人：荒野（百度百科）",
+     "url": "https://baike.baidu.com/item/%E6%80%AA%E7%89%A9%E7%8C%8E%E4%BA%BA%EF%BC%9A%E8%8D%92%E9%87%8E"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "character-ichigo",
+   "name": "黑崎一护",
+   "type": "character",
+   "work": "《BLEACH》",
+   "summary": "《BLEACH》男主角，能够死神的代理。",
+   "status": "ready",
+   "aliases": [
+    "一护",
+    "黑崎一护"
+   ],
+   "sources": [
+    {
+     "title": "Bleach (manga)（英文维基百科）",
+     "url": "https://en.wikipedia.org/wiki/Bleach_(manga)"
+    },
+    {
+     "title": "BLEACH（中文维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/BLEACH"
+    },
+    {
+     "title": "黑崎一护（百度百科）",
+     "url": "https://baike.baidu.com/item/%E9%BB%91%E5%B4%8E%E4%B8%80%E6%8A%A4/815967"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "work-liangye",
+   "name": "不要温和地走进那个良夜",
+   "type": "work",
+   "work": "狄兰·托马斯 · 诗歌",
+   "summary": "英国诗人狄兰·托马斯（1914–1953）的名诗，中文译名「不要温和地走进那个良夜」。",
+   "status": "ready",
+   "aliases": [
+    "不要温和地走进那个良夜"
+   ],
+   "sources": [
+    {
+     "title": "不要温和地走进那个良夜（中文维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/%E4%B8%8D%E8%A6%81%E6%B8%A9%E5%92%8C%E5%9C%B0%E8%B5%B0%E8%BF%9B%E9%82%A3%E4%B8%AA%E8%89%AF%E5%A4%9C"
+    },
+    {
+     "title": "Dylan Thomas（英文维基百科）",
+     "url": "https://en.wikipedia.org/wiki/Dylan_Thomas"
+    }
+   ],
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Dylan_Thomas_icon_Blashford_1937.jpg/500px-Dylan_Thomas_icon_Blashford_1937.jpg",
+     "source_page": "https://en.wikipedia.org/wiki/Dylan_Thomas",
+     "caption": "诗人狄兰·托马斯",
+     "credit": "图片来自 Wikipedia（非自由使用，仅作识别）"
+    }
+   ],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "work-fgo",
+   "name": "Fate/Grand Order",
+   "type": "work",
+   "work": "TYPE-MOON · 手机游戏",
+   "summary": "TYPE-MOON 的手机游戏（2015 起），简称 FGO。",
+   "status": "ready",
+   "aliases": [
+    "fgo",
+    "FGO"
+   ],
+   "sources": [
+    {
+     "title": "Fate/Grand Order（中文维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/Fate/Grand_Order"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "character-bowser",
+   "name": "库巴",
+   "type": "character",
+   "work": "《超级马力欧》系列",
+   "summary": "《超级马力欧》系列的反派，常绑架桃花公主，因此成为「绑架公主」的代名词。",
+   "status": "ready",
+   "aliases": [
+    "库巴"
+   ],
+   "sources": [
+    {
+     "title": "Bowser（英文维基百科）",
+     "url": "https://en.wikipedia.org/wiki/Bowser"
+    },
+    {
+     "title": "Super Mario（英文维基百科）",
+     "url": "https://en.wikipedia.org/wiki/Super_Mario"
+    },
+    {
+     "title": "库巴（百度百科）",
+     "url": "https://baike.baidu.com/item/%E9%85%B7%E9%9C%B8/63773453"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "work-nvwu",
+   "name": "魔女之泉",
+   "type": "work",
+   "work": "Kiwiwalks · 韩国角色扮演游戏",
+   "summary": "Kiwiwalks 开发的韩国角色扮演游戏系列，讲述魔女露娜的成长故事。",
+   "status": "ready",
+   "aliases": [
+    "魔女之泉"
+   ],
+   "sources": [
+    {
+     "title": "魔女之泉（中文维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/%E9%AD%94%E5%A5%B3%E4%B9%8B%E6%B3%89"
+    },
+    {
+     "title": "魔女之泉（中文维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/%E9%AD%94%E5%A5%B3%E4%B9%8B%E6%B3%89"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "character-dacishuwang",
+   "name": "大慈树王",
+   "type": "character",
+   "work": "《原神》",
+   "summary": "《原神》须弥地区剧情中的角色，草神的前身。",
+   "status": "ready",
+   "aliases": [
+    "大慈树王"
+   ],
+   "sources": [
+    {
+     "title": "Genshin Impact（英文维基百科）",
+     "url": "https://en.wikipedia.org/wiki/Genshin_Impact"
+    },
+    {
+     "title": "大慈树王（百度百科）",
+     "url": "https://baike.baidu.com/item/%E5%A4%A7%E6%85%88%E6%A0%91%E7%8E%8B"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "setting-jjuhua",
+   "name": "极巨化",
+   "type": "setting",
+   "work": "《宝可梦 剑／盾》",
+   "summary": "《宝可梦 剑／盾》中的机制：宝可梦在对战中巨大化，体形与力量大幅提升。",
+   "status": "ready",
+   "aliases": [
+    "极巨化"
+   ],
+   "sources": [
+    {
+     "title": "Pokémon Sword and Shield（英文维基百科）",
+     "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Sword_and_Shield"
+    },
+    {
+     "title": "极巨化（百度百科）",
+     "url": "https://baike.baidu.com/item/%E6%9E%81%E5%B7%A8%E5%8C%96"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "work-yanquan",
+   "name": "炎拳",
+   "type": "work",
+   "work": "藤本树 · 日本漫画",
+   "summary": "藤本树的漫画作品（2016–2018），「对他使用炎拳吧」是出自该作品的流行梗。",
+   "status": "ready",
+   "aliases": [
+    "炎拳"
+   ],
+   "sources": [
+    {
+     "title": "Fire Punch（英文维基百科）",
+     "url": "https://en.wikipedia.org/wiki/Fire_Punch"
+    },
+    {
+     "title": "炎拳（百度百科）",
+     "url": "https://baike.baidu.com/item/%E7%82%8E%E6%8B%B3/19883218"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "work-yongyechao",
+   "name": "东方永夜抄",
+   "type": "work",
+   "work": "上海爱丽丝幻乐团 · 弹幕游戏",
+   "summary": "《东方Project》系列第 8 作（2004），正式名称《东方永夜抄 ～ Imperishable Night.》。",
+   "status": "ready",
+   "aliases": [
+    "永夜抄",
+    "东方永夜抄"
+   ],
+   "sources": [
+    {
+     "title": "Touhou Project（英文维基百科）",
+     "url": "https://en.wikipedia.org/wiki/Touhou_Project"
+    },
+    {
+     "title": "东方永夜抄（百度百科）",
+     "url": "https://baike.baidu.com/item/%E4%B8%9C%E6%96%B9%E6%B0%B8%E5%A4%9C%E6%8A%84%EF%BD%9E%20Imperishable%20Night."
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  },
+  {
+   "id": "character-shirou",
+   "name": "卫宫士郎",
+   "type": "character",
+   "work": "《Fate/stay night》",
+   "summary": "《Fate/stay night》男主角，偶然成为圣杯战争参加者的普通高中生。",
+   "status": "ready",
+   "aliases": [
+    "士郎",
+    "卫宫士郎"
+   ],
+   "sources": [
+    {
+     "title": "Fate/stay night（中文维基百科）",
+     "url": "https://zh.wikipedia.org/wiki/Fate/stay_night"
+    },
+    {
+     "title": "卫宫士郎（百度百科）",
+     "url": "https://baike.baidu.com/item/%E5%8D%AB%E5%AE%AB%E5%A3%AB%E9%83%8E/3191065"
+    }
+   ],
+   "media": [],
+   "verified_at": "2026-12-04"
+  }
+ ],
+ "records": [
+  {
+   "comment_id": "212:392:854007155034:2026-09-10 14:47:22",
+   "text": "天启预报",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 4,
+     "surface": "天启预报",
+     "entity_id": "work-tianqi",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "95:77:800189494314:2026-09-06 20:10:32",
+   "text": "说实话有点可怕，得疯到什么程度才能表现得这么冷静，狂化EX了属于是",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 25,
+     "end": 29,
+     "surface": "狂化EX",
+     "entity_id": "setting-kuanghua",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "51:136:120250512817:2026-09-06 20:11:24",
+   "text": "传奇就能不老了？还是说只有部分传奇能做到永生、其他都得神话才行了？\n不过就算这样也挺不错了啊，要不然像幻想乡那样被关在博丽大结界里不能与外界过多接触真挺造孽的。偶尔会去想象，如果《烈幻入》世界观在未来接上了实在界或者特里斯塔，那帮神魔鬼妖仙人转修了无常法回天术至言魔法，那大结界内外该有多热闹?",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 51,
+     "end": 54,
+     "surface": "幻想乡",
+     "entity_id": "setting-xiangxiangxiang",
+     "status": "confirmed"
+    },
+    {
+     "start": 59,
+     "end": 64,
+     "surface": "博丽大结界",
+     "entity_id": "setting-bolidajiejie",
+     "status": "confirmed"
+    }
+   ],
+   "note": "「《烈幻入》」「实在界」「特里斯塔」「无常法」「回天术」「至言魔法」为本书作者其他作品的设定，查证不足，未标"
+  },
+  {
+   "comment_id": "9:144:120153873404:2026-09-06 20:00:51",
+   "text": "我听不懂！（大古音）",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 6,
+     "end": 8,
+     "surface": "大古",
+     "entity_id": "character-dagu",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "45:155:120006546671:2026-09-06 20:04:26",
+   "text": "可爱又迷人的反派角色，怎么会杀人呢？",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 10,
+     "surface": "可爱又迷人的反派角色",
+     "entity_id": "setting-rocket-motto",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "209:464:854018810849:2026-09-10 08:43:10",
+   "text": "出自粥显圣吊坠的描述文本吗",
+   "status": "completed",
+   "mentions": [],
+   "note": "「粥显圣吊坠」未能确认出处"
+  },
+  {
+   "comment_id": "57:197:854058715696:2026-09-06 20:04:52",
+   "text": "神明与妖怪一体两面，嗯，是个相当基础的设定……\n不过在本书引用的话，总是会让人想到幻想乡啊（",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 41,
+     "end": 44,
+     "surface": "幻想乡",
+     "entity_id": "setting-xiangxiangxiang",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "212:249:120413678733:2026-09-06 20:22:45",
+   "text": "long may the sunshine \\\\o/",
+   "status": "completed",
+   "mentions": [],
+   "note": "「long may the sunshine」未能确认出处"
+  },
+  {
+   "comment_id": "201:5:854036725010:2026-09-06 23:49:30",
+   "text": "什么米莉拉和玛莲妮娅",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 6,
+     "end": 10,
+     "surface": "玛莲妮娅",
+     "entity_id": "character-malenia",
+     "status": "confirmed"
+    }
+   ],
+   "note": "「米莉拉」无法确认（疑为米莉森的笔误）"
+  },
+  {
+   "comment_id": "212:363:854000296939:2026-09-07 10:58:16",
+   "text": "按说这个时候该挥月光大剑了\n但我的脑子被魂5毒害现在只能想到冒火直剑了（悲）",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 8,
+     "end": 12,
+     "surface": "月光大剑",
+     "entity_id": "item-yueguang",
+     "status": "confirmed"
+    }
+   ],
+   "note": "「魂5」「冒火直剑」为戏称/未能确认，仅标月光大剑"
+  },
+  {
+   "comment_id": "212:373:854048772036:2026-09-06 22:08:31",
+   "text": "路德维希来了说是",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 4,
+     "surface": "路德维希",
+     "entity_id": "character-ludwig",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "8:406:2918702217:2026-09-06 20:14:07",
+   "text": "卍解……千本樱景严",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 2,
+     "surface": "卍解",
+     "entity_id": "setting-wankai",
+     "status": "confirmed"
+    },
+    {
+     "start": 4,
+     "end": 9,
+     "surface": "千本樱景严",
+     "entity_id": "ability-senbonzakura",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "212:275:800001577729:2026-09-07 20:18:23",
+   "text": "是的。轻小说的受众就是小众啊。听日，风月的作品，都是轻小说浓度适中时候，才大火的，认真讲故事时候。后来驾驭不住就崩了…",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 18,
+     "end": 20,
+     "surface": "风月",
+     "entity_id": "person-fengyue",
+     "status": "confirmed"
+    }
+   ],
+   "note": "「听日」是本章作者，不标"
+  },
+  {
+   "comment_id": "212:628:800001577729:2026-09-07 23:38:34",
+   "text": "哈哈哈，第一章校园处理的挺好的。回归后校园的太碎片化了，读起来一目十行的，人设稍微有点脸谱化了。我看的最早的轻小说，算是微酸学院ABC了",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 60,
+     "end": 67,
+     "surface": "微酸学院ABC",
+     "entity_id": "work-weisuan",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "82:477:1844759040:2026-09-06 20:42:09",
+   "text": "猛虎王来了，又一座城池要沦陷了[fn=49][fn=49][fn=49]",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 3,
+     "surface": "猛虎王",
+     "entity_id": "character-menghuwang",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "210:504:120002948899:2026-09-06 22:14:56",
+   "text": "赞美太阳",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 4,
+     "surface": "赞美太阳",
+     "entity_id": "setting-zanmei",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "79:342:800138586547:2026-10-16 10:15:54",
+   "text": "心叶是吧",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 2,
+     "surface": "心叶",
+     "entity_id": "character-xinye",
+     "status": "confirmed"
+    }
+   ],
+   "note": "「科什切伊」为本书角色"
+  },
+  {
+   "comment_id": "79:520:1244594902:2026-10-16 14:06:03",
+   "text": "不，其实是野人妹说琼恩……",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 5,
+     "end": 8,
+     "surface": "野人妹",
+     "entity_id": "character-ygritte",
+     "status": "confirmed"
+    },
+    {
+     "start": 9,
+     "end": 11,
+     "surface": "琼恩",
+     "entity_id": "character-jonsnow",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "177:555:851001564688:2026-09-06 21:19:26",
+   "text": "女神发的消息这件事不是在之前几章那俩学者谈话的时候不就说过了吗？怎么这么多人绯红之王啊",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 38,
+     "end": 42,
+     "surface": "绯红之王",
+     "entity_id": "setting-kingcrimson",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "193:583:1843558487:2026-09-06 22:10:22",
+   "text": "此乃“无辜的怪物”，乃是被污蔑的人在世上留下的唯一证明",
+   "status": "completed",
+   "mentions": [],
+   "note": "「无辜的怪物」未能确认出处"
+  },
+  {
+   "comment_id": "15:590:1946551649:2026-09-06 20:00:25",
+   "text": "惊了 原来以为三神泪是拿来令咒强化的 没想到是回溯吗",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 13,
+     "end": 15,
+     "surface": "令咒",
+     "entity_id": "setting-lingzhou",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "49:625:631384175:2026-09-06 20:38:53",
+   "text": "摇轮椅摇久了，你强制我玩普通武器，肯定不乐意啊，就好像荒野玩双刀的被强制玩大剑，从头开始练就算了，而且比起吓吓人就有无限技能槽的古代魔法，至言只有四个槽还得自己慢慢学，自己架构法术，兄弟这有点太牢了",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 27,
+     "end": 29,
+     "surface": "荒野",
+     "entity_id": "work-mhwilds",
+     "status": "confirmed"
+    }
+   ],
+   "note": "「古代魔法」「至言」为本书设定"
+  },
+  {
+   "comment_id": "43:654:120240903305:2026-09-06 20:13:36",
+   "text": "来点一护.jpg",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 2,
+     "end": 4,
+     "surface": "一护",
+     "entity_id": "character-ichigo",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "-1:683:2594571767:2026-09-06 20:28:19",
+   "text": "不要温和地走进那个良夜，\n老年应当在日暮时燃烧咆哮；\n怒斥，怒斥光明的消逝。\n大声咆哮吧，颤抖吧正义之敌，因为你们知道我们永远不会倒下",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 11,
+     "surface": "不要温和地走进那个良夜",
+     "entity_id": "work-liangye",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "202:420:1255799550:2026-09-06 21:48:16",
+   "text": "能像卡提西亚那样自由变小变大就爽了",
+   "status": "completed",
+   "mentions": [],
+   "note": "「卡提西亚」未能确认所指作品"
+  },
+  {
+   "comment_id": "212:733:947581988:2026-09-06 20:51:33",
+   "text": "莫名串起来的假药，可供正文后享用：隐隐叫久久木奶奶-孙女辈（木花咲耶，玩梗向对应）-p4可升华至天照-天照是太阳神（fgo天照狐-被静夕毛了神性虚弱化-被阴-部分存在流出-隐隐",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 58,
+     "end": 61,
+     "surface": "fgo",
+     "entity_id": "work-fgo",
+     "status": "confirmed"
+    }
+   ],
+   "note": "「木花咲耶」「天照」为神话人物，「p4」「静夕」未标"
+  },
+  {
+   "comment_id": "41:762:404670637:2026-09-06 20:06:56",
+   "text": "绑架公主可还行，库巴似里吗",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 8,
+     "end": 10,
+     "surface": "库巴",
+     "entity_id": "character-bowser",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "193:814:854053100393:2026-09-11 23:00:01",
+   "text": "魔女之泉",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 4,
+     "surface": "魔女之泉",
+     "entity_id": "work-nvwu",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "203:322:120122303729:2026-09-15 07:18:53",
+   "text": "什么大慈树王（）",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 2,
+     "end": 6,
+     "surface": "大慈树王",
+     "entity_id": "character-dacishuwang",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "-1:887:3504206629:2026-09-06 20:01:22",
+   "text": "王子使用了巨大化！\n王子的物攻提升了！",
+   "status": "completed",
+   "mentions": [],
+   "note": "宝可梦战斗文案的通用句式戏仿，不标"
+  },
+  {
+   "comment_id": "-1:638:900069892018:2026-09-06 20:02:22",
+   "text": "应该是王子使用了极巨化，王子的血量翻倍了！！！",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 8,
+     "end": 11,
+     "surface": "极巨化",
+     "entity_id": "setting-jjuhua",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "1:905:800197829823:2026-09-06 20:17:54",
+   "text": "就算是为了我好吗？对他使用炎拳吧！",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 13,
+     "end": 15,
+     "surface": "炎拳",
+     "entity_id": "work-yanquan",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "49:933:120219397695:2026-09-06 20:45:43",
+   "text": "所以伏岳山连幻想乡都不如，是奴隶制社会？",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 6,
+     "end": 9,
+     "surface": "幻想乡",
+     "entity_id": "setting-xiangxiangxiang",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "97:942:404670637:2026-09-06 20:11:43",
+   "text": "变成永夜抄了（？）",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 2,
+     "end": 5,
+     "surface": "永夜抄",
+     "entity_id": "work-yongyechao",
+     "status": "confirmed"
+    }
+   ]
+  },
+  {
+   "comment_id": "8:1003:854046806521:2026-09-06 22:11:07",
+   "text": "士郎，我爱你",
+   "status": "completed",
+   "mentions": [
+    {
+     "start": 0,
+     "end": 2,
+     "surface": "士郎",
+     "entity_id": "character-shirou",
+     "status": "confirmed"
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "records": 35,
+  "mentions": 33,
+  "underlined": 33,
+  "entities": 31,
+  "status_counts": {
+   "completed": 35
+  },
+  "entity_status_counts": {
+   "ready": 31
+  }
+ }
+}
