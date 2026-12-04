@@ -114,28 +114,31 @@ else
 fi
 rm -f "${VERIFY_DATA_TMP}"
 
-# 名词卡片数据（comment-glossary/v1）：体积一致 + schema 标记
-LOCAL_GL_SIZE=$(wc -c < comment-glossary.json | tr -d ' ')
-REMOTE_GL_SIZE=$(curl -sIL "${URL}comment-glossary.json" | tr -d '\r' | awk 'tolower($1)=="content-length:"{s=$2} END{print s}')
-if [ "${REMOTE_GL_SIZE}" = "${LOCAL_GL_SIZE}" ]; then
-  echo "  comment-glossary.json 体积 ${REMOTE_GL_SIZE} 字节 = 本地 ✓"
-else
-  echo "✗ 线上 comment-glossary.json 体积 ${REMOTE_GL_SIZE:-未知} 与本地 ${LOCAL_GL_SIZE} 不一致（可能 CDN 未刷新，稍后重试）"
-  exit 1
-fi
-VERIFY_GL_TMP=$(mktemp /tmp/publish_gl_verify.XXXXXX)
-if curl -sL --compressed --retry 3 --max-time 60 "${URL}comment-glossary.json" -o "${VERIFY_GL_TMP}"; then
-  if grep -q '"comment-glossary/v1"' "${VERIFY_GL_TMP}"; then
-    echo "  名词卡片数据 schema 已部署 ✓"
+# 名词卡片数据（comment-glossary/v1）：六章逐个校验，体积一致 + schema 标记
+GL_FILES="comment-glossary.json comment-glossary-ch2.json comment-glossary-ch3.json comment-glossary-ch4.json comment-glossary-ch5.json comment-glossary-ch6.json"
+for GL_FILE in ${GL_FILES}; do
+  LOCAL_GL_SIZE=$(wc -c < "${GL_FILE}" | tr -d ' ')
+  REMOTE_GL_SIZE=$(curl -sIL "${URL}${GL_FILE}" | tr -d '\r' | awk 'tolower($1)=="content-length:"{s=$2} END{print s}')
+  if [ "${REMOTE_GL_SIZE}" = "${LOCAL_GL_SIZE}" ]; then
+    echo "  ${GL_FILE} 体积 ${REMOTE_GL_SIZE} 字节 = 本地 ✓"
   else
-    echo "✗ comment-glossary.json 可达但未检测到 comment-glossary/v1 schema"
-    rm -f "${VERIFY_GL_TMP}"
+    echo "✗ 线上 ${GL_FILE} 体积 ${REMOTE_GL_SIZE:-未知} 与本地 ${LOCAL_GL_SIZE} 不一致（可能 CDN 未刷新，稍后重试）"
     exit 1
   fi
-else
-  echo "  （名词卡片数据全文校验因网络受限跳过，体积校验已通过）"
-fi
-rm -f "${VERIFY_GL_TMP}"
+  VERIFY_GL_TMP=$(mktemp /tmp/publish_gl_verify.XXXXXX)
+  if curl -sL --compressed --retry 3 --max-time 60 "${URL}${GL_FILE}" -o "${VERIFY_GL_TMP}"; then
+    if grep -q '"comment-glossary/v1"' "${VERIFY_GL_TMP}"; then
+      echo "  ${GL_FILE} schema comment-glossary/v1 已部署 ✓"
+    else
+      echo "✗ ${GL_FILE} 可达但未检测到 comment-glossary/v1 schema"
+      rm -f "${VERIFY_GL_TMP}"
+      exit 1
+    fi
+  else
+    echo "  （${GL_FILE} 全文校验因网络受限跳过，体积校验已通过）"
+  fi
+  rm -f "${VERIFY_GL_TMP}"
+done
 
 echo ""
 echo "✅ 发布完成：${URL}"
