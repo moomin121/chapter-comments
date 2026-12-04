@@ -18,12 +18,12 @@
 chapter-comments/
 ├── index.html        # 静态应用入口：HTML + CSS + JS + 轻量评论元数据
 ├── comment-data*.json # 异步加载的完整评论数据（已去重/瘦身；ch1 为 comment-data.json，其余带 -ch2~-ch6）
-├── comment-glossary.json # 第1章评论里的跨作品名词卡片数据（comment-glossary/v1，hover 名词出解释）
+├── comment-glossary*.json # 六章评论里的跨作品名词卡片数据（comment-glossary/v1，hover 名词出解释；ch1 为 comment-glossary.json，其余带 -ch2~-ch6）
 ├── publish.sh        # 一键发布：冒烟测试 → commit → push → 验证 Pages
 ├── README.md         # 本文件
 ├── CLAUDE.md         # 给 Codex / Claude 看的项目约定
 ├── scripts/          # build_comment_data.py 等：各章 CSV → comment-data-chN.json
-├── test/             # smoke-test.sh：514 项断言冒烟测试
+├── test/             # smoke-test.sh：550 项断言冒烟测试
 └── screenshots/      # 渲染效果截图（可选）
 ```
 

@@ -65,6 +65,7 @@ chapter-comments/comment-data-ch4.json       # ch4 廓晋_涨水（中） 评论
 chapter-comments/comment-data-ch5.json       # ch5 剑烛大荒_小章居士 评论数据（脚本生成）
 chapter-comments/comment-data-ch6.json       # ch6 诳言法师的十三试炼_无光之神是为妖 评论数据（脚本生成）
 chapter-comments/comment-glossary.json       # ch1 评论名词知识卡片数据（comment-glossary/v1，skill comment-glossary 生成，勿手改）
+chapter-comments/comment-glossary-ch2~6.json # ch2~ch6 同类数据（文件名后缀与 comment-data 一致）
 chapter-comments/scripts/build_comment_data.py     # ch1 CSV → 元数据块 + comment-data.json
 chapter-comments/scripts/build_chapter2_data.py    # ch2 CSV → comment-data-ch2.json
 chapter-comments/scripts/build_chapter3_data.py    # ch3 CSV → comment-data-ch3.json（含 OCR 修正/分段重建）
@@ -72,7 +73,7 @@ chapter-comments/scripts/build_chapter4_data.py    # ch4 CSV → comment-data-ch
 chapter-comments/scripts/build_chapter5_data.py    # ch5 CSV → comment-data-ch5.json（前缀锚定+缺失段注入）
 chapter-comments/scripts/build_chapter6_data.py    # ch6 CSV → comment-data-ch6.json（模糊前缀容错+章末缺失注入）
 chapter-comments/scripts/build_font_subset.py      # 字体子集重建（接入新章节后必跑）
-chapter-comments/test/smoke-test.sh          # 冒烟测试 v2（514 项，pre-commit 强制跑）
+chapter-comments/test/smoke-test.sh          # 冒烟测试 v2（550 项，pre-commit 强制跑）
 chapter-comments/prd.md                      # 产品需求（数据契约/验收标准）
 chapter-comments/doc/技术方案.md              # 技术方案（路线/排序策略/测试方案）
 chapter-comments/CLAUDE.md                   # 本文件
@@ -134,7 +135,7 @@ var CHAPTER = {
   1. **md 是修订文本，与站点原文有个别单字差**——quote（站点原文）"神也会迎来陌路"，md 已是"末路"（读者捉虫后的修正）；"传修/转修"同型。因此**不做 quote 引导反向修正**（会把 md 改回错字），锚定改用模糊前缀容错（行前 len(quote) 字符 vs quote，ratio>=0.92 且 quote 归一长度>=12），正文以 md 为权威；
   2. **md 比站点少结尾约 20 段**——md 止于约站点 sid 200，sid 201~220 结尾区 13 段以 quote 为权威注入章末（含 sid220"原来你一直在我身旁。"97 条评论）；无 quote 的 sid（200/204/209~211/214/216/217）无法恢复，属数据边界；
   3. sid 为本章级编号（1~220，与 ugc_level3_id 100% 一致）；sid=-10/-110 混入他章评论 → 未匹配 2 块；章评 44 = sid-1(27) + sid0(17)。quote 有繁体，t2s 归一后匹配。
-- **名词知识卡片（2026-12-02）**：`CHAPTERS[chN].glossaryUrl` 可选（当前仅 ch1 = `comment-glossary.json`），切章/开评论模式后 `loadGlossary()` 异步加载并缓存，失败 404 静默降级为普通正文。数据由独立 skill `~/.workbuddy/skills/comment-glossary/` 产出（prep → 模型写草稿 → resolve → build+validate），`comment_id` 用 `commentKey(c)`（回复继承主评 targetId），`records[].text` 必须与 `c.body` 逐字相等否则该条跳过——**改评论正文后必须重跑 skill**。只有 confirmed+ready 的标注才渲染，uncertain 实体不上线。详见 `doc/技术方案.md` §5.12。
+- **名词知识卡片（2026-12-02）**：`CHAPTERS[chN].glossaryUrl` 可选（六章均已配置：ch1 = `comment-glossary.json`，ch2~ch6 = `comment-glossary-chN.json`；新增章节若不配该字段则无下划线），切章/开评论模式后 `loadGlossary()` 异步加载并缓存，失败 404 静默降级为普通正文。数据由独立 skill `~/.workbuddy/skills/comment-glossary/` 产出（prep → 模型写草稿 → resolve → build+validate；2026-12-04 起 prep 默认取三个跨作品标签并集「明确提及其他书籍/作者/其他领域的作品如游戏影视」「提及其他作者或其他作品」「引用旧作或其他作品」，「提及作者」是议论本书作者、不纳入；**本章作者本人**的名字不标），`comment_id` 用 `commentKey(c)`（回复继承主评 targetId），`records[].text` 必须与 `c.body` 逐字相等否则该条跳过——**改评论正文后必须重跑 skill**。只有 confirmed+ready 的标注才渲染，uncertain 实体不上线。详见 `doc/技术方案.md` §5.12。
 - **接入新章节清单**：写 `scripts/build_chapterN_data.py` → 生成 `comment-data-chN.json` → index.html 的 CHAPTER_TREE 加目录项 + CHAPTERS 注册（含 aiSummary）→ 重跑 `build_font_subset.py` → smoke-test.sh 加 N 章断言块（含"目录仅N个可切换章节"锚点更新）→ 全量跑通 → commit。
 
 **评论数据已接入真实 CSV**（2026-09-04）：
@@ -215,9 +216,11 @@ cd chapter-comments
 
 **A. 数据预处理段**（无浏览器）：跑 build 脚本校验统计（4465 一级 / 2365 挂载回复 / 663 孤儿 / 172 有评段）+ 校验 `index.html` 轻量元数据块和 `comment-data.json` 与 CSV 最新构建一致（防止改了 CSV 忘记 `--update-all`）。
 
+**B2. ch2~ch6 名词数据段**（独立一次 eval）：逐章断言 `__glossaryStats.records`（36/15/71/160/35）、无错误、筛选「其他」类标签后有名词、名词可开卡、切章关卡片。**单次 eval 跑太久（>40s）agent-browser 守护进程会不稳定并在随机位置抛 TypeError**，新增耗时断言请另起一次 eval，不要堆进 B 段。
+
 **C. glossary 静默降级段**：把站点复制到临时目录、`glossaryUrl` 改成不存在的文件，另起端口断言 `__glossaryError==='HTTP 404'` 且评论照常渲染、0 名词。
 
-**B. 页面渲染段**（agent-browser）：覆盖 PRD §16 十二条验收 + 多章节切换 + 名词知识卡片（当前合计 514 项）：
+**B. 页面渲染段**（agent-browser）：覆盖 PRD §16 十二条验收 + 多章节切换 + 名词知识卡片 + ch2~ch6 名词数据（当前合计 550 项）：
 
 | 类别 | 断言 |
 |---|---|
@@ -228,7 +231,7 @@ cd chapter-comments
 | 标签筛选 | 真实标签"这不就是现实/网贷还债太真实"过滤生效 / 全部还原 |
 | 定位 | hover 临时高亮 + 不改筛选状态 / 点击进单对象视图 |
 | 布局铁律 | 图标栏贴右 gap==0（抽屉开、关两态） |
-| 名词卡片 | 加载统计 / 虚线下划线样式 / hover 200ms·150ms 时序 / 卡片内容与 HTTPS 来源 / 上方优先、最大高度不超过该侧空间、内部滚动不关闭 / 翻转分支（`__glossaryPosition` 喂贴顶假名词）/ 点击·外部·Escape·滚动关闭 / 视频点击才建 iframe、关闭即移除 / `__glossaryNormalize` 坏数据丢弃 / 筛选视图·分页·单对象视图 / 切章关闭与缓存复用 |
+| 名词卡片 | 加载统计 / 虚线下划线样式 / hover 200ms·150ms 时序 / 卡片内容与 HTTPS 来源 / 上方优先、最大高度不超过该侧空间、内部滚动不关闭 / 翻转分支（`__glossaryPosition` 喂贴顶假名词）/ 点击·外部·Escape·滚动关闭 / 视频点击才建 iframe、关闭即移除 / `__glossaryNormalize` 坏数据丢弃 / 筛选视图·分页·单对象视图 / 切章关闭与缓存复用 / ch2~ch6 逐章加载并开卡 |
 
 **加新功能时同步往这个脚本里加断言**，别只手动点两下就说完成。
 
@@ -291,6 +294,7 @@ agent-browser eval "document.querySelectorAll('.para').length"
 - [x] **ch5 剑烛大荒_小章居士接入**（2026-10-13）：comment-data-ch5.json（1539 主评 + 415 回复 + 2 孤儿，章评 106 = sid-1 67 + sid0 39；103 段 = 96 正文行 - 6 广告行 + 1 行内切分 + 6 quote 注入缺失段；80 段有评、未匹配 0）；确定性前缀锚定匹配替代五阶段模糊匹配；章末 PS 段（sid105，157 条评论）注入；字体子集重建（898KB）；冒烟测试扩到 390 项
 - [x] **ch6 诳言法师的十三试炼_无光之神是为妖接入**（2026-10-21）：comment-data-ch6.json（758 主评 + 251 回复，0 孤儿，章评 44 = sid-1 27 + sid0 17；213 段 = md 200 行 + 13 个 quote 注入缺失段（sid201~220 结尾区，md 比站点少结尾；sid220"原来你一直在我身旁。"97 条评论挂载成功）；131 段有评、未匹配 2 块 = sid-10 3 条 + sid-110 1 条他章评论）；md 修订文本（末路/转修）用模糊前缀容错锚定、不做 quote 反向修正；字体子集重建（4065 字符 898KB，新增兮/帷幔/弑/曦等 25 个原缺字）；冒烟测试扩到 419 项
 - [x] **评论名词知识卡片**（2026-12-02）：ch1 100 条跨作品评论 / 113 处标注 / 111 处下划线 / 25 实体（23 ready 上线，2 uncertain 不上线）；页面级共享悬浮卡（hover/键盘/触屏、上方优先不足翻转、视频点击才建播放器）；独立 skill `comment-glossary` 产出数据（26 项回归测试）；smoke-test 增 75 项至 514 项（含 404 降级段）。同日按反馈把卡片改为**上方优先**（遮挡下方评论）+ **最大高度 420 且不超过所在一侧空间、内容内部滚动不遮挡名词**，增 `window.__glossaryPosition` 测试钩子；实体可选 `official_url` → 排在卡片**来源列表第一条**的文字链接「名称（起点中文网）」（用户明确不要大按钮；起点只认 `book.qidian.com/info/<id>/` 与 `my.qidian.com/author/<id>/` 规范地址，skill 侧校验；同名书不同作者不给链接），冒烟测试至 514 项修复：Escape 关闭后回焦名词会被 focusin 重开（加 `glossaryRefocusTerm` 跳过一次）
+- [x] **名词知识卡片覆盖 ch2~ch6**（2026-12-04）：此前只有 ch1 配了 `glossaryUrl`；skill `prep` 改为取三个跨作品标签并集后重建队列，新增 `comment-glossary-ch2~6.json`（ch2 36 条/46 标注/34 实体、ch3 15/19/15、ch4 71/52/23、ch5 160/134/63、ch6 35/33/31，全部 ready）；`CHAPTERS.ch2~ch6` 配 `glossaryUrl`；`publish.sh` 改为循环校验六个 glossary 文件；smoke-test 新增 B2 段（独立 eval）至 550 项，并加守卫：B 段 0 条或 <500 条断言即失败（此前 eval 报错会被当成「0 通过 0 失败」静默放过）
 
 未做 / 待定：
 
